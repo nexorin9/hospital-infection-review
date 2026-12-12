@@ -1,0 +1,41 @@
+{
+  "source": "EMR",
+  "endpoint": "GET {emr_base_url}/api/v1/encounters/<ENCOUNTER_REF>/documents",
+  "documents": [
+    {
+      "document_id": "<DOC_REF_01>",
+      "doc_type": "入院记录",
+      "authored_at": "2025-03-05 09:20",
+      "section": "现病史",
+      "body_text": "患者因「右下腹疼痛 3 天，加重伴发热 1 天」入院。既往史：2型糖尿病 8 年，口服降糖药控制欠佳。查体：体温 38.2℃，右下腹压痛、反跳痛明显。"
+    },
+    {
+      "document_id": "<DOC_REF_02>",
+      "doc_type": "首次病程记录",
+      "authored_at": "2025-03-05 10:05",
+      "section": "诊疗计划",
+      "body_text": "拟行急诊剖腹探查+阑尾切除术，术中视情况置入腹腔引流管。予头孢呋辛预防感染，术前留取尿培养。糖尿病患者，围术期血糖监测。"
+    },
+    {
+      "document_id": "<DOC_REF_03>",
+      "doc_type": "手术记录",
+      "authored_at": "2025-03-08 14:00",
+      "section": "手术情况",
+      "body_text": "全麻下腹腔镜阑尾切除+结肠癌根治术，手术时长 180 分钟，术中出血少，置入腹腔引流管 1 枚，标本送病理。"
+    },
+    {
+      "document_id": "<DOC_REF_04>",
+      "doc_type": "日常病程记录",
+      "authored_at": "2025-03-12 09:10",
+      "section": "病情记录",
+      "body_text": "术后第 4 天，患者体温 38.9℃，切口红肿伴少量脓性分泌物，诉切口牵拉痛。血常规示白细胞及中性粒细胞升高。予加强抗感染及局部换药处理，留取切口分泌物培养。"
+    },
+    {
+      "document_id": "<DOC_REF_05>",
+      "doc_type": "日常病程记录",
+      "authored_at": "2025-03-13 09:05",
+      "section": "病情记录",
+      "body_text": "体温 38.5℃，切口分泌物较前增多，周围皮肤发红，引流管引出淡黄色浑浊液体约 30ml。血糖控制欠佳，请内分泌科会诊调整降糖方案。"
+    }
+  ]
+}

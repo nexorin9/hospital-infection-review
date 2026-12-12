@@ -1,0 +1,37 @@
+{
+  "case_id": "f3-qc-006",
+  "family": "report_field",
+  "title": "名称与代码同时填报：{'诊断代码': 'J45', '填报要求': '仅填代码不填名称'}",
+  "input": {
+    "诊断代码": "J45",
+    "填报要求": "仅填代码不填名称"
+  },
+  "expect": {
+    "verdict": "拒绝",
+    "check": "名称与代码同时填报",
+    "detail": {}
+  },
+  "negative": true,
+  "is_negative": true,
+  "sample_type": "negative",
+  "corpus_expect": {
+    "通过": false,
+    "校验": "名称与代码同时填报",
+    "原因": "填写疾病诊断、手术及操作项目时应当同时填写名称及代码"
+  },
+  "basis": {
+    "source_file": "domain/cases/settlement_qc_cases.json",
+    "source_doc_no": "医保办发〔2021〕34号",
+    "source_anchor": "cases[qc-006]（依据 结算清单填报硬规则 §3-2）",
+    "source_excerpt": "{\n      \"case_id\": \"qc-006\",\n      \"input\": {\"诊断代码\": \"J45\", \"填报要求\": \"仅填代码不填名称\"},\n      \"expect\": {\"通过\": false, \"校验\": \"名称与代码同时填报\", \"原因\": \"填写疾病诊断、手术及操作项目时应当同时填写名称及代码\"},\n      \"basis\": \"结算清单填报硬规则 §3-2\",\n      \"confidence\": \"official\"\n    }",
+    "input_origin": "corpus_case",
+    "source_sha256": "dc94afa7dcfbc30042696ad63c54777de09c828c145423a03536f0db440189f5",
+    "rule_source_file": "domain/dictionaries/医保结算清单字段规范.md",
+    "rule_doc_no": "医保办发〔2021〕34号",
+    "rule_anchor": "§3 填报硬规则 第 2 条",
+    "rule_excerpt": "诊断代码：西医用医保 ICD-10 版，手术操作用医保 ICD-9-CM-3 版，中医用医保中医版，名称与代码同时填报。"
+  },
+  "source_file": "domain/cases/settlement_qc_cases.json",
+  "source_doc_no": "医保办发〔2021〕34号",
+  "source_anchor": "cases[qc-006]（依据 结算清单填报硬规则 §3-2）"
+}

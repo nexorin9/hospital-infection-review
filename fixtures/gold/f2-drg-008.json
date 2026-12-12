@@ -1,0 +1,43 @@
+{
+  "case_id": "f2-drg-008",
+  "family": "drg_pregroup",
+  "title": "子宫肌瘤 → MDCN（外科）",
+  "input": {
+    "主诊断": "子宫肌瘤",
+    "主要操作": "经腹全子宫切除术",
+    "性别": "女",
+    "年龄": 48
+  },
+  "expect": {
+    "verdict": "判不出",
+    "check": "先期分组与感染相关判定",
+    "detail": {
+      "先期分组": null,
+      "治疗方式": "外科",
+      "感染相关": false
+    }
+  },
+  "negative": true,
+  "is_negative": true,
+  "sample_type": "negative",
+  "corpus_expect": {
+    "MDC": "MDCN",
+    "类型": "外科",
+    "理由": "女性生殖系统 + 手术室手术；生殖系统诊断按性别分流 MDCN/MDCM"
+  },
+  "basis": {
+    "source_file": "domain/cases/drg_mdc_cases.json",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "cases[drg-008]（依据 26 个 MDC 表 + 性别分流规则）",
+    "source_excerpt": "{\n      \"case_id\": \"drg-008\",\n      \"input\": {\"主诊断\": \"子宫肌瘤\", \"主要操作\": \"经腹全子宫切除术\", \"性别\": \"女\", \"年龄\": 48},\n      \"expect\": {\"MDC\": \"MDCN\", \"类型\": \"外科\", \"理由\": \"女性生殖系统 + 手术室手术；生殖系统诊断按性别分流 MDCN/MDCM\"},\n      \"basis\": \"26 个 MDC 表 + 性别分流规则\",\n      \"confidence\": \"official\"\n    }",
+    "input_origin": "corpus_case",
+    "source_sha256": "61312a441ee6265f1ab16ecf325aacd95ce82ab8fba5d0105993447eb5c291d6",
+    "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+    "rule_doc_no": "医保办发〔2019〕36号",
+    "rule_anchor": "§2 先期分组（Pre-MDC）",
+    "rule_excerpt": "- 主要诊断或其他诊断为 HIV → MDCY"
+  },
+  "source_file": "domain/cases/drg_mdc_cases.json",
+  "source_doc_no": "医保办发〔2019〕36号",
+  "source_anchor": "cases[drg-008]（依据 26 个 MDC 表 + 性别分流规则）"
+}

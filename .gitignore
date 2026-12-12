@@ -1,0 +1,41 @@
+# 运行时与敏感文件 —— 不得进入版本库
+.env
+.env.local
+*.local.env
+
+# Python 虚拟环境与缓存
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# 构建产物
+build/
+dist/
+target/
+*.egg-info/
+.eggs/
+
+# 前端与缓存目录（若后续引入）
+node_modules/
+.next/
+.nuxt/
+coverage/
+
+# 运行时数据与日志
+data/
+logs/
+out/
+tmp/
+temp/
+*.log
+
+# round 元数据（不属于发布产物）
+score.json
+
+# 注意：qrcode.jpg 为 README 关注区块素材，不得排除

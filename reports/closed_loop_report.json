@@ -1,0 +1,23 @@
+{
+  "case_ref": "CASE-001",
+  "path": [
+    "LIS 阳性结果",
+    "证据包",
+    "判定草稿",
+    "人工确认",
+    "HAIS 上报(W1)",
+    "receipt_no",
+    "EMR 回写(W2)",
+    "台账反查判定链"
+  ],
+  "draft_status": "待人工复核",
+  "evidence_ref_count": 4,
+  "pending_item_count": 2,
+  "state": "已回写",
+  "receipt_no": "R-LOOP-001",
+  "idempotency_key": "f2fd7f32092651c5a07b4e38cd13690c4e6e90cd131130d7edb901acf93bedce",
+  "w1_calls": 1,
+  "w2_calls": 1,
+  "audit_count": 3,
+  "receipt_count": 1
+}

@@ -1,0 +1,14 @@
+{
+  "case_ref": "CASE-001",
+  "note": "合成脱敏样例：全部标识符均为占位符，无真实患者信息、无拟真住院号/批号。",
+  "dept": "普通外科",
+  "sex": "男",
+  "age": 64,
+  "admission_at": "2025-03-05 09:20",
+  "discharge_at": "2025-03-14 10:05",
+  "encounter_ref": "<ENCOUNTER_REF>",
+  "patient_ref": "<PATIENT_REF>",
+  "diagnosis": "急性化脓性阑尾炎；结肠癌根治术后",
+  "underlying_disease": "2型糖尿病",
+  "trigger": "检验科微生物阳性结果自动入队"
+}

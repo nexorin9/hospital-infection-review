@@ -1,0 +1,62 @@
+version: "2026.11.1"
+pack_id: ws_t_312_2009_appendix_b
+effective_from: "2009-01-01"
+effective_to: ""
+standard: WS/T 312—2009
+verification_note: 附录 B 字段集与式 B.1/B.2 口径来自产品规格；标准原文待人工逐字核对
+entries:
+  - id: R-APP-B-FIELDS
+    statement: 监测登记表字段即 W1 上报报文主体，字段名按附录 B 表式。
+    params:
+      basis_source: spec.md §3
+    basis:
+      doc_no: WS/T 312—2009 附录 B
+      anchor: 字段集
+      verification: spec_derived
+  - id: R-FORMULA-B1
+    statement: 发病率 = 感染例次数 / 同期住院患者数 × 100%，分母缺失返回不可计算。
+    params:
+      numerator_key: infections
+      denominator_key: inpatients
+      multiplier: 100
+      basis_source: spec.md §12
+    basis:
+      doc_no: WS/T 312—2009 式 B.1
+      anchor: 发病率
+      verification: spec_derived
+  - id: R-FORMULA-B2
+    statement: 例次发病率按同一口径以感染例次数为分子复算。
+    params:
+      numerator_key: infection_episodes
+      denominator_key: inpatients
+      multiplier: 100
+      basis_source: spec.md §12
+    basis:
+      doc_no: WS/T 312—2009 式 B.2
+      anchor: 例次发病率
+      verification: spec_derived
+appendix_b_fields:
+  - 监测月份
+  - 住院号
+  - 科室
+  - 床号
+  - 性别
+  - 年龄
+  - 入院日期
+  - 出院日期
+  - 住院天数
+  - 疾病诊断
+  - 疾病转归
+  - 切口类型
+  - 感染日期
+  - 感染诊断
+  - 感染与原发疾病关系
+  - 危险因素及相关性
+  - 培养标本名称
+  - 送检日期
+  - 病原体
+  - 药敏结果
+enums:
+  疾病转归: [治愈, 好转, 未愈, 死亡, 待人工确认]
+  切口类型: [Ⅰ类, Ⅱ类, Ⅲ类, Ⅳ类, 待人工确认]
+  感染与原发疾病关系: [原发疾病并发症, 独立感染, 待人工判定]

@@ -1,0 +1,37 @@
+{
+  "case_id": "f1-mdcd",
+  "family": "mdc_category",
+  "title": "MDCD 头颈、耳、鼻、口、咽疾病及功能障碍 是否属感染相关大类",
+  "input": {
+    "mdc": "MDCD",
+    "名称": "头颈、耳、鼻、口、咽疾病及功能障碍",
+    "序号": 4
+  },
+  "expect": {
+    "verdict": "判不出",
+    "check": "感染相关类目判定",
+    "detail": {
+      "mdc": "MDCD",
+      "名称": "头颈、耳、鼻、口、咽疾病及功能障碍",
+      "感染相关": false
+    }
+  },
+  "negative": true,
+  "is_negative": true,
+  "sample_type": "negative",
+  "basis": {
+    "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "§3 26 个 MDC 全表 第 4 行",
+    "source_excerpt": "| 4 | MDCD | 头颈、耳、鼻、口、咽疾病及功能障碍 |",
+    "input_origin": "corpus_row",
+    "source_sha256": "2498978acd6de3f29c08f6082e27ccda21c80ddb38d787460caa027663b56e9d",
+    "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+    "rule_doc_no": "医保办发〔2019〕36号",
+    "rule_anchor": "§3 26 个 MDC 全表（第 19 / 25 行）",
+    "rule_excerpt": "| 19 | MDCS | 感染及寄生虫病（全身性或不明确部位的） |"
+  },
+  "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+  "source_doc_no": "医保办发〔2019〕36号",
+  "source_anchor": "§3 26 个 MDC 全表 第 4 行"
+}

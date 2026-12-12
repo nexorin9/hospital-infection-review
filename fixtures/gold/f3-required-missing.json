@@ -1,0 +1,50 @@
+{
+  "case_id": "f3-required-missing",
+  "family": "report_field",
+  "title": "清单必填项缺失（无清单流水号）→ 校验不通过",
+  "input": {
+    "填报字段": [
+      "医疗机构代码",
+      "患者姓名",
+      "主要诊断",
+      "诊断代码",
+      "入院时间",
+      "出院时间"
+    ],
+    "清单流水号": "<LIST_REF>",
+    "医疗机构代码": "<ORG_REF>",
+    "患者姓名": "<NAME_REF>",
+    "主要诊断": "急性阑尾炎",
+    "诊断代码": "A09.9",
+    "入院时间": "2026-03-01",
+    "出院时间": "2026-03-10",
+    "金额合计": 950.0,
+    "医保统筹基金支付": 600.0,
+    "补充医疗保险支付": 100.0,
+    "医疗救助支付": 0.0,
+    "个人负担": 250.0
+  },
+  "expect": {
+    "verdict": "拒绝",
+    "check": "清单必填项",
+    "detail": {}
+  },
+  "negative": true,
+  "is_negative": true,
+  "sample_type": "negative",
+  "basis": {
+    "source_file": "domain/corpus/settlement/settlement_list_js_江苏省贯彻结算清单修订通知含修订要点.txt",
+    "source_doc_no": "苏医保办发〔2021〕38号（贯彻医保办发〔2021〕34号）",
+    "source_anchor": "二、准确把握清单修订事项及内容（必填项）",
+    "source_excerpt": "一是取消了选填项，清单全表均为必填项；",
+    "input_origin": "rule_clause_derived",
+    "source_sha256": "26d2d2f6619811e919f812c7b92bec4f1f3382cfb27f65b77920d9fd9f0a11d1",
+    "rule_source_file": "domain/corpus/settlement/settlement_list_js_江苏省贯彻结算清单修订通知含修订要点.txt",
+    "rule_doc_no": "苏医保办发〔2021〕38号（贯彻医保办发〔2021〕34号）",
+    "rule_anchor": "二、准确把握清单修订事项及内容",
+    "rule_excerpt": "一是取消了选填项，清单全表均为必填项；"
+  },
+  "source_file": "domain/corpus/settlement/settlement_list_js_江苏省贯彻结算清单修订通知含修订要点.txt",
+  "source_doc_no": "苏医保办发〔2021〕38号（贯彻医保办发〔2021〕34号）",
+  "source_anchor": "二、准确把握清单修订事项及内容（必填项）"
+}

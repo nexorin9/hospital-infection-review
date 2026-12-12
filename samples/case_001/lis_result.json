@@ -1,0 +1,17 @@
+{
+  "source": "LIS",
+  "endpoint": "GET {lis_base_url}/api/v1/clinical-results?category=MICRO&organism_positive=true&from=2025-03-05",
+  "results": [
+    {
+      "specimen_no": "<SPECIMEN_REF>",
+      "patient_ref": "<PATIENT_REF>",
+      "encounter_id": "<ENCOUNTER_REF>",
+      "specimen_site": "尿液",
+      "organism": "<ORGANISM>",
+      "specimen_date": "2025-03-10 08:30",
+      "report_date": "2025-03-11 16:05",
+      "antibiotic_susceptibility": "",
+      "culture_type": "定量培养"
+    }
+  ]
+}

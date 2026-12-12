@@ -1,0 +1,36 @@
+{
+  "case_id": "f6-rx-003",
+  "family": "medication_evidence",
+  "title": "规范性审核：用法用量表述须清楚，不得用「遵医嘱」含糊字句",
+  "input": {
+    "处方用法用量": "遵医嘱",
+    "药品": "阿莫西林胶囊"
+  },
+  "expect": {
+    "verdict": "拒绝",
+    "check": "规范性审核",
+    "detail": {}
+  },
+  "negative": true,
+  "is_negative": true,
+  "sample_type": "negative",
+  "corpus_expect": {
+    "拦截": true,
+    "规则": "规范性审核：用法用量表述须清楚，不得用「遵医嘱」含糊字句"
+  },
+  "basis": {
+    "source_file": "domain/cases/prescription_review_cases.json",
+    "source_doc_no": "国卫办医发〔2018〕14号 / 卫生部令第53号",
+    "source_anchor": "cases[rx-003]（依据 审核三层次 §1-2，confidence=official）",
+    "source_excerpt": "{\n      \"case_id\": \"rx-003\",\n      \"input\": {\"处方用法用量\": \"遵医嘱\", \"药品\": \"阿莫西林胶囊\"},\n      \"expect\": {\"拦截\": true, \"规则\": \"规范性审核：用法用量表述须清楚，不得用「遵医嘱」含糊字句\"},\n      \"basis\": \"审核三层次 §1-2\",\n      \"confidence\": \"official\"\n    }",
+    "input_origin": "corpus_case",
+    "source_sha256": "f008be85b62c232e19015deb55dc775db3573c8d8292cb8bb818e21e07e07e2e",
+    "rule_source_file": "domain/rules/处方审核规则体系.md",
+    "rule_doc_no": "国卫办医发〔2018〕14号 / 卫生部令第53号",
+    "rule_anchor": "§1 审核三层次 第 2 条（规范性审核）",
+    "rule_excerpt": "用法用量表述清楚，不得用\"遵医嘱\"\"自用\"含糊字句；儿童处方写实际年龄，婴幼儿写日/月龄或体重；超量使用注明原因或再次签字。"
+  },
+  "source_file": "domain/cases/prescription_review_cases.json",
+  "source_doc_no": "国卫办医发〔2018〕14号 / 卫生部令第53号",
+  "source_anchor": "cases[rx-003]（依据 审核三层次 §1-2，confidence=official）"
+}

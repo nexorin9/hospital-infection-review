@@ -1,0 +1,1822 @@
+[
+  {
+    "id": "synthetic-medication-0002",
+    "patient_id": "synthetic-patient-0001",
+    "encounter_id": "synthetic-encounter-0002",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-01-03T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0004",
+    "patient_id": "synthetic-patient-0002",
+    "encounter_id": "synthetic-encounter-0004",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-01-05T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0006",
+    "patient_id": "synthetic-patient-0003",
+    "encounter_id": "synthetic-encounter-0006",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-01-07T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0008",
+    "patient_id": "synthetic-patient-0004",
+    "encounter_id": "synthetic-encounter-0008",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-01-09T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0010",
+    "patient_id": "synthetic-patient-0005",
+    "encounter_id": "synthetic-encounter-0010",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-01-11T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0012",
+    "patient_id": "synthetic-patient-0006",
+    "encounter_id": "synthetic-encounter-0012",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-01-13T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0014",
+    "patient_id": "synthetic-patient-0007",
+    "encounter_id": "synthetic-encounter-0014",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-01-15T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0016",
+    "patient_id": "synthetic-patient-0008",
+    "encounter_id": "synthetic-encounter-0016",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-01-17T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0018",
+    "patient_id": "synthetic-patient-0009",
+    "encounter_id": "synthetic-encounter-0018",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-01-19T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0020",
+    "patient_id": "synthetic-patient-0010",
+    "encounter_id": "synthetic-encounter-0020",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-01-21T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0022",
+    "patient_id": "synthetic-patient-0011",
+    "encounter_id": "synthetic-encounter-0022",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-01-23T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0024",
+    "patient_id": "synthetic-patient-0012",
+    "encounter_id": "synthetic-encounter-0024",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-01-25T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0026",
+    "patient_id": "synthetic-patient-0013",
+    "encounter_id": "synthetic-encounter-0026",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-01-27T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0028",
+    "patient_id": "synthetic-patient-0014",
+    "encounter_id": "synthetic-encounter-0028",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-01-29T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0030",
+    "patient_id": "synthetic-patient-0015",
+    "encounter_id": "synthetic-encounter-0030",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-01-31T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0032",
+    "patient_id": "synthetic-patient-0016",
+    "encounter_id": "synthetic-encounter-0032",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-02-02T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0034",
+    "patient_id": "synthetic-patient-0017",
+    "encounter_id": "synthetic-encounter-0034",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-02-04T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0036",
+    "patient_id": "synthetic-patient-0018",
+    "encounter_id": "synthetic-encounter-0036",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-02-06T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0038",
+    "patient_id": "synthetic-patient-0019",
+    "encounter_id": "synthetic-encounter-0038",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-02-08T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0040",
+    "patient_id": "synthetic-patient-0020",
+    "encounter_id": "synthetic-encounter-0040",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-02-10T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0042",
+    "patient_id": "synthetic-patient-0021",
+    "encounter_id": "synthetic-encounter-0042",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-02-12T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0044",
+    "patient_id": "synthetic-patient-0022",
+    "encounter_id": "synthetic-encounter-0044",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-02-14T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0046",
+    "patient_id": "synthetic-patient-0023",
+    "encounter_id": "synthetic-encounter-0046",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-02-16T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0048",
+    "patient_id": "synthetic-patient-0024",
+    "encounter_id": "synthetic-encounter-0048",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-02-18T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0050",
+    "patient_id": "synthetic-patient-0025",
+    "encounter_id": "synthetic-encounter-0050",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-02-20T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0052",
+    "patient_id": "synthetic-patient-0026",
+    "encounter_id": "synthetic-encounter-0052",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-02-22T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0054",
+    "patient_id": "synthetic-patient-0027",
+    "encounter_id": "synthetic-encounter-0054",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-02-24T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0056",
+    "patient_id": "synthetic-patient-0028",
+    "encounter_id": "synthetic-encounter-0056",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-02-26T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0058",
+    "patient_id": "synthetic-patient-0029",
+    "encounter_id": "synthetic-encounter-0058",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-02-28T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0060",
+    "patient_id": "synthetic-patient-0030",
+    "encounter_id": "synthetic-encounter-0060",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-03-02T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0062",
+    "patient_id": "synthetic-patient-0031",
+    "encounter_id": "synthetic-encounter-0062",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-03-04T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0064",
+    "patient_id": "synthetic-patient-0032",
+    "encounter_id": "synthetic-encounter-0064",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-03-06T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0066",
+    "patient_id": "synthetic-patient-0033",
+    "encounter_id": "synthetic-encounter-0066",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-03-08T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0068",
+    "patient_id": "synthetic-patient-0034",
+    "encounter_id": "synthetic-encounter-0068",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-03-10T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0070",
+    "patient_id": "synthetic-patient-0035",
+    "encounter_id": "synthetic-encounter-0070",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-03-12T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0072",
+    "patient_id": "synthetic-patient-0036",
+    "encounter_id": "synthetic-encounter-0072",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-03-14T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0074",
+    "patient_id": "synthetic-patient-0037",
+    "encounter_id": "synthetic-encounter-0074",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-03-16T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0076",
+    "patient_id": "synthetic-patient-0038",
+    "encounter_id": "synthetic-encounter-0076",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-03-18T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0078",
+    "patient_id": "synthetic-patient-0039",
+    "encounter_id": "synthetic-encounter-0078",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-03-20T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0080",
+    "patient_id": "synthetic-patient-0040",
+    "encounter_id": "synthetic-encounter-0080",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-03-22T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0082",
+    "patient_id": "synthetic-patient-0041",
+    "encounter_id": "synthetic-encounter-0082",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-03-24T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0084",
+    "patient_id": "synthetic-patient-0042",
+    "encounter_id": "synthetic-encounter-0084",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-03-26T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0086",
+    "patient_id": "synthetic-patient-0043",
+    "encounter_id": "synthetic-encounter-0086",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-03-28T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0088",
+    "patient_id": "synthetic-patient-0044",
+    "encounter_id": "synthetic-encounter-0088",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-03-30T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0090",
+    "patient_id": "synthetic-patient-0045",
+    "encounter_id": "synthetic-encounter-0090",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-04-01T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0092",
+    "patient_id": "synthetic-patient-0046",
+    "encounter_id": "synthetic-encounter-0092",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-04-03T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0094",
+    "patient_id": "synthetic-patient-0047",
+    "encounter_id": "synthetic-encounter-0094",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-04-05T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0096",
+    "patient_id": "synthetic-patient-0048",
+    "encounter_id": "synthetic-encounter-0096",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-04-07T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0098",
+    "patient_id": "synthetic-patient-0049",
+    "encounter_id": "synthetic-encounter-0098",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-04-09T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0100",
+    "patient_id": "synthetic-patient-0050",
+    "encounter_id": "synthetic-encounter-0100",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-04-11T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0102",
+    "patient_id": "synthetic-patient-0051",
+    "encounter_id": "synthetic-encounter-0102",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-04-13T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0104",
+    "patient_id": "synthetic-patient-0052",
+    "encounter_id": "synthetic-encounter-0104",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-04-15T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0106",
+    "patient_id": "synthetic-patient-0053",
+    "encounter_id": "synthetic-encounter-0106",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-04-17T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0108",
+    "patient_id": "synthetic-patient-0054",
+    "encounter_id": "synthetic-encounter-0108",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-04-19T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0110",
+    "patient_id": "synthetic-patient-0055",
+    "encounter_id": "synthetic-encounter-0110",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-04-21T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0112",
+    "patient_id": "synthetic-patient-0056",
+    "encounter_id": "synthetic-encounter-0112",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-04-23T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0114",
+    "patient_id": "synthetic-patient-0057",
+    "encounter_id": "synthetic-encounter-0114",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-04-25T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0116",
+    "patient_id": "synthetic-patient-0058",
+    "encounter_id": "synthetic-encounter-0116",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-04-27T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0118",
+    "patient_id": "synthetic-patient-0059",
+    "encounter_id": "synthetic-encounter-0118",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-04-29T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0120",
+    "patient_id": "synthetic-patient-0060",
+    "encounter_id": "synthetic-encounter-0120",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-05-01T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0122",
+    "patient_id": "synthetic-patient-0061",
+    "encounter_id": "synthetic-encounter-0122",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-05-03T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0124",
+    "patient_id": "synthetic-patient-0062",
+    "encounter_id": "synthetic-encounter-0124",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-05-05T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0126",
+    "patient_id": "synthetic-patient-0063",
+    "encounter_id": "synthetic-encounter-0126",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-05-07T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0128",
+    "patient_id": "synthetic-patient-0064",
+    "encounter_id": "synthetic-encounter-0128",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-05-09T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0130",
+    "patient_id": "synthetic-patient-0065",
+    "encounter_id": "synthetic-encounter-0130",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-05-11T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0132",
+    "patient_id": "synthetic-patient-0066",
+    "encounter_id": "synthetic-encounter-0132",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-05-13T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0134",
+    "patient_id": "synthetic-patient-0067",
+    "encounter_id": "synthetic-encounter-0134",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-05-15T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0136",
+    "patient_id": "synthetic-patient-0068",
+    "encounter_id": "synthetic-encounter-0136",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-05-17T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0138",
+    "patient_id": "synthetic-patient-0069",
+    "encounter_id": "synthetic-encounter-0138",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-05-19T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0140",
+    "patient_id": "synthetic-patient-0070",
+    "encounter_id": "synthetic-encounter-0140",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-05-21T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0142",
+    "patient_id": "synthetic-patient-0071",
+    "encounter_id": "synthetic-encounter-0142",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-05-23T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0144",
+    "patient_id": "synthetic-patient-0072",
+    "encounter_id": "synthetic-encounter-0144",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-05-25T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0146",
+    "patient_id": "synthetic-patient-0073",
+    "encounter_id": "synthetic-encounter-0146",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-05-27T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0148",
+    "patient_id": "synthetic-patient-0074",
+    "encounter_id": "synthetic-encounter-0148",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-05-29T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0150",
+    "patient_id": "synthetic-patient-0075",
+    "encounter_id": "synthetic-encounter-0150",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-05-31T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0152",
+    "patient_id": "synthetic-patient-0076",
+    "encounter_id": "synthetic-encounter-0152",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-06-02T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0154",
+    "patient_id": "synthetic-patient-0077",
+    "encounter_id": "synthetic-encounter-0154",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-06-04T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0156",
+    "patient_id": "synthetic-patient-0078",
+    "encounter_id": "synthetic-encounter-0156",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-06-06T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0158",
+    "patient_id": "synthetic-patient-0079",
+    "encounter_id": "synthetic-encounter-0158",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-06-08T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0160",
+    "patient_id": "synthetic-patient-0080",
+    "encounter_id": "synthetic-encounter-0160",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-06-10T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0162",
+    "patient_id": "synthetic-patient-0081",
+    "encounter_id": "synthetic-encounter-0162",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-06-12T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0164",
+    "patient_id": "synthetic-patient-0082",
+    "encounter_id": "synthetic-encounter-0164",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-06-14T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0166",
+    "patient_id": "synthetic-patient-0083",
+    "encounter_id": "synthetic-encounter-0166",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-06-16T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0168",
+    "patient_id": "synthetic-patient-0084",
+    "encounter_id": "synthetic-encounter-0168",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-06-18T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0170",
+    "patient_id": "synthetic-patient-0085",
+    "encounter_id": "synthetic-encounter-0170",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-06-20T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0172",
+    "patient_id": "synthetic-patient-0086",
+    "encounter_id": "synthetic-encounter-0172",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-06-22T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0174",
+    "patient_id": "synthetic-patient-0087",
+    "encounter_id": "synthetic-encounter-0174",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-06-24T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0176",
+    "patient_id": "synthetic-patient-0088",
+    "encounter_id": "synthetic-encounter-0176",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-06-26T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0178",
+    "patient_id": "synthetic-patient-0089",
+    "encounter_id": "synthetic-encounter-0178",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-06-28T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0180",
+    "patient_id": "synthetic-patient-0090",
+    "encounter_id": "synthetic-encounter-0180",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-06-30T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0182",
+    "patient_id": "synthetic-patient-0091",
+    "encounter_id": "synthetic-encounter-0182",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-07-02T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0184",
+    "patient_id": "synthetic-patient-0092",
+    "encounter_id": "synthetic-encounter-0184",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-07-04T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0186",
+    "patient_id": "synthetic-patient-0093",
+    "encounter_id": "synthetic-encounter-0186",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-07-06T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0188",
+    "patient_id": "synthetic-patient-0094",
+    "encounter_id": "synthetic-encounter-0188",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-07-08T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0190",
+    "patient_id": "synthetic-patient-0095",
+    "encounter_id": "synthetic-encounter-0190",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-07-10T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0192",
+    "patient_id": "synthetic-patient-0096",
+    "encounter_id": "synthetic-encounter-0192",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-07-12T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0194",
+    "patient_id": "synthetic-patient-0097",
+    "encounter_id": "synthetic-encounter-0194",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-07-14T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0196",
+    "patient_id": "synthetic-patient-0098",
+    "encounter_id": "synthetic-encounter-0196",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-07-16T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0198",
+    "patient_id": "synthetic-patient-0099",
+    "encounter_id": "synthetic-encounter-0198",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-07-18T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0200",
+    "patient_id": "synthetic-patient-0100",
+    "encounter_id": "synthetic-encounter-0200",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-07-20T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0202",
+    "patient_id": "synthetic-patient-0101",
+    "encounter_id": "synthetic-encounter-0202",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-07-22T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0204",
+    "patient_id": "synthetic-patient-0102",
+    "encounter_id": "synthetic-encounter-0204",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-07-24T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0206",
+    "patient_id": "synthetic-patient-0103",
+    "encounter_id": "synthetic-encounter-0206",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-07-26T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0208",
+    "patient_id": "synthetic-patient-0104",
+    "encounter_id": "synthetic-encounter-0208",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-07-28T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0210",
+    "patient_id": "synthetic-patient-0105",
+    "encounter_id": "synthetic-encounter-0210",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-07-30T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0212",
+    "patient_id": "synthetic-patient-0106",
+    "encounter_id": "synthetic-encounter-0212",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-08-01T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0214",
+    "patient_id": "synthetic-patient-0107",
+    "encounter_id": "synthetic-encounter-0214",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-08-03T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0216",
+    "patient_id": "synthetic-patient-0108",
+    "encounter_id": "synthetic-encounter-0216",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-08-05T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0218",
+    "patient_id": "synthetic-patient-0109",
+    "encounter_id": "synthetic-encounter-0218",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-08-07T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0220",
+    "patient_id": "synthetic-patient-0110",
+    "encounter_id": "synthetic-encounter-0220",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-08-09T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0222",
+    "patient_id": "synthetic-patient-0111",
+    "encounter_id": "synthetic-encounter-0222",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-08-11T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0224",
+    "patient_id": "synthetic-patient-0112",
+    "encounter_id": "synthetic-encounter-0224",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-08-13T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0226",
+    "patient_id": "synthetic-patient-0113",
+    "encounter_id": "synthetic-encounter-0226",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-08-15T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0228",
+    "patient_id": "synthetic-patient-0114",
+    "encounter_id": "synthetic-encounter-0228",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-08-17T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0230",
+    "patient_id": "synthetic-patient-0115",
+    "encounter_id": "synthetic-encounter-0230",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-08-19T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0232",
+    "patient_id": "synthetic-patient-0116",
+    "encounter_id": "synthetic-encounter-0232",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-08-21T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0234",
+    "patient_id": "synthetic-patient-0117",
+    "encounter_id": "synthetic-encounter-0234",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-08-23T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0236",
+    "patient_id": "synthetic-patient-0118",
+    "encounter_id": "synthetic-encounter-0236",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-08-25T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0238",
+    "patient_id": "synthetic-patient-0119",
+    "encounter_id": "synthetic-encounter-0238",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-08-27T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0240",
+    "patient_id": "synthetic-patient-0120",
+    "encounter_id": "synthetic-encounter-0240",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-08-29T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0242",
+    "patient_id": "synthetic-patient-0121",
+    "encounter_id": "synthetic-encounter-0242",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-08-31T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0244",
+    "patient_id": "synthetic-patient-0122",
+    "encounter_id": "synthetic-encounter-0244",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-09-02T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0246",
+    "patient_id": "synthetic-patient-0123",
+    "encounter_id": "synthetic-encounter-0246",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-09-04T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0248",
+    "patient_id": "synthetic-patient-0124",
+    "encounter_id": "synthetic-encounter-0248",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-09-06T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0250",
+    "patient_id": "synthetic-patient-0125",
+    "encounter_id": "synthetic-encounter-0250",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-09-08T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0252",
+    "patient_id": "synthetic-patient-0126",
+    "encounter_id": "synthetic-encounter-0252",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-09-10T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0254",
+    "patient_id": "synthetic-patient-0127",
+    "encounter_id": "synthetic-encounter-0254",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-09-12T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0256",
+    "patient_id": "synthetic-patient-0128",
+    "encounter_id": "synthetic-encounter-0256",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-09-14T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0258",
+    "patient_id": "synthetic-patient-0129",
+    "encounter_id": "synthetic-encounter-0258",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-09-16T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0260",
+    "patient_id": "synthetic-patient-0130",
+    "encounter_id": "synthetic-encounter-0260",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-09-18T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0262",
+    "patient_id": "synthetic-patient-0131",
+    "encounter_id": "synthetic-encounter-0262",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-09-20T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0264",
+    "patient_id": "synthetic-patient-0132",
+    "encounter_id": "synthetic-encounter-0264",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-09-22T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0266",
+    "patient_id": "synthetic-patient-0133",
+    "encounter_id": "synthetic-encounter-0266",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-09-24T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0268",
+    "patient_id": "synthetic-patient-0134",
+    "encounter_id": "synthetic-encounter-0268",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-09-26T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0270",
+    "patient_id": "synthetic-patient-0135",
+    "encounter_id": "synthetic-encounter-0270",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-09-28T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0272",
+    "patient_id": "synthetic-patient-0136",
+    "encounter_id": "synthetic-encounter-0272",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-09-30T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0274",
+    "patient_id": "synthetic-patient-0137",
+    "encounter_id": "synthetic-encounter-0274",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-10-02T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0276",
+    "patient_id": "synthetic-patient-0138",
+    "encounter_id": "synthetic-encounter-0276",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-10-04T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0278",
+    "patient_id": "synthetic-patient-0139",
+    "encounter_id": "synthetic-encounter-0278",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-10-06T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0280",
+    "patient_id": "synthetic-patient-0140",
+    "encounter_id": "synthetic-encounter-0280",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-10-08T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0282",
+    "patient_id": "synthetic-patient-0141",
+    "encounter_id": "synthetic-encounter-0282",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-10-10T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0284",
+    "patient_id": "synthetic-patient-0142",
+    "encounter_id": "synthetic-encounter-0284",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-10-12T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0286",
+    "patient_id": "synthetic-patient-0143",
+    "encounter_id": "synthetic-encounter-0286",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-10-14T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0288",
+    "patient_id": "synthetic-patient-0144",
+    "encounter_id": "synthetic-encounter-0288",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-10-16T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0290",
+    "patient_id": "synthetic-patient-0145",
+    "encounter_id": "synthetic-encounter-0290",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-10-18T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0292",
+    "patient_id": "synthetic-patient-0146",
+    "encounter_id": "synthetic-encounter-0292",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-10-20T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0294",
+    "patient_id": "synthetic-patient-0147",
+    "encounter_id": "synthetic-encounter-0294",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-10-22T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0296",
+    "patient_id": "synthetic-patient-0148",
+    "encounter_id": "synthetic-encounter-0296",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-10-24T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0298",
+    "patient_id": "synthetic-patient-0149",
+    "encounter_id": "synthetic-encounter-0298",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-10-26T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0300",
+    "patient_id": "synthetic-patient-0150",
+    "encounter_id": "synthetic-encounter-0300",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-01-01T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0302",
+    "patient_id": "synthetic-patient-0151",
+    "encounter_id": "synthetic-encounter-0302",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-01-03T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0304",
+    "patient_id": "synthetic-patient-0152",
+    "encounter_id": "synthetic-encounter-0304",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-01-05T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0306",
+    "patient_id": "synthetic-patient-0153",
+    "encounter_id": "synthetic-encounter-0306",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-01-07T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0308",
+    "patient_id": "synthetic-patient-0154",
+    "encounter_id": "synthetic-encounter-0308",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-01-09T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0310",
+    "patient_id": "synthetic-patient-0155",
+    "encounter_id": "synthetic-encounter-0310",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-01-11T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0312",
+    "patient_id": "synthetic-patient-0156",
+    "encounter_id": "synthetic-encounter-0312",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-01-13T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0314",
+    "patient_id": "synthetic-patient-0157",
+    "encounter_id": "synthetic-encounter-0314",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-01-15T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0316",
+    "patient_id": "synthetic-patient-0158",
+    "encounter_id": "synthetic-encounter-0316",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-01-17T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0318",
+    "patient_id": "synthetic-patient-0159",
+    "encounter_id": "synthetic-encounter-0318",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-01-19T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0320",
+    "patient_id": "synthetic-patient-0160",
+    "encounter_id": "synthetic-encounter-0320",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-01-21T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0322",
+    "patient_id": "synthetic-patient-0161",
+    "encounter_id": "synthetic-encounter-0322",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-01-23T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0324",
+    "patient_id": "synthetic-patient-0162",
+    "encounter_id": "synthetic-encounter-0324",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-01-25T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0326",
+    "patient_id": "synthetic-patient-0163",
+    "encounter_id": "synthetic-encounter-0326",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-01-27T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0328",
+    "patient_id": "synthetic-patient-0164",
+    "encounter_id": "synthetic-encounter-0328",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-01-29T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0330",
+    "patient_id": "synthetic-patient-0165",
+    "encounter_id": "synthetic-encounter-0330",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-01-31T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0332",
+    "patient_id": "synthetic-patient-0166",
+    "encounter_id": "synthetic-encounter-0332",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-02-02T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0334",
+    "patient_id": "synthetic-patient-0167",
+    "encounter_id": "synthetic-encounter-0334",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-02-04T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0336",
+    "patient_id": "synthetic-patient-0168",
+    "encounter_id": "synthetic-encounter-0336",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-02-06T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0338",
+    "patient_id": "synthetic-patient-0169",
+    "encounter_id": "synthetic-encounter-0338",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-02-08T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0340",
+    "patient_id": "synthetic-patient-0170",
+    "encounter_id": "synthetic-encounter-0340",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-02-10T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0342",
+    "patient_id": "synthetic-patient-0171",
+    "encounter_id": "synthetic-encounter-0342",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-02-12T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0344",
+    "patient_id": "synthetic-patient-0172",
+    "encounter_id": "synthetic-encounter-0344",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-02-14T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0346",
+    "patient_id": "synthetic-patient-0173",
+    "encounter_id": "synthetic-encounter-0346",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-02-16T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0348",
+    "patient_id": "synthetic-patient-0174",
+    "encounter_id": "synthetic-encounter-0348",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-02-18T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0350",
+    "patient_id": "synthetic-patient-0175",
+    "encounter_id": "synthetic-encounter-0350",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-02-20T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0352",
+    "patient_id": "synthetic-patient-0176",
+    "encounter_id": "synthetic-encounter-0352",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-02-22T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0354",
+    "patient_id": "synthetic-patient-0177",
+    "encounter_id": "synthetic-encounter-0354",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-02-24T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0356",
+    "patient_id": "synthetic-patient-0178",
+    "encounter_id": "synthetic-encounter-0356",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-02-26T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0358",
+    "patient_id": "synthetic-patient-0179",
+    "encounter_id": "synthetic-encounter-0358",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-02-28T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0360",
+    "patient_id": "synthetic-patient-0180",
+    "encounter_id": "synthetic-encounter-0360",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-03-02T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0362",
+    "patient_id": "synthetic-patient-0181",
+    "encounter_id": "synthetic-encounter-0362",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-03-04T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0364",
+    "patient_id": "synthetic-patient-0182",
+    "encounter_id": "synthetic-encounter-0364",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-03-06T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0366",
+    "patient_id": "synthetic-patient-0183",
+    "encounter_id": "synthetic-encounter-0366",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-03-08T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0368",
+    "patient_id": "synthetic-patient-0184",
+    "encounter_id": "synthetic-encounter-0368",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-03-10T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0370",
+    "patient_id": "synthetic-patient-0185",
+    "encounter_id": "synthetic-encounter-0370",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-03-12T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0372",
+    "patient_id": "synthetic-patient-0186",
+    "encounter_id": "synthetic-encounter-0372",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-03-14T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0374",
+    "patient_id": "synthetic-patient-0187",
+    "encounter_id": "synthetic-encounter-0374",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-03-16T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0376",
+    "patient_id": "synthetic-patient-0188",
+    "encounter_id": "synthetic-encounter-0376",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-03-18T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0378",
+    "patient_id": "synthetic-patient-0189",
+    "encounter_id": "synthetic-encounter-0378",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-03-20T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0380",
+    "patient_id": "synthetic-patient-0190",
+    "encounter_id": "synthetic-encounter-0380",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-03-22T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0382",
+    "patient_id": "synthetic-patient-0191",
+    "encounter_id": "synthetic-encounter-0382",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-03-24T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0384",
+    "patient_id": "synthetic-patient-0192",
+    "encounter_id": "synthetic-encounter-0384",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-03-26T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0386",
+    "patient_id": "synthetic-patient-0193",
+    "encounter_id": "synthetic-encounter-0386",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-03-28T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0388",
+    "patient_id": "synthetic-patient-0194",
+    "encounter_id": "synthetic-encounter-0388",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-03-30T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0390",
+    "patient_id": "synthetic-patient-0195",
+    "encounter_id": "synthetic-encounter-0390",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-04-01T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0392",
+    "patient_id": "synthetic-patient-0196",
+    "encounter_id": "synthetic-encounter-0392",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-04-03T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0394",
+    "patient_id": "synthetic-patient-0197",
+    "encounter_id": "synthetic-encounter-0394",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-04-05T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0396",
+    "patient_id": "synthetic-patient-0198",
+    "encounter_id": "synthetic-encounter-0396",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-04-07T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0398",
+    "patient_id": "synthetic-patient-0199",
+    "encounter_id": "synthetic-encounter-0398",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-04-09T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0400",
+    "patient_id": "synthetic-patient-0200",
+    "encounter_id": "synthetic-encounter-0400",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-04-11T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0402",
+    "patient_id": "synthetic-patient-0201",
+    "encounter_id": "synthetic-encounter-0402",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-04-13T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0404",
+    "patient_id": "synthetic-patient-0202",
+    "encounter_id": "synthetic-encounter-0404",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-04-15T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0406",
+    "patient_id": "synthetic-patient-0203",
+    "encounter_id": "synthetic-encounter-0406",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-04-17T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0408",
+    "patient_id": "synthetic-patient-0204",
+    "encounter_id": "synthetic-encounter-0408",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-04-19T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0410",
+    "patient_id": "synthetic-patient-0205",
+    "encounter_id": "synthetic-encounter-0410",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-04-21T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0412",
+    "patient_id": "synthetic-patient-0206",
+    "encounter_id": "synthetic-encounter-0412",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-04-23T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0414",
+    "patient_id": "synthetic-patient-0207",
+    "encounter_id": "synthetic-encounter-0414",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-04-25T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0416",
+    "patient_id": "synthetic-patient-0208",
+    "encounter_id": "synthetic-encounter-0416",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-04-27T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0418",
+    "patient_id": "synthetic-patient-0209",
+    "encounter_id": "synthetic-encounter-0418",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-04-29T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0420",
+    "patient_id": "synthetic-patient-0210",
+    "encounter_id": "synthetic-encounter-0420",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-05-01T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0422",
+    "patient_id": "synthetic-patient-0211",
+    "encounter_id": "synthetic-encounter-0422",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-05-03T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0424",
+    "patient_id": "synthetic-patient-0212",
+    "encounter_id": "synthetic-encounter-0424",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-05-05T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0426",
+    "patient_id": "synthetic-patient-0213",
+    "encounter_id": "synthetic-encounter-0426",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-05-07T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0428",
+    "patient_id": "synthetic-patient-0214",
+    "encounter_id": "synthetic-encounter-0428",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-05-09T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0430",
+    "patient_id": "synthetic-patient-0215",
+    "encounter_id": "synthetic-encounter-0430",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-05-11T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0432",
+    "patient_id": "synthetic-patient-0216",
+    "encounter_id": "synthetic-encounter-0432",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-05-13T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0434",
+    "patient_id": "synthetic-patient-0217",
+    "encounter_id": "synthetic-encounter-0434",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-05-15T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0436",
+    "patient_id": "synthetic-patient-0218",
+    "encounter_id": "synthetic-encounter-0436",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-05-17T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0438",
+    "patient_id": "synthetic-patient-0219",
+    "encounter_id": "synthetic-encounter-0438",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-05-19T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0440",
+    "patient_id": "synthetic-patient-0220",
+    "encounter_id": "synthetic-encounter-0440",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-05-21T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0442",
+    "patient_id": "synthetic-patient-0221",
+    "encounter_id": "synthetic-encounter-0442",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-05-23T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0444",
+    "patient_id": "synthetic-patient-0222",
+    "encounter_id": "synthetic-encounter-0444",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-05-25T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0446",
+    "patient_id": "synthetic-patient-0223",
+    "encounter_id": "synthetic-encounter-0446",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-05-27T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0448",
+    "patient_id": "synthetic-patient-0224",
+    "encounter_id": "synthetic-encounter-0448",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-05-29T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0450",
+    "patient_id": "synthetic-patient-0225",
+    "encounter_id": "synthetic-encounter-0450",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-05-31T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0452",
+    "patient_id": "synthetic-patient-0226",
+    "encounter_id": "synthetic-encounter-0452",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-06-02T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0454",
+    "patient_id": "synthetic-patient-0227",
+    "encounter_id": "synthetic-encounter-0454",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-06-04T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0456",
+    "patient_id": "synthetic-patient-0228",
+    "encounter_id": "synthetic-encounter-0456",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-06-06T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0458",
+    "patient_id": "synthetic-patient-0229",
+    "encounter_id": "synthetic-encounter-0458",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-06-08T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0460",
+    "patient_id": "synthetic-patient-0230",
+    "encounter_id": "synthetic-encounter-0460",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-06-10T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0462",
+    "patient_id": "synthetic-patient-0231",
+    "encounter_id": "synthetic-encounter-0462",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-06-12T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0464",
+    "patient_id": "synthetic-patient-0232",
+    "encounter_id": "synthetic-encounter-0464",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-06-14T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0466",
+    "patient_id": "synthetic-patient-0233",
+    "encounter_id": "synthetic-encounter-0466",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-06-16T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0468",
+    "patient_id": "synthetic-patient-0234",
+    "encounter_id": "synthetic-encounter-0468",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-06-18T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0470",
+    "patient_id": "synthetic-patient-0235",
+    "encounter_id": "synthetic-encounter-0470",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-06-20T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0472",
+    "patient_id": "synthetic-patient-0236",
+    "encounter_id": "synthetic-encounter-0472",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-06-22T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0474",
+    "patient_id": "synthetic-patient-0237",
+    "encounter_id": "synthetic-encounter-0474",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-06-24T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0476",
+    "patient_id": "synthetic-patient-0238",
+    "encounter_id": "synthetic-encounter-0476",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-06-26T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0478",
+    "patient_id": "synthetic-patient-0239",
+    "encounter_id": "synthetic-encounter-0478",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-06-28T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0480",
+    "patient_id": "synthetic-patient-0240",
+    "encounter_id": "synthetic-encounter-0480",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-06-30T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0482",
+    "patient_id": "synthetic-patient-0241",
+    "encounter_id": "synthetic-encounter-0482",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-07-02T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0484",
+    "patient_id": "synthetic-patient-0242",
+    "encounter_id": "synthetic-encounter-0484",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-07-04T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0486",
+    "patient_id": "synthetic-patient-0243",
+    "encounter_id": "synthetic-encounter-0486",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-07-06T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0488",
+    "patient_id": "synthetic-patient-0244",
+    "encounter_id": "synthetic-encounter-0488",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-07-08T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0490",
+    "patient_id": "synthetic-patient-0245",
+    "encounter_id": "synthetic-encounter-0490",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-07-10T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0492",
+    "patient_id": "synthetic-patient-0246",
+    "encounter_id": "synthetic-encounter-0492",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-07-12T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0494",
+    "patient_id": "synthetic-patient-0247",
+    "encounter_id": "synthetic-encounter-0494",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-07-14T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0496",
+    "patient_id": "synthetic-patient-0248",
+    "encounter_id": "synthetic-encounter-0496",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-07-16T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0498",
+    "patient_id": "synthetic-patient-0249",
+    "encounter_id": "synthetic-encounter-0498",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-07-18T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0500",
+    "patient_id": "synthetic-patient-0250",
+    "encounter_id": "synthetic-encounter-0500",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-07-20T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0502",
+    "patient_id": "synthetic-patient-0251",
+    "encounter_id": "synthetic-encounter-0502",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-07-22T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0504",
+    "patient_id": "synthetic-patient-0252",
+    "encounter_id": "synthetic-encounter-0504",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-07-24T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0506",
+    "patient_id": "synthetic-patient-0253",
+    "encounter_id": "synthetic-encounter-0506",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-07-26T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0508",
+    "patient_id": "synthetic-patient-0254",
+    "encounter_id": "synthetic-encounter-0508",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-07-28T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0510",
+    "patient_id": "synthetic-patient-0255",
+    "encounter_id": "synthetic-encounter-0510",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-07-30T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0512",
+    "patient_id": "synthetic-patient-0256",
+    "encounter_id": "synthetic-encounter-0512",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-08-01T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0514",
+    "patient_id": "synthetic-patient-0257",
+    "encounter_id": "synthetic-encounter-0514",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-08-03T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0516",
+    "patient_id": "synthetic-patient-0258",
+    "encounter_id": "synthetic-encounter-0516",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-08-05T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0518",
+    "patient_id": "synthetic-patient-0259",
+    "encounter_id": "synthetic-encounter-0518",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-08-07T12:00:00"
+  },
+  {
+    "id": "synthetic-medication-0520",
+    "patient_id": "synthetic-patient-0260",
+    "encounter_id": "synthetic-encounter-0520",
+    "description": "Antimicrobial agent",
+    "start_time": "2025-08-09T12:00:00"
+  }
+]

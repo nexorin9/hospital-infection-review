@@ -1,0 +1,5 @@
+{
+  "source_kind": "synthetic_schema_compatible",
+  "note": "本机无 Java/Synthea 运行时；按 Synthea 导出 schema 本地合成，非 Synthea 引擎输出",
+  "license_note": "生成脚本与数据为本仓库自有，不复制 Synthea 代码"
+}

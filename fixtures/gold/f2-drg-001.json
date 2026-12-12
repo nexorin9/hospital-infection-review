@@ -1,0 +1,42 @@
+{
+  "case_id": "f2-drg-001",
+  "family": "drg_pregroup",
+  "title": "急性阑尾炎 → MDCG（外科）",
+  "input": {
+    "主诊断": "急性阑尾炎",
+    "主要操作": "腹腔镜下阑尾切除术",
+    "年龄": 34
+  },
+  "expect": {
+    "verdict": "判不出",
+    "check": "先期分组与感染相关判定",
+    "detail": {
+      "先期分组": null,
+      "治疗方式": "外科",
+      "感染相关": false
+    }
+  },
+  "negative": true,
+  "is_negative": true,
+  "sample_type": "negative",
+  "corpus_expect": {
+    "MDC": "MDCG",
+    "类型": "外科",
+    "理由": "消化系统疾病 + 手术室手术"
+  },
+  "basis": {
+    "source_file": "domain/cases/drg_mdc_cases.json",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "cases[drg-001]（依据 26 个 MDC 表；ADRG 按治疗方式分外科/操作/内科三类）",
+    "source_excerpt": "{\n      \"case_id\": \"drg-001\",\n      \"input\": {\"主诊断\": \"急性阑尾炎\", \"主要操作\": \"腹腔镜下阑尾切除术\", \"年龄\": 34},\n      \"expect\": {\"MDC\": \"MDCG\", \"类型\": \"外科\", \"理由\": \"消化系统疾病 + 手术室手术\"},\n      \"basis\": \"26 个 MDC 表；ADRG 按治疗方式分外科/操作/内科三类\",\n      \"confidence\": \"official\"\n    }",
+    "input_origin": "corpus_case",
+    "source_sha256": "61312a441ee6265f1ab16ecf325aacd95ce82ab8fba5d0105993447eb5c291d6",
+    "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+    "rule_doc_no": "医保办发〔2019〕36号",
+    "rule_anchor": "§2 先期分组（Pre-MDC）",
+    "rule_excerpt": "- 主要诊断或其他诊断为 HIV → MDCY"
+  },
+  "source_file": "domain/cases/drg_mdc_cases.json",
+  "source_doc_no": "医保办发〔2019〕36号",
+  "source_anchor": "cases[drg-001]（依据 26 个 MDC 表；ADRG 按治疗方式分外科/操作/内科三类）"
+}

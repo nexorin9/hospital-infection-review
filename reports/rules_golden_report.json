@@ -1,0 +1,151 @@
+{
+  "generated_at": "2026-12-08T10:21:58+08:00",
+  "golden_path": "samples\\rules_golden\\official_golden.json",
+  "counts": {
+    "total": 23,
+    "passed": 23,
+    "failed": 0,
+    "consistency_rate": 1.0,
+    "fixture_cases": 63
+  },
+  "rows": [
+    {
+      "id": "G-R-MDC-CATEGORY",
+      "source_kind": "official_corpus_verbatim",
+      "passed": true,
+      "mismatches": []
+    },
+    {
+      "id": "G-R-PREGROUP",
+      "source_kind": "official_corpus_verbatim",
+      "passed": true,
+      "mismatches": []
+    },
+    {
+      "id": "G-R-TREATMENT-TYPE",
+      "source_kind": "official_corpus_verbatim",
+      "passed": true,
+      "mismatches": []
+    },
+    {
+      "id": "G-R-SEX-SPLIT",
+      "source_kind": "official_corpus_verbatim",
+      "passed": true,
+      "mismatches": []
+    },
+    {
+      "id": "G-R-ICD-STRUCTURE",
+      "source_kind": "official_corpus_verbatim",
+      "passed": true,
+      "mismatches": []
+    },
+    {
+      "id": "G-R-REPORT-MAIN-DIAG",
+      "source_kind": "official_corpus_verbatim",
+      "passed": true,
+      "mismatches": []
+    },
+    {
+      "id": "G-R-REPORT-DISCHARGE",
+      "source_kind": "official_corpus_verbatim",
+      "passed": true,
+      "mismatches": []
+    },
+    {
+      "id": "G-R-REPORT-FEE-DATE",
+      "source_kind": "official_corpus_verbatim",
+      "passed": true,
+      "mismatches": []
+    },
+    {
+      "id": "G-R-REPORT-NAME-CODE",
+      "source_kind": "official_corpus_verbatim",
+      "passed": true,
+      "mismatches": []
+    },
+    {
+      "id": "G-R-REPORT-ZONE",
+      "source_kind": "official_corpus_verbatim",
+      "passed": true,
+      "mismatches": []
+    },
+    {
+      "id": "G-R-REPORT-REQUIRED",
+      "source_kind": "official_corpus_verbatim",
+      "passed": true,
+      "mismatches": []
+    },
+    {
+      "id": "G-R-REPORT-AMOUNT",
+      "source_kind": "official_corpus_verbatim",
+      "passed": true,
+      "mismatches": []
+    },
+    {
+      "id": "G-R-EVIDENCE-DOC-SET",
+      "source_kind": "official_corpus_verbatim",
+      "passed": true,
+      "mismatches": []
+    },
+    {
+      "id": "G-R-EVIDENCE-TIMELINESS",
+      "source_kind": "official_corpus_verbatim",
+      "passed": true,
+      "mismatches": []
+    },
+    {
+      "id": "G-R-MED-NORMATIVE",
+      "source_kind": "official_corpus_verbatim",
+      "passed": true,
+      "mismatches": []
+    },
+    {
+      "id": "G-R-MED-SKIN-TEST",
+      "source_kind": "official_corpus_verbatim",
+      "passed": true,
+      "mismatches": []
+    },
+    {
+      "id": "G-R-MED-INDICATION",
+      "source_kind": "official_corpus_verbatim",
+      "passed": true,
+      "mismatches": []
+    },
+    {
+      "id": "G-WST-857-48H",
+      "source_kind": "spec_derived",
+      "passed": true,
+      "mismatches": []
+    },
+    {
+      "id": "G-WST-857-14D",
+      "source_kind": "spec_derived",
+      "passed": true,
+      "mismatches": []
+    },
+    {
+      "id": "G-WST-857-APP-A",
+      "source_kind": "spec_derived",
+      "passed": true,
+      "mismatches": []
+    },
+    {
+      "id": "G-WST-312-APP-B",
+      "source_kind": "spec_derived",
+      "passed": true,
+      "mismatches": []
+    },
+    {
+      "id": "G-WST-312-B1",
+      "source_kind": "spec_derived",
+      "passed": true,
+      "mismatches": []
+    },
+    {
+      "id": "G-WST-312-B2",
+      "source_kind": "spec_derived",
+      "passed": true,
+      "mismatches": []
+    }
+  ]
+}

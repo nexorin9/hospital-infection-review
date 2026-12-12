@@ -1,0 +1,42 @@
+{
+  "case_id": "f2-drg-009",
+  "family": "drg_pregroup",
+  "title": "2型糖尿病 → MDCK（内科）",
+  "input": {
+    "主诊断": "2型糖尿病",
+    "主要操作": null,
+    "年龄": 60
+  },
+  "expect": {
+    "verdict": "判不出",
+    "check": "先期分组与感染相关判定",
+    "detail": {
+      "先期分组": null,
+      "治疗方式": "内科",
+      "感染相关": false
+    }
+  },
+  "negative": true,
+  "is_negative": true,
+  "sample_type": "negative",
+  "corpus_expect": {
+    "MDC": "MDCK",
+    "类型": "内科",
+    "理由": "内分泌、营养、代谢疾病，无操作入内科组"
+  },
+  "basis": {
+    "source_file": "domain/cases/drg_mdc_cases.json",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "cases[drg-009]（依据 26 个 MDC 表）",
+    "source_excerpt": "{\n      \"case_id\": \"drg-009\",\n      \"input\": {\"主诊断\": \"2型糖尿病\", \"主要操作\": null, \"年龄\": 60},\n      \"expect\": {\"MDC\": \"MDCK\", \"类型\": \"内科\", \"理由\": \"内分泌、营养、代谢疾病，无操作入内科组\"},\n      \"basis\": \"26 个 MDC 表\",\n      \"confidence\": \"official\"\n    }",
+    "input_origin": "corpus_case",
+    "source_sha256": "61312a441ee6265f1ab16ecf325aacd95ce82ab8fba5d0105993447eb5c291d6",
+    "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+    "rule_doc_no": "医保办发〔2019〕36号",
+    "rule_anchor": "§2 先期分组（Pre-MDC）",
+    "rule_excerpt": "- 主要诊断或其他诊断为 HIV → MDCY"
+  },
+  "source_file": "domain/cases/drg_mdc_cases.json",
+  "source_doc_no": "医保办发〔2019〕36号",
+  "source_anchor": "cases[drg-009]（依据 26 个 MDC 表）"
+}

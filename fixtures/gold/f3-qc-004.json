@@ -1,0 +1,39 @@
+{
+  "case_id": "f3-qc-004",
+  "family": "report_field",
+  "title": "费用日期在住院期间：{'主要诊断': '社区获得性肺炎', '入院时间': '2026-03-01', '出院时间': '2026-03-10', '某费用明细日期': '2026-03-15'}",
+  "input": {
+    "主要诊断": "社区获得性肺炎",
+    "入院时间": "2026-03-01",
+    "出院时间": "2026-03-10",
+    "某费用明细日期": "2026-03-15"
+  },
+  "expect": {
+    "verdict": "拒绝",
+    "check": "费用日期在住院期间",
+    "detail": {}
+  },
+  "negative": true,
+  "is_negative": true,
+  "sample_type": "negative",
+  "corpus_expect": {
+    "通过": false,
+    "校验": "费用日期在住院期间",
+    "原因": "费用发生日期超出住院日期范围"
+  },
+  "basis": {
+    "source_file": "domain/cases/settlement_qc_cases.json",
+    "source_doc_no": "医保办发〔2021〕34号",
+    "source_anchor": "cases[qc-004]（依据 智能审核规则条目 §4-6（负面清单））",
+    "source_excerpt": "{\n      \"case_id\": \"qc-004\",\n      \"input\": {\"主要诊断\": \"社区获得性肺炎\", \"入院时间\": \"2026-03-01\", \"出院时间\": \"2026-03-10\", \"某费用明细日期\": \"2026-03-15\"},\n      \"expect\": {\"通过\": false, \"校验\": \"费用日期在住院期间\", \"原因\": \"费用发生日期超出住院日期范围\"},\n      \"basis\": \"智能审核规则条目 §4-6（负面清单）\",\n      \"confidence\": \"official\"\n    }",
+    "input_origin": "corpus_case",
+    "source_sha256": "dc94afa7dcfbc30042696ad63c54777de09c828c145423a03536f0db440189f5",
+    "rule_source_file": "domain/rules/医保违规负面清单.md",
+    "rule_doc_no": "国务院令第735号 / 武汉市 10 大类负面清单",
+    "rule_anchor": "§4 智能审核规则条目 第 6 条",
+    "rule_excerpt": "**费用日期不在住院期间**：费用发生日期超出住院日期范围，或一次性补传费用明细；"
+  },
+  "source_file": "domain/cases/settlement_qc_cases.json",
+  "source_doc_no": "医保办发〔2021〕34号",
+  "source_anchor": "cases[qc-004]（依据 智能审核规则条目 §4-6（负面清单））"
+}

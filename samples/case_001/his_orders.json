@@ -1,0 +1,27 @@
+{
+  "source": "HIS",
+  "endpoint": "GET {his_base_url}/api/v1/encounters/<ENCOUNTER_REF>/orders",
+  "orders": [
+    {
+      "order_no": "<ORDER_REF_01>",
+      "order_type": "置管",
+      "order_name": "腹腔引流管置入",
+      "start_at": "2025-03-08 16:30",
+      "stop_at": ""
+    },
+    {
+      "order_no": "<ORDER_REF_02>",
+      "order_type": "抗菌药",
+      "order_name": "注射用头孢呋辛钠",
+      "start_at": "2025-03-05 11:00",
+      "stop_at": "2025-03-09 08:00"
+    },
+    {
+      "order_no": "<ORDER_REF_03>",
+      "order_type": "抗菌药",
+      "order_name": "盐酸左氧氟沙星注射液",
+      "start_at": "2025-03-12 10:20",
+      "stop_at": ""
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "manifest_version": "1.0",
+  "generated_by": "scripts/build_gold_fixtures.py",
+  "domain_root": "domain/（仓库根）",
+  "rule_pack": "rules/corpus_rule_pack.json",
+  "counts": {
+    "total": 63,
+    "negative": 54,
+    "positive": 9,
+    "by_family": {
+      "mdc_category": {
+        "total": 26,
+        "negative": 24
+      },
+      "drg_pregroup": {
+        "total": 10,
+        "negative": 9
+      },
+      "report_field": {
+        "total": 11,
+        "negative": 8
+      },
+      "icd_structure": {
+        "total": 5,
+        "negative": 4
+      },
+      "evidence_completeness": {
+        "total": 8,
+        "negative": 6
+      },
+      "medication_evidence": {
+        "total": 3,
+        "negative": 3
+      }
+    }
+  },
+  "layout": {
+    "case_files": "gold/<case_id>.json（每例一个文件）",
+    "aggregate_file": "gold/00-all-cases.json（同一批用例的汇总副本，内容与逐例文件一致）",
+    "note": "counts.total 是**用例条数**（唯一口径），不是文件数；汇总副本不额外计例。"
+  },
+  "corpus_sources": [
+    {
+      "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "doc_no": "医保办发〔2019〕36号",
+      "sha256": "2498978acd6de3f29c08f6082e27ccda21c80ddb38d787460caa027663b56e9d"
+    },
+    {
+      "source_file": "domain/cases/drg_mdc_cases.json",
+      "doc_no": "医保办发〔2019〕36号",
+      "sha256": "61312a441ee6265f1ab16ecf325aacd95ce82ab8fba5d0105993447eb5c291d6"
+    },
+    {
+      "source_file": "domain/cases/settlement_qc_cases.json",
+      "doc_no": "医保办发〔2021〕34号",
+      "sha256": "dc94afa7dcfbc30042696ad63c54777de09c828c145423a03536f0db440189f5"
+    },
+    {
+      "source_file": "domain/cases/prescription_review_cases.json",
+      "doc_no": "国卫办医发〔2018〕14号 / 卫生部令第53号",
+      "sha256": "f008be85b62c232e19015deb55dc775db3573c8d8292cb8bb818e21e07e07e2e"
+    },
+    {
+      "source_file": "domain/dictionaries/医保编码规则_ICD与药品.md",
+      "doc_no": "医保发〔2019〕55号",
+      "sha256": "e7c011b97ac718da02b35047af3ce4ee44918834f3e3f27eb3e0c666427a7ee8"
+    },
+    {
+      "source_file": "domain/dictionaries/医保结算清单字段规范.md",
+      "doc_no": "医保办发〔2021〕34号",
+      "sha256": "0ae28ab47ccd7954dfab8ded1130d89a6bf8514d0e999eef8b0e414425b6d063"
+    },
+    {
+      "source_file": "domain/rules/处方审核规则体系.md",
+      "doc_no": "国卫办医发〔2018〕14号",
+      "sha256": "6eaa81c39a1476e9470a8c7db4ebb6e60a9eae2c4b06c3330b54ad61beab3c6e"
+    },
+    {
+      "source_file": "domain/rules/医保违规负面清单.md",
+      "doc_no": "国务院令第735号 / 武汉市 10 大类负面清单",
+      "sha256": "d4e08656ea74722198dd5287127a62c4ec3699d8f4c6d867ce67898c30bd50a6"
+    },
+    {
+      "source_file": "domain/corpus/records/mr_writing_spec_2010_病历书写基本规范.html",
+      "doc_no": "卫医政发〔2010〕11号",
+      "sha256": "652df8d0c24c7e45865dc87f643f9d6e66a41657272a6ac6b1a5f686fac8dc04"
+    },
+    {
+      "source_file": "domain/corpus/settlement/settlement_list_js_江苏省贯彻结算清单修订通知含修订要点.txt",
+      "doc_no": "苏医保办发〔2021〕38号（贯彻医保办发〔2021〕34号）",
+      "sha256": "26d2d2f6619811e919f812c7b92bec4f1f3382cfb27f65b77920d9fd9f0a11d1"
+    }
+  ]
+}

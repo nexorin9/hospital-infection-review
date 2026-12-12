@@ -1,0 +1,39 @@
+{
+  "case_id": "f3-qc-005",
+  "family": "report_field",
+  "title": "ICD-10 医保版结构：{'诊断代码': 'A09.9', '代码格式': '3位类目+1位亚目+2位延拓码'}",
+  "input": {
+    "诊断代码": "A09.9",
+    "代码格式": "3位类目+1位亚目+2位延拓码"
+  },
+  "expect": {
+    "verdict": "判定成立",
+    "check": "全部通过",
+    "detail": {
+      "失败项": []
+    }
+  },
+  "negative": false,
+  "is_negative": false,
+  "sample_type": "positive",
+  "corpus_expect": {
+    "通过": true,
+    "校验": "ICD-10 医保版结构",
+    "原因": "1 字母+2 数字类目 + 亚目 + 延拓码共 6 位结构合规"
+  },
+  "basis": {
+    "source_file": "domain/cases/settlement_qc_cases.json",
+    "source_doc_no": "医保办发〔2021〕34号",
+    "source_anchor": "cases[qc-005]（依据 domain/dictionaries/医保编码规则_ICD与药品.md §1（医保发〔2019〕55号））",
+    "source_excerpt": "{\n      \"case_id\": \"qc-005\",\n      \"input\": {\"诊断代码\": \"A09.9\", \"代码格式\": \"3位类目+1位亚目+2位延拓码\"},\n      \"expect\": {\"通过\": true, \"校验\": \"ICD-10 医保版结构\", \"原因\": \"1 字母+2 数字类目 + 亚目 + 延拓码共 6 位结构合规\"},\n      \"basis\": \"domain/dictionaries/医保编码规则_ICD与药品.md §1（医保发〔2019〕55号）\",\n      \"confidence\": \"official\"\n    }",
+    "input_origin": "corpus_case",
+    "source_sha256": "dc94afa7dcfbc30042696ad63c54777de09c828c145423a03536f0db440189f5",
+    "rule_source_file": "domain/dictionaries/医保编码规则_ICD与药品.md",
+    "rule_doc_no": "医保发〔2019〕55号",
+    "rule_anchor": "§1 疾病诊断编码（ICD-10 医保版）与 §5 应用要点",
+    "rule_excerpt": "| 第 4 位 | 亚目 | 1 位阿拉伯数字，疾病大类细分 |"
+  },
+  "source_file": "domain/cases/settlement_qc_cases.json",
+  "source_doc_no": "医保办发〔2021〕34号",
+  "source_anchor": "cases[qc-005]（依据 domain/dictionaries/医保编码规则_ICD与药品.md §1（医保发〔2019〕55号））"
+}

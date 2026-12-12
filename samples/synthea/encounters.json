@@ -1,0 +1,4162 @@
+[
+  {
+    "id": "synthetic-encounter-0001",
+    "patient_id": "synthetic-patient-0001",
+    "type": " inpatient ",
+    "start_time": "2025-01-02T08:00:00",
+    "end_time": "2025-01-08T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0002",
+    "patient_id": "synthetic-patient-0001",
+    "type": " inpatient ",
+    "start_time": "2025-01-03T08:00:00",
+    "end_time": "2025-01-09T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0003",
+    "patient_id": "synthetic-patient-0002",
+    "type": " inpatient ",
+    "start_time": "2025-01-04T08:00:00",
+    "end_time": "2025-01-10T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0004",
+    "patient_id": "synthetic-patient-0002",
+    "type": " inpatient ",
+    "start_time": "2025-01-05T08:00:00",
+    "end_time": "2025-01-11T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0005",
+    "patient_id": "synthetic-patient-0003",
+    "type": " inpatient ",
+    "start_time": "2025-01-06T08:00:00",
+    "end_time": "2025-01-12T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0006",
+    "patient_id": "synthetic-patient-0003",
+    "type": " inpatient ",
+    "start_time": "2025-01-07T08:00:00",
+    "end_time": "2025-01-13T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0007",
+    "patient_id": "synthetic-patient-0004",
+    "type": " inpatient ",
+    "start_time": "2025-01-08T08:00:00",
+    "end_time": "2025-01-14T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0008",
+    "patient_id": "synthetic-patient-0004",
+    "type": " inpatient ",
+    "start_time": "2025-01-09T08:00:00",
+    "end_time": "2025-01-15T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0009",
+    "patient_id": "synthetic-patient-0005",
+    "type": " inpatient ",
+    "start_time": "2025-01-10T08:00:00",
+    "end_time": "2025-01-16T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0010",
+    "patient_id": "synthetic-patient-0005",
+    "type": " inpatient ",
+    "start_time": "2025-01-11T08:00:00",
+    "end_time": "2025-01-17T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0011",
+    "patient_id": "synthetic-patient-0006",
+    "type": " inpatient ",
+    "start_time": "2025-01-12T08:00:00",
+    "end_time": "2025-01-18T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0012",
+    "patient_id": "synthetic-patient-0006",
+    "type": " inpatient ",
+    "start_time": "2025-01-13T08:00:00",
+    "end_time": "2025-01-19T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0013",
+    "patient_id": "synthetic-patient-0007",
+    "type": " inpatient ",
+    "start_time": "2025-01-14T08:00:00",
+    "end_time": "2025-01-20T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0014",
+    "patient_id": "synthetic-patient-0007",
+    "type": " inpatient ",
+    "start_time": "2025-01-15T08:00:00",
+    "end_time": "2025-01-21T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0015",
+    "patient_id": "synthetic-patient-0008",
+    "type": " inpatient ",
+    "start_time": "2025-01-16T08:00:00",
+    "end_time": "2025-01-22T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0016",
+    "patient_id": "synthetic-patient-0008",
+    "type": " inpatient ",
+    "start_time": "2025-01-17T08:00:00",
+    "end_time": "2025-01-23T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0017",
+    "patient_id": "synthetic-patient-0009",
+    "type": " inpatient ",
+    "start_time": "2025-01-18T08:00:00",
+    "end_time": "2025-01-24T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0018",
+    "patient_id": "synthetic-patient-0009",
+    "type": " inpatient ",
+    "start_time": "2025-01-19T08:00:00",
+    "end_time": "2025-01-25T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0019",
+    "patient_id": "synthetic-patient-0010",
+    "type": " inpatient ",
+    "start_time": "2025-01-20T08:00:00",
+    "end_time": "2025-01-26T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0020",
+    "patient_id": "synthetic-patient-0010",
+    "type": " inpatient ",
+    "start_time": "2025-01-21T08:00:00",
+    "end_time": "2025-01-27T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0021",
+    "patient_id": "synthetic-patient-0011",
+    "type": " inpatient ",
+    "start_time": "2025-01-22T08:00:00",
+    "end_time": "2025-01-28T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0022",
+    "patient_id": "synthetic-patient-0011",
+    "type": " inpatient ",
+    "start_time": "2025-01-23T08:00:00",
+    "end_time": "2025-01-29T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0023",
+    "patient_id": "synthetic-patient-0012",
+    "type": " inpatient ",
+    "start_time": "2025-01-24T08:00:00",
+    "end_time": "2025-01-30T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0024",
+    "patient_id": "synthetic-patient-0012",
+    "type": " inpatient ",
+    "start_time": "2025-01-25T08:00:00",
+    "end_time": "2025-01-31T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0025",
+    "patient_id": "synthetic-patient-0013",
+    "type": " inpatient ",
+    "start_time": "2025-01-26T08:00:00",
+    "end_time": "2025-02-01T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0026",
+    "patient_id": "synthetic-patient-0013",
+    "type": " inpatient ",
+    "start_time": "2025-01-27T08:00:00",
+    "end_time": "2025-02-02T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0027",
+    "patient_id": "synthetic-patient-0014",
+    "type": " inpatient ",
+    "start_time": "2025-01-28T08:00:00",
+    "end_time": "2025-02-03T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0028",
+    "patient_id": "synthetic-patient-0014",
+    "type": " inpatient ",
+    "start_time": "2025-01-29T08:00:00",
+    "end_time": "2025-02-04T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0029",
+    "patient_id": "synthetic-patient-0015",
+    "type": " inpatient ",
+    "start_time": "2025-01-30T08:00:00",
+    "end_time": "2025-02-05T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0030",
+    "patient_id": "synthetic-patient-0015",
+    "type": " inpatient ",
+    "start_time": "2025-01-31T08:00:00",
+    "end_time": "2025-02-06T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0031",
+    "patient_id": "synthetic-patient-0016",
+    "type": " inpatient ",
+    "start_time": "2025-02-01T08:00:00",
+    "end_time": "2025-02-07T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0032",
+    "patient_id": "synthetic-patient-0016",
+    "type": " inpatient ",
+    "start_time": "2025-02-02T08:00:00",
+    "end_time": "2025-02-08T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0033",
+    "patient_id": "synthetic-patient-0017",
+    "type": " inpatient ",
+    "start_time": "2025-02-03T08:00:00",
+    "end_time": "2025-02-09T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0034",
+    "patient_id": "synthetic-patient-0017",
+    "type": " inpatient ",
+    "start_time": "2025-02-04T08:00:00",
+    "end_time": "2025-02-10T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0035",
+    "patient_id": "synthetic-patient-0018",
+    "type": " inpatient ",
+    "start_time": "2025-02-05T08:00:00",
+    "end_time": "2025-02-11T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0036",
+    "patient_id": "synthetic-patient-0018",
+    "type": " inpatient ",
+    "start_time": "2025-02-06T08:00:00",
+    "end_time": "2025-02-12T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0037",
+    "patient_id": "synthetic-patient-0019",
+    "type": " inpatient ",
+    "start_time": "2025-02-07T08:00:00",
+    "end_time": "2025-02-13T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0038",
+    "patient_id": "synthetic-patient-0019",
+    "type": " inpatient ",
+    "start_time": "2025-02-08T08:00:00",
+    "end_time": "2025-02-14T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0039",
+    "patient_id": "synthetic-patient-0020",
+    "type": " inpatient ",
+    "start_time": "2025-02-09T08:00:00",
+    "end_time": "2025-02-15T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0040",
+    "patient_id": "synthetic-patient-0020",
+    "type": " inpatient ",
+    "start_time": "2025-02-10T08:00:00",
+    "end_time": "2025-02-16T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0041",
+    "patient_id": "synthetic-patient-0021",
+    "type": " inpatient ",
+    "start_time": "2025-02-11T08:00:00",
+    "end_time": "2025-02-17T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0042",
+    "patient_id": "synthetic-patient-0021",
+    "type": " inpatient ",
+    "start_time": "2025-02-12T08:00:00",
+    "end_time": "2025-02-18T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0043",
+    "patient_id": "synthetic-patient-0022",
+    "type": " inpatient ",
+    "start_time": "2025-02-13T08:00:00",
+    "end_time": "2025-02-19T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0044",
+    "patient_id": "synthetic-patient-0022",
+    "type": " inpatient ",
+    "start_time": "2025-02-14T08:00:00",
+    "end_time": "2025-02-20T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0045",
+    "patient_id": "synthetic-patient-0023",
+    "type": " inpatient ",
+    "start_time": "2025-02-15T08:00:00",
+    "end_time": "2025-02-21T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0046",
+    "patient_id": "synthetic-patient-0023",
+    "type": " inpatient ",
+    "start_time": "2025-02-16T08:00:00",
+    "end_time": "2025-02-22T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0047",
+    "patient_id": "synthetic-patient-0024",
+    "type": " inpatient ",
+    "start_time": "2025-02-17T08:00:00",
+    "end_time": "2025-02-23T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0048",
+    "patient_id": "synthetic-patient-0024",
+    "type": " inpatient ",
+    "start_time": "2025-02-18T08:00:00",
+    "end_time": "2025-02-24T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0049",
+    "patient_id": "synthetic-patient-0025",
+    "type": " inpatient ",
+    "start_time": "2025-02-19T08:00:00",
+    "end_time": "2025-02-25T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0050",
+    "patient_id": "synthetic-patient-0025",
+    "type": " inpatient ",
+    "start_time": "2025-02-20T08:00:00",
+    "end_time": "2025-02-26T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0051",
+    "patient_id": "synthetic-patient-0026",
+    "type": " inpatient ",
+    "start_time": "2025-02-21T08:00:00",
+    "end_time": "2025-02-27T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0052",
+    "patient_id": "synthetic-patient-0026",
+    "type": " inpatient ",
+    "start_time": "2025-02-22T08:00:00",
+    "end_time": "2025-02-28T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0053",
+    "patient_id": "synthetic-patient-0027",
+    "type": " inpatient ",
+    "start_time": "2025-02-23T08:00:00",
+    "end_time": "2025-03-01T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0054",
+    "patient_id": "synthetic-patient-0027",
+    "type": " inpatient ",
+    "start_time": "2025-02-24T08:00:00",
+    "end_time": "2025-03-02T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0055",
+    "patient_id": "synthetic-patient-0028",
+    "type": " inpatient ",
+    "start_time": "2025-02-25T08:00:00",
+    "end_time": "2025-03-03T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0056",
+    "patient_id": "synthetic-patient-0028",
+    "type": " inpatient ",
+    "start_time": "2025-02-26T08:00:00",
+    "end_time": "2025-03-04T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0057",
+    "patient_id": "synthetic-patient-0029",
+    "type": " inpatient ",
+    "start_time": "2025-02-27T08:00:00",
+    "end_time": "2025-03-05T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0058",
+    "patient_id": "synthetic-patient-0029",
+    "type": " inpatient ",
+    "start_time": "2025-02-28T08:00:00",
+    "end_time": "2025-03-06T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0059",
+    "patient_id": "synthetic-patient-0030",
+    "type": " inpatient ",
+    "start_time": "2025-03-01T08:00:00",
+    "end_time": "2025-03-07T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0060",
+    "patient_id": "synthetic-patient-0030",
+    "type": " inpatient ",
+    "start_time": "2025-03-02T08:00:00",
+    "end_time": "2025-03-08T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0061",
+    "patient_id": "synthetic-patient-0031",
+    "type": " inpatient ",
+    "start_time": "2025-03-03T08:00:00",
+    "end_time": "2025-03-09T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0062",
+    "patient_id": "synthetic-patient-0031",
+    "type": " inpatient ",
+    "start_time": "2025-03-04T08:00:00",
+    "end_time": "2025-03-10T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0063",
+    "patient_id": "synthetic-patient-0032",
+    "type": " inpatient ",
+    "start_time": "2025-03-05T08:00:00",
+    "end_time": "2025-03-11T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0064",
+    "patient_id": "synthetic-patient-0032",
+    "type": " inpatient ",
+    "start_time": "2025-03-06T08:00:00",
+    "end_time": "2025-03-12T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0065",
+    "patient_id": "synthetic-patient-0033",
+    "type": " inpatient ",
+    "start_time": "2025-03-07T08:00:00",
+    "end_time": "2025-03-13T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0066",
+    "patient_id": "synthetic-patient-0033",
+    "type": " inpatient ",
+    "start_time": "2025-03-08T08:00:00",
+    "end_time": "2025-03-14T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0067",
+    "patient_id": "synthetic-patient-0034",
+    "type": " inpatient ",
+    "start_time": "2025-03-09T08:00:00",
+    "end_time": "2025-03-15T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0068",
+    "patient_id": "synthetic-patient-0034",
+    "type": " inpatient ",
+    "start_time": "2025-03-10T08:00:00",
+    "end_time": "2025-03-16T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0069",
+    "patient_id": "synthetic-patient-0035",
+    "type": " inpatient ",
+    "start_time": "2025-03-11T08:00:00",
+    "end_time": "2025-03-17T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0070",
+    "patient_id": "synthetic-patient-0035",
+    "type": " inpatient ",
+    "start_time": "2025-03-12T08:00:00",
+    "end_time": "2025-03-18T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0071",
+    "patient_id": "synthetic-patient-0036",
+    "type": " inpatient ",
+    "start_time": "2025-03-13T08:00:00",
+    "end_time": "2025-03-19T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0072",
+    "patient_id": "synthetic-patient-0036",
+    "type": " inpatient ",
+    "start_time": "2025-03-14T08:00:00",
+    "end_time": "2025-03-20T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0073",
+    "patient_id": "synthetic-patient-0037",
+    "type": " inpatient ",
+    "start_time": "2025-03-15T08:00:00",
+    "end_time": "2025-03-21T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0074",
+    "patient_id": "synthetic-patient-0037",
+    "type": " inpatient ",
+    "start_time": "2025-03-16T08:00:00",
+    "end_time": "2025-03-22T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0075",
+    "patient_id": "synthetic-patient-0038",
+    "type": " inpatient ",
+    "start_time": "2025-03-17T08:00:00",
+    "end_time": "2025-03-23T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0076",
+    "patient_id": "synthetic-patient-0038",
+    "type": " inpatient ",
+    "start_time": "2025-03-18T08:00:00",
+    "end_time": "2025-03-24T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0077",
+    "patient_id": "synthetic-patient-0039",
+    "type": " inpatient ",
+    "start_time": "2025-03-19T08:00:00",
+    "end_time": "2025-03-25T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0078",
+    "patient_id": "synthetic-patient-0039",
+    "type": " inpatient ",
+    "start_time": "2025-03-20T08:00:00",
+    "end_time": "2025-03-26T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0079",
+    "patient_id": "synthetic-patient-0040",
+    "type": " inpatient ",
+    "start_time": "2025-03-21T08:00:00",
+    "end_time": "2025-03-27T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0080",
+    "patient_id": "synthetic-patient-0040",
+    "type": " inpatient ",
+    "start_time": "2025-03-22T08:00:00",
+    "end_time": "2025-03-28T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0081",
+    "patient_id": "synthetic-patient-0041",
+    "type": " inpatient ",
+    "start_time": "2025-03-23T08:00:00",
+    "end_time": "2025-03-29T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0082",
+    "patient_id": "synthetic-patient-0041",
+    "type": " inpatient ",
+    "start_time": "2025-03-24T08:00:00",
+    "end_time": "2025-03-30T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0083",
+    "patient_id": "synthetic-patient-0042",
+    "type": " inpatient ",
+    "start_time": "2025-03-25T08:00:00",
+    "end_time": "2025-03-31T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0084",
+    "patient_id": "synthetic-patient-0042",
+    "type": " inpatient ",
+    "start_time": "2025-03-26T08:00:00",
+    "end_time": "2025-04-01T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0085",
+    "patient_id": "synthetic-patient-0043",
+    "type": " inpatient ",
+    "start_time": "2025-03-27T08:00:00",
+    "end_time": "2025-04-02T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0086",
+    "patient_id": "synthetic-patient-0043",
+    "type": " inpatient ",
+    "start_time": "2025-03-28T08:00:00",
+    "end_time": "2025-04-03T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0087",
+    "patient_id": "synthetic-patient-0044",
+    "type": " inpatient ",
+    "start_time": "2025-03-29T08:00:00",
+    "end_time": "2025-04-04T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0088",
+    "patient_id": "synthetic-patient-0044",
+    "type": " inpatient ",
+    "start_time": "2025-03-30T08:00:00",
+    "end_time": "2025-04-05T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0089",
+    "patient_id": "synthetic-patient-0045",
+    "type": " inpatient ",
+    "start_time": "2025-03-31T08:00:00",
+    "end_time": "2025-04-06T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0090",
+    "patient_id": "synthetic-patient-0045",
+    "type": " inpatient ",
+    "start_time": "2025-04-01T08:00:00",
+    "end_time": "2025-04-07T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0091",
+    "patient_id": "synthetic-patient-0046",
+    "type": " inpatient ",
+    "start_time": "2025-04-02T08:00:00",
+    "end_time": "2025-04-08T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0092",
+    "patient_id": "synthetic-patient-0046",
+    "type": " inpatient ",
+    "start_time": "2025-04-03T08:00:00",
+    "end_time": "2025-04-09T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0093",
+    "patient_id": "synthetic-patient-0047",
+    "type": " inpatient ",
+    "start_time": "2025-04-04T08:00:00",
+    "end_time": "2025-04-10T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0094",
+    "patient_id": "synthetic-patient-0047",
+    "type": " inpatient ",
+    "start_time": "2025-04-05T08:00:00",
+    "end_time": "2025-04-11T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0095",
+    "patient_id": "synthetic-patient-0048",
+    "type": " inpatient ",
+    "start_time": "2025-04-06T08:00:00",
+    "end_time": "2025-04-12T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0096",
+    "patient_id": "synthetic-patient-0048",
+    "type": " inpatient ",
+    "start_time": "2025-04-07T08:00:00",
+    "end_time": "2025-04-13T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0097",
+    "patient_id": "synthetic-patient-0049",
+    "type": " inpatient ",
+    "start_time": "2025-04-08T08:00:00",
+    "end_time": "2025-04-14T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0098",
+    "patient_id": "synthetic-patient-0049",
+    "type": " inpatient ",
+    "start_time": "2025-04-09T08:00:00",
+    "end_time": "2025-04-15T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0099",
+    "patient_id": "synthetic-patient-0050",
+    "type": " inpatient ",
+    "start_time": "2025-04-10T08:00:00",
+    "end_time": "2025-04-16T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0100",
+    "patient_id": "synthetic-patient-0050",
+    "type": " inpatient ",
+    "start_time": "2025-04-11T08:00:00",
+    "end_time": "2025-04-17T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0101",
+    "patient_id": "synthetic-patient-0051",
+    "type": " inpatient ",
+    "start_time": "2025-04-12T08:00:00",
+    "end_time": "2025-04-18T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0102",
+    "patient_id": "synthetic-patient-0051",
+    "type": " inpatient ",
+    "start_time": "2025-04-13T08:00:00",
+    "end_time": "2025-04-19T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0103",
+    "patient_id": "synthetic-patient-0052",
+    "type": " inpatient ",
+    "start_time": "2025-04-14T08:00:00",
+    "end_time": "2025-04-20T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0104",
+    "patient_id": "synthetic-patient-0052",
+    "type": " inpatient ",
+    "start_time": "2025-04-15T08:00:00",
+    "end_time": "2025-04-21T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0105",
+    "patient_id": "synthetic-patient-0053",
+    "type": " inpatient ",
+    "start_time": "2025-04-16T08:00:00",
+    "end_time": "2025-04-22T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0106",
+    "patient_id": "synthetic-patient-0053",
+    "type": " inpatient ",
+    "start_time": "2025-04-17T08:00:00",
+    "end_time": "2025-04-23T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0107",
+    "patient_id": "synthetic-patient-0054",
+    "type": " inpatient ",
+    "start_time": "2025-04-18T08:00:00",
+    "end_time": "2025-04-24T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0108",
+    "patient_id": "synthetic-patient-0054",
+    "type": " inpatient ",
+    "start_time": "2025-04-19T08:00:00",
+    "end_time": "2025-04-25T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0109",
+    "patient_id": "synthetic-patient-0055",
+    "type": " inpatient ",
+    "start_time": "2025-04-20T08:00:00",
+    "end_time": "2025-04-26T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0110",
+    "patient_id": "synthetic-patient-0055",
+    "type": " inpatient ",
+    "start_time": "2025-04-21T08:00:00",
+    "end_time": "2025-04-27T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0111",
+    "patient_id": "synthetic-patient-0056",
+    "type": " inpatient ",
+    "start_time": "2025-04-22T08:00:00",
+    "end_time": "2025-04-28T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0112",
+    "patient_id": "synthetic-patient-0056",
+    "type": " inpatient ",
+    "start_time": "2025-04-23T08:00:00",
+    "end_time": "2025-04-29T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0113",
+    "patient_id": "synthetic-patient-0057",
+    "type": " inpatient ",
+    "start_time": "2025-04-24T08:00:00",
+    "end_time": "2025-04-30T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0114",
+    "patient_id": "synthetic-patient-0057",
+    "type": " inpatient ",
+    "start_time": "2025-04-25T08:00:00",
+    "end_time": "2025-05-01T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0115",
+    "patient_id": "synthetic-patient-0058",
+    "type": " inpatient ",
+    "start_time": "2025-04-26T08:00:00",
+    "end_time": "2025-05-02T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0116",
+    "patient_id": "synthetic-patient-0058",
+    "type": " inpatient ",
+    "start_time": "2025-04-27T08:00:00",
+    "end_time": "2025-05-03T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0117",
+    "patient_id": "synthetic-patient-0059",
+    "type": " inpatient ",
+    "start_time": "2025-04-28T08:00:00",
+    "end_time": "2025-05-04T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0118",
+    "patient_id": "synthetic-patient-0059",
+    "type": " inpatient ",
+    "start_time": "2025-04-29T08:00:00",
+    "end_time": "2025-05-05T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0119",
+    "patient_id": "synthetic-patient-0060",
+    "type": " inpatient ",
+    "start_time": "2025-04-30T08:00:00",
+    "end_time": "2025-05-06T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0120",
+    "patient_id": "synthetic-patient-0060",
+    "type": " inpatient ",
+    "start_time": "2025-05-01T08:00:00",
+    "end_time": "2025-05-07T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0121",
+    "patient_id": "synthetic-patient-0061",
+    "type": " inpatient ",
+    "start_time": "2025-05-02T08:00:00",
+    "end_time": "2025-05-08T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0122",
+    "patient_id": "synthetic-patient-0061",
+    "type": " inpatient ",
+    "start_time": "2025-05-03T08:00:00",
+    "end_time": "2025-05-09T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0123",
+    "patient_id": "synthetic-patient-0062",
+    "type": " inpatient ",
+    "start_time": "2025-05-04T08:00:00",
+    "end_time": "2025-05-10T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0124",
+    "patient_id": "synthetic-patient-0062",
+    "type": " inpatient ",
+    "start_time": "2025-05-05T08:00:00",
+    "end_time": "2025-05-11T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0125",
+    "patient_id": "synthetic-patient-0063",
+    "type": " inpatient ",
+    "start_time": "2025-05-06T08:00:00",
+    "end_time": "2025-05-12T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0126",
+    "patient_id": "synthetic-patient-0063",
+    "type": " inpatient ",
+    "start_time": "2025-05-07T08:00:00",
+    "end_time": "2025-05-13T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0127",
+    "patient_id": "synthetic-patient-0064",
+    "type": " inpatient ",
+    "start_time": "2025-05-08T08:00:00",
+    "end_time": "2025-05-14T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0128",
+    "patient_id": "synthetic-patient-0064",
+    "type": " inpatient ",
+    "start_time": "2025-05-09T08:00:00",
+    "end_time": "2025-05-15T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0129",
+    "patient_id": "synthetic-patient-0065",
+    "type": " inpatient ",
+    "start_time": "2025-05-10T08:00:00",
+    "end_time": "2025-05-16T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0130",
+    "patient_id": "synthetic-patient-0065",
+    "type": " inpatient ",
+    "start_time": "2025-05-11T08:00:00",
+    "end_time": "2025-05-17T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0131",
+    "patient_id": "synthetic-patient-0066",
+    "type": " inpatient ",
+    "start_time": "2025-05-12T08:00:00",
+    "end_time": "2025-05-18T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0132",
+    "patient_id": "synthetic-patient-0066",
+    "type": " inpatient ",
+    "start_time": "2025-05-13T08:00:00",
+    "end_time": "2025-05-19T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0133",
+    "patient_id": "synthetic-patient-0067",
+    "type": " inpatient ",
+    "start_time": "2025-05-14T08:00:00",
+    "end_time": "2025-05-20T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0134",
+    "patient_id": "synthetic-patient-0067",
+    "type": " inpatient ",
+    "start_time": "2025-05-15T08:00:00",
+    "end_time": "2025-05-21T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0135",
+    "patient_id": "synthetic-patient-0068",
+    "type": " inpatient ",
+    "start_time": "2025-05-16T08:00:00",
+    "end_time": "2025-05-22T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0136",
+    "patient_id": "synthetic-patient-0068",
+    "type": " inpatient ",
+    "start_time": "2025-05-17T08:00:00",
+    "end_time": "2025-05-23T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0137",
+    "patient_id": "synthetic-patient-0069",
+    "type": " inpatient ",
+    "start_time": "2025-05-18T08:00:00",
+    "end_time": "2025-05-24T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0138",
+    "patient_id": "synthetic-patient-0069",
+    "type": " inpatient ",
+    "start_time": "2025-05-19T08:00:00",
+    "end_time": "2025-05-25T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0139",
+    "patient_id": "synthetic-patient-0070",
+    "type": " inpatient ",
+    "start_time": "2025-05-20T08:00:00",
+    "end_time": "2025-05-26T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0140",
+    "patient_id": "synthetic-patient-0070",
+    "type": " inpatient ",
+    "start_time": "2025-05-21T08:00:00",
+    "end_time": "2025-05-27T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0141",
+    "patient_id": "synthetic-patient-0071",
+    "type": " inpatient ",
+    "start_time": "2025-05-22T08:00:00",
+    "end_time": "2025-05-28T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0142",
+    "patient_id": "synthetic-patient-0071",
+    "type": " inpatient ",
+    "start_time": "2025-05-23T08:00:00",
+    "end_time": "2025-05-29T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0143",
+    "patient_id": "synthetic-patient-0072",
+    "type": " inpatient ",
+    "start_time": "2025-05-24T08:00:00",
+    "end_time": "2025-05-30T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0144",
+    "patient_id": "synthetic-patient-0072",
+    "type": " inpatient ",
+    "start_time": "2025-05-25T08:00:00",
+    "end_time": "2025-05-31T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0145",
+    "patient_id": "synthetic-patient-0073",
+    "type": " inpatient ",
+    "start_time": "2025-05-26T08:00:00",
+    "end_time": "2025-06-01T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0146",
+    "patient_id": "synthetic-patient-0073",
+    "type": " inpatient ",
+    "start_time": "2025-05-27T08:00:00",
+    "end_time": "2025-06-02T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0147",
+    "patient_id": "synthetic-patient-0074",
+    "type": " inpatient ",
+    "start_time": "2025-05-28T08:00:00",
+    "end_time": "2025-06-03T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0148",
+    "patient_id": "synthetic-patient-0074",
+    "type": " inpatient ",
+    "start_time": "2025-05-29T08:00:00",
+    "end_time": "2025-06-04T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0149",
+    "patient_id": "synthetic-patient-0075",
+    "type": " inpatient ",
+    "start_time": "2025-05-30T08:00:00",
+    "end_time": "2025-06-05T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0150",
+    "patient_id": "synthetic-patient-0075",
+    "type": " inpatient ",
+    "start_time": "2025-05-31T08:00:00",
+    "end_time": "2025-06-06T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0151",
+    "patient_id": "synthetic-patient-0076",
+    "type": " inpatient ",
+    "start_time": "2025-06-01T08:00:00",
+    "end_time": "2025-06-07T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0152",
+    "patient_id": "synthetic-patient-0076",
+    "type": " inpatient ",
+    "start_time": "2025-06-02T08:00:00",
+    "end_time": "2025-06-08T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0153",
+    "patient_id": "synthetic-patient-0077",
+    "type": " inpatient ",
+    "start_time": "2025-06-03T08:00:00",
+    "end_time": "2025-06-09T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0154",
+    "patient_id": "synthetic-patient-0077",
+    "type": " inpatient ",
+    "start_time": "2025-06-04T08:00:00",
+    "end_time": "2025-06-10T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0155",
+    "patient_id": "synthetic-patient-0078",
+    "type": " inpatient ",
+    "start_time": "2025-06-05T08:00:00",
+    "end_time": "2025-06-11T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0156",
+    "patient_id": "synthetic-patient-0078",
+    "type": " inpatient ",
+    "start_time": "2025-06-06T08:00:00",
+    "end_time": "2025-06-12T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0157",
+    "patient_id": "synthetic-patient-0079",
+    "type": " inpatient ",
+    "start_time": "2025-06-07T08:00:00",
+    "end_time": "2025-06-13T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0158",
+    "patient_id": "synthetic-patient-0079",
+    "type": " inpatient ",
+    "start_time": "2025-06-08T08:00:00",
+    "end_time": "2025-06-14T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0159",
+    "patient_id": "synthetic-patient-0080",
+    "type": " inpatient ",
+    "start_time": "2025-06-09T08:00:00",
+    "end_time": "2025-06-15T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0160",
+    "patient_id": "synthetic-patient-0080",
+    "type": " inpatient ",
+    "start_time": "2025-06-10T08:00:00",
+    "end_time": "2025-06-16T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0161",
+    "patient_id": "synthetic-patient-0081",
+    "type": " inpatient ",
+    "start_time": "2025-06-11T08:00:00",
+    "end_time": "2025-06-17T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0162",
+    "patient_id": "synthetic-patient-0081",
+    "type": " inpatient ",
+    "start_time": "2025-06-12T08:00:00",
+    "end_time": "2025-06-18T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0163",
+    "patient_id": "synthetic-patient-0082",
+    "type": " inpatient ",
+    "start_time": "2025-06-13T08:00:00",
+    "end_time": "2025-06-19T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0164",
+    "patient_id": "synthetic-patient-0082",
+    "type": " inpatient ",
+    "start_time": "2025-06-14T08:00:00",
+    "end_time": "2025-06-20T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0165",
+    "patient_id": "synthetic-patient-0083",
+    "type": " inpatient ",
+    "start_time": "2025-06-15T08:00:00",
+    "end_time": "2025-06-21T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0166",
+    "patient_id": "synthetic-patient-0083",
+    "type": " inpatient ",
+    "start_time": "2025-06-16T08:00:00",
+    "end_time": "2025-06-22T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0167",
+    "patient_id": "synthetic-patient-0084",
+    "type": " inpatient ",
+    "start_time": "2025-06-17T08:00:00",
+    "end_time": "2025-06-23T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0168",
+    "patient_id": "synthetic-patient-0084",
+    "type": " inpatient ",
+    "start_time": "2025-06-18T08:00:00",
+    "end_time": "2025-06-24T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0169",
+    "patient_id": "synthetic-patient-0085",
+    "type": " inpatient ",
+    "start_time": "2025-06-19T08:00:00",
+    "end_time": "2025-06-25T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0170",
+    "patient_id": "synthetic-patient-0085",
+    "type": " inpatient ",
+    "start_time": "2025-06-20T08:00:00",
+    "end_time": "2025-06-26T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0171",
+    "patient_id": "synthetic-patient-0086",
+    "type": " inpatient ",
+    "start_time": "2025-06-21T08:00:00",
+    "end_time": "2025-06-27T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0172",
+    "patient_id": "synthetic-patient-0086",
+    "type": " inpatient ",
+    "start_time": "2025-06-22T08:00:00",
+    "end_time": "2025-06-28T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0173",
+    "patient_id": "synthetic-patient-0087",
+    "type": " inpatient ",
+    "start_time": "2025-06-23T08:00:00",
+    "end_time": "2025-06-29T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0174",
+    "patient_id": "synthetic-patient-0087",
+    "type": " inpatient ",
+    "start_time": "2025-06-24T08:00:00",
+    "end_time": "2025-06-30T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0175",
+    "patient_id": "synthetic-patient-0088",
+    "type": " inpatient ",
+    "start_time": "2025-06-25T08:00:00",
+    "end_time": "2025-07-01T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0176",
+    "patient_id": "synthetic-patient-0088",
+    "type": " inpatient ",
+    "start_time": "2025-06-26T08:00:00",
+    "end_time": "2025-07-02T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0177",
+    "patient_id": "synthetic-patient-0089",
+    "type": " inpatient ",
+    "start_time": "2025-06-27T08:00:00",
+    "end_time": "2025-07-03T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0178",
+    "patient_id": "synthetic-patient-0089",
+    "type": " inpatient ",
+    "start_time": "2025-06-28T08:00:00",
+    "end_time": "2025-07-04T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0179",
+    "patient_id": "synthetic-patient-0090",
+    "type": " inpatient ",
+    "start_time": "2025-06-29T08:00:00",
+    "end_time": "2025-07-05T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0180",
+    "patient_id": "synthetic-patient-0090",
+    "type": " inpatient ",
+    "start_time": "2025-06-30T08:00:00",
+    "end_time": "2025-07-06T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0181",
+    "patient_id": "synthetic-patient-0091",
+    "type": " inpatient ",
+    "start_time": "2025-07-01T08:00:00",
+    "end_time": "2025-07-07T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0182",
+    "patient_id": "synthetic-patient-0091",
+    "type": " inpatient ",
+    "start_time": "2025-07-02T08:00:00",
+    "end_time": "2025-07-08T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0183",
+    "patient_id": "synthetic-patient-0092",
+    "type": " inpatient ",
+    "start_time": "2025-07-03T08:00:00",
+    "end_time": "2025-07-09T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0184",
+    "patient_id": "synthetic-patient-0092",
+    "type": " inpatient ",
+    "start_time": "2025-07-04T08:00:00",
+    "end_time": "2025-07-10T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0185",
+    "patient_id": "synthetic-patient-0093",
+    "type": " inpatient ",
+    "start_time": "2025-07-05T08:00:00",
+    "end_time": "2025-07-11T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0186",
+    "patient_id": "synthetic-patient-0093",
+    "type": " inpatient ",
+    "start_time": "2025-07-06T08:00:00",
+    "end_time": "2025-07-12T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0187",
+    "patient_id": "synthetic-patient-0094",
+    "type": " inpatient ",
+    "start_time": "2025-07-07T08:00:00",
+    "end_time": "2025-07-13T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0188",
+    "patient_id": "synthetic-patient-0094",
+    "type": " inpatient ",
+    "start_time": "2025-07-08T08:00:00",
+    "end_time": "2025-07-14T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0189",
+    "patient_id": "synthetic-patient-0095",
+    "type": " inpatient ",
+    "start_time": "2025-07-09T08:00:00",
+    "end_time": "2025-07-15T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0190",
+    "patient_id": "synthetic-patient-0095",
+    "type": " inpatient ",
+    "start_time": "2025-07-10T08:00:00",
+    "end_time": "2025-07-16T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0191",
+    "patient_id": "synthetic-patient-0096",
+    "type": " inpatient ",
+    "start_time": "2025-07-11T08:00:00",
+    "end_time": "2025-07-17T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0192",
+    "patient_id": "synthetic-patient-0096",
+    "type": " inpatient ",
+    "start_time": "2025-07-12T08:00:00",
+    "end_time": "2025-07-18T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0193",
+    "patient_id": "synthetic-patient-0097",
+    "type": " inpatient ",
+    "start_time": "2025-07-13T08:00:00",
+    "end_time": "2025-07-19T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0194",
+    "patient_id": "synthetic-patient-0097",
+    "type": " inpatient ",
+    "start_time": "2025-07-14T08:00:00",
+    "end_time": "2025-07-20T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0195",
+    "patient_id": "synthetic-patient-0098",
+    "type": " inpatient ",
+    "start_time": "2025-07-15T08:00:00",
+    "end_time": "2025-07-21T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0196",
+    "patient_id": "synthetic-patient-0098",
+    "type": " inpatient ",
+    "start_time": "2025-07-16T08:00:00",
+    "end_time": "2025-07-22T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0197",
+    "patient_id": "synthetic-patient-0099",
+    "type": " inpatient ",
+    "start_time": "2025-07-17T08:00:00",
+    "end_time": "2025-07-23T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0198",
+    "patient_id": "synthetic-patient-0099",
+    "type": " inpatient ",
+    "start_time": "2025-07-18T08:00:00",
+    "end_time": "2025-07-24T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0199",
+    "patient_id": "synthetic-patient-0100",
+    "type": " inpatient ",
+    "start_time": "2025-07-19T08:00:00",
+    "end_time": "2025-07-25T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0200",
+    "patient_id": "synthetic-patient-0100",
+    "type": " inpatient ",
+    "start_time": "2025-07-20T08:00:00",
+    "end_time": "2025-07-26T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0201",
+    "patient_id": "synthetic-patient-0101",
+    "type": " inpatient ",
+    "start_time": "2025-07-21T08:00:00",
+    "end_time": "2025-07-27T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0202",
+    "patient_id": "synthetic-patient-0101",
+    "type": " inpatient ",
+    "start_time": "2025-07-22T08:00:00",
+    "end_time": "2025-07-28T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0203",
+    "patient_id": "synthetic-patient-0102",
+    "type": " inpatient ",
+    "start_time": "2025-07-23T08:00:00",
+    "end_time": "2025-07-29T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0204",
+    "patient_id": "synthetic-patient-0102",
+    "type": " inpatient ",
+    "start_time": "2025-07-24T08:00:00",
+    "end_time": "2025-07-30T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0205",
+    "patient_id": "synthetic-patient-0103",
+    "type": " inpatient ",
+    "start_time": "2025-07-25T08:00:00",
+    "end_time": "2025-07-31T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0206",
+    "patient_id": "synthetic-patient-0103",
+    "type": " inpatient ",
+    "start_time": "2025-07-26T08:00:00",
+    "end_time": "2025-08-01T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0207",
+    "patient_id": "synthetic-patient-0104",
+    "type": " inpatient ",
+    "start_time": "2025-07-27T08:00:00",
+    "end_time": "2025-08-02T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0208",
+    "patient_id": "synthetic-patient-0104",
+    "type": " inpatient ",
+    "start_time": "2025-07-28T08:00:00",
+    "end_time": "2025-08-03T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0209",
+    "patient_id": "synthetic-patient-0105",
+    "type": " inpatient ",
+    "start_time": "2025-07-29T08:00:00",
+    "end_time": "2025-08-04T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0210",
+    "patient_id": "synthetic-patient-0105",
+    "type": " inpatient ",
+    "start_time": "2025-07-30T08:00:00",
+    "end_time": "2025-08-05T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0211",
+    "patient_id": "synthetic-patient-0106",
+    "type": " inpatient ",
+    "start_time": "2025-07-31T08:00:00",
+    "end_time": "2025-08-06T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0212",
+    "patient_id": "synthetic-patient-0106",
+    "type": " inpatient ",
+    "start_time": "2025-08-01T08:00:00",
+    "end_time": "2025-08-07T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0213",
+    "patient_id": "synthetic-patient-0107",
+    "type": " inpatient ",
+    "start_time": "2025-08-02T08:00:00",
+    "end_time": "2025-08-08T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0214",
+    "patient_id": "synthetic-patient-0107",
+    "type": " inpatient ",
+    "start_time": "2025-08-03T08:00:00",
+    "end_time": "2025-08-09T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0215",
+    "patient_id": "synthetic-patient-0108",
+    "type": " inpatient ",
+    "start_time": "2025-08-04T08:00:00",
+    "end_time": "2025-08-10T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0216",
+    "patient_id": "synthetic-patient-0108",
+    "type": " inpatient ",
+    "start_time": "2025-08-05T08:00:00",
+    "end_time": "2025-08-11T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0217",
+    "patient_id": "synthetic-patient-0109",
+    "type": " inpatient ",
+    "start_time": "2025-08-06T08:00:00",
+    "end_time": "2025-08-12T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0218",
+    "patient_id": "synthetic-patient-0109",
+    "type": " inpatient ",
+    "start_time": "2025-08-07T08:00:00",
+    "end_time": "2025-08-13T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0219",
+    "patient_id": "synthetic-patient-0110",
+    "type": " inpatient ",
+    "start_time": "2025-08-08T08:00:00",
+    "end_time": "2025-08-14T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0220",
+    "patient_id": "synthetic-patient-0110",
+    "type": " inpatient ",
+    "start_time": "2025-08-09T08:00:00",
+    "end_time": "2025-08-15T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0221",
+    "patient_id": "synthetic-patient-0111",
+    "type": " inpatient ",
+    "start_time": "2025-08-10T08:00:00",
+    "end_time": "2025-08-16T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0222",
+    "patient_id": "synthetic-patient-0111",
+    "type": " inpatient ",
+    "start_time": "2025-08-11T08:00:00",
+    "end_time": "2025-08-17T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0223",
+    "patient_id": "synthetic-patient-0112",
+    "type": " inpatient ",
+    "start_time": "2025-08-12T08:00:00",
+    "end_time": "2025-08-18T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0224",
+    "patient_id": "synthetic-patient-0112",
+    "type": " inpatient ",
+    "start_time": "2025-08-13T08:00:00",
+    "end_time": "2025-08-19T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0225",
+    "patient_id": "synthetic-patient-0113",
+    "type": " inpatient ",
+    "start_time": "2025-08-14T08:00:00",
+    "end_time": "2025-08-20T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0226",
+    "patient_id": "synthetic-patient-0113",
+    "type": " inpatient ",
+    "start_time": "2025-08-15T08:00:00",
+    "end_time": "2025-08-21T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0227",
+    "patient_id": "synthetic-patient-0114",
+    "type": " inpatient ",
+    "start_time": "2025-08-16T08:00:00",
+    "end_time": "2025-08-22T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0228",
+    "patient_id": "synthetic-patient-0114",
+    "type": " inpatient ",
+    "start_time": "2025-08-17T08:00:00",
+    "end_time": "2025-08-23T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0229",
+    "patient_id": "synthetic-patient-0115",
+    "type": " inpatient ",
+    "start_time": "2025-08-18T08:00:00",
+    "end_time": "2025-08-24T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0230",
+    "patient_id": "synthetic-patient-0115",
+    "type": " inpatient ",
+    "start_time": "2025-08-19T08:00:00",
+    "end_time": "2025-08-25T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0231",
+    "patient_id": "synthetic-patient-0116",
+    "type": " inpatient ",
+    "start_time": "2025-08-20T08:00:00",
+    "end_time": "2025-08-26T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0232",
+    "patient_id": "synthetic-patient-0116",
+    "type": " inpatient ",
+    "start_time": "2025-08-21T08:00:00",
+    "end_time": "2025-08-27T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0233",
+    "patient_id": "synthetic-patient-0117",
+    "type": " inpatient ",
+    "start_time": "2025-08-22T08:00:00",
+    "end_time": "2025-08-28T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0234",
+    "patient_id": "synthetic-patient-0117",
+    "type": " inpatient ",
+    "start_time": "2025-08-23T08:00:00",
+    "end_time": "2025-08-29T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0235",
+    "patient_id": "synthetic-patient-0118",
+    "type": " inpatient ",
+    "start_time": "2025-08-24T08:00:00",
+    "end_time": "2025-08-30T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0236",
+    "patient_id": "synthetic-patient-0118",
+    "type": " inpatient ",
+    "start_time": "2025-08-25T08:00:00",
+    "end_time": "2025-08-31T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0237",
+    "patient_id": "synthetic-patient-0119",
+    "type": " inpatient ",
+    "start_time": "2025-08-26T08:00:00",
+    "end_time": "2025-09-01T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0238",
+    "patient_id": "synthetic-patient-0119",
+    "type": " inpatient ",
+    "start_time": "2025-08-27T08:00:00",
+    "end_time": "2025-09-02T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0239",
+    "patient_id": "synthetic-patient-0120",
+    "type": " inpatient ",
+    "start_time": "2025-08-28T08:00:00",
+    "end_time": "2025-09-03T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0240",
+    "patient_id": "synthetic-patient-0120",
+    "type": " inpatient ",
+    "start_time": "2025-08-29T08:00:00",
+    "end_time": "2025-09-04T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0241",
+    "patient_id": "synthetic-patient-0121",
+    "type": " inpatient ",
+    "start_time": "2025-08-30T08:00:00",
+    "end_time": "2025-09-05T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0242",
+    "patient_id": "synthetic-patient-0121",
+    "type": " inpatient ",
+    "start_time": "2025-08-31T08:00:00",
+    "end_time": "2025-09-06T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0243",
+    "patient_id": "synthetic-patient-0122",
+    "type": " inpatient ",
+    "start_time": "2025-09-01T08:00:00",
+    "end_time": "2025-09-07T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0244",
+    "patient_id": "synthetic-patient-0122",
+    "type": " inpatient ",
+    "start_time": "2025-09-02T08:00:00",
+    "end_time": "2025-09-08T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0245",
+    "patient_id": "synthetic-patient-0123",
+    "type": " inpatient ",
+    "start_time": "2025-09-03T08:00:00",
+    "end_time": "2025-09-09T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0246",
+    "patient_id": "synthetic-patient-0123",
+    "type": " inpatient ",
+    "start_time": "2025-09-04T08:00:00",
+    "end_time": "2025-09-10T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0247",
+    "patient_id": "synthetic-patient-0124",
+    "type": " inpatient ",
+    "start_time": "2025-09-05T08:00:00",
+    "end_time": "2025-09-11T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0248",
+    "patient_id": "synthetic-patient-0124",
+    "type": " inpatient ",
+    "start_time": "2025-09-06T08:00:00",
+    "end_time": "2025-09-12T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0249",
+    "patient_id": "synthetic-patient-0125",
+    "type": " inpatient ",
+    "start_time": "2025-09-07T08:00:00",
+    "end_time": "2025-09-13T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0250",
+    "patient_id": "synthetic-patient-0125",
+    "type": " inpatient ",
+    "start_time": "2025-09-08T08:00:00",
+    "end_time": "2025-09-14T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0251",
+    "patient_id": "synthetic-patient-0126",
+    "type": " inpatient ",
+    "start_time": "2025-09-09T08:00:00",
+    "end_time": "2025-09-15T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0252",
+    "patient_id": "synthetic-patient-0126",
+    "type": " inpatient ",
+    "start_time": "2025-09-10T08:00:00",
+    "end_time": "2025-09-16T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0253",
+    "patient_id": "synthetic-patient-0127",
+    "type": " inpatient ",
+    "start_time": "2025-09-11T08:00:00",
+    "end_time": "2025-09-17T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0254",
+    "patient_id": "synthetic-patient-0127",
+    "type": " inpatient ",
+    "start_time": "2025-09-12T08:00:00",
+    "end_time": "2025-09-18T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0255",
+    "patient_id": "synthetic-patient-0128",
+    "type": " inpatient ",
+    "start_time": "2025-09-13T08:00:00",
+    "end_time": "2025-09-19T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0256",
+    "patient_id": "synthetic-patient-0128",
+    "type": " inpatient ",
+    "start_time": "2025-09-14T08:00:00",
+    "end_time": "2025-09-20T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0257",
+    "patient_id": "synthetic-patient-0129",
+    "type": " inpatient ",
+    "start_time": "2025-09-15T08:00:00",
+    "end_time": "2025-09-21T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0258",
+    "patient_id": "synthetic-patient-0129",
+    "type": " inpatient ",
+    "start_time": "2025-09-16T08:00:00",
+    "end_time": "2025-09-22T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0259",
+    "patient_id": "synthetic-patient-0130",
+    "type": " inpatient ",
+    "start_time": "2025-09-17T08:00:00",
+    "end_time": "2025-09-23T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0260",
+    "patient_id": "synthetic-patient-0130",
+    "type": " inpatient ",
+    "start_time": "2025-09-18T08:00:00",
+    "end_time": "2025-09-24T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0261",
+    "patient_id": "synthetic-patient-0131",
+    "type": " inpatient ",
+    "start_time": "2025-09-19T08:00:00",
+    "end_time": "2025-09-25T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0262",
+    "patient_id": "synthetic-patient-0131",
+    "type": " inpatient ",
+    "start_time": "2025-09-20T08:00:00",
+    "end_time": "2025-09-26T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0263",
+    "patient_id": "synthetic-patient-0132",
+    "type": " inpatient ",
+    "start_time": "2025-09-21T08:00:00",
+    "end_time": "2025-09-27T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0264",
+    "patient_id": "synthetic-patient-0132",
+    "type": " inpatient ",
+    "start_time": "2025-09-22T08:00:00",
+    "end_time": "2025-09-28T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0265",
+    "patient_id": "synthetic-patient-0133",
+    "type": " inpatient ",
+    "start_time": "2025-09-23T08:00:00",
+    "end_time": "2025-09-29T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0266",
+    "patient_id": "synthetic-patient-0133",
+    "type": " inpatient ",
+    "start_time": "2025-09-24T08:00:00",
+    "end_time": "2025-09-30T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0267",
+    "patient_id": "synthetic-patient-0134",
+    "type": " inpatient ",
+    "start_time": "2025-09-25T08:00:00",
+    "end_time": "2025-10-01T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0268",
+    "patient_id": "synthetic-patient-0134",
+    "type": " inpatient ",
+    "start_time": "2025-09-26T08:00:00",
+    "end_time": "2025-10-02T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0269",
+    "patient_id": "synthetic-patient-0135",
+    "type": " inpatient ",
+    "start_time": "2025-09-27T08:00:00",
+    "end_time": "2025-10-03T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0270",
+    "patient_id": "synthetic-patient-0135",
+    "type": " inpatient ",
+    "start_time": "2025-09-28T08:00:00",
+    "end_time": "2025-10-04T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0271",
+    "patient_id": "synthetic-patient-0136",
+    "type": " inpatient ",
+    "start_time": "2025-09-29T08:00:00",
+    "end_time": "2025-10-05T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0272",
+    "patient_id": "synthetic-patient-0136",
+    "type": " inpatient ",
+    "start_time": "2025-09-30T08:00:00",
+    "end_time": "2025-10-06T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0273",
+    "patient_id": "synthetic-patient-0137",
+    "type": " inpatient ",
+    "start_time": "2025-10-01T08:00:00",
+    "end_time": "2025-10-07T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0274",
+    "patient_id": "synthetic-patient-0137",
+    "type": " inpatient ",
+    "start_time": "2025-10-02T08:00:00",
+    "end_time": "2025-10-08T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0275",
+    "patient_id": "synthetic-patient-0138",
+    "type": " inpatient ",
+    "start_time": "2025-10-03T08:00:00",
+    "end_time": "2025-10-09T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0276",
+    "patient_id": "synthetic-patient-0138",
+    "type": " inpatient ",
+    "start_time": "2025-10-04T08:00:00",
+    "end_time": "2025-10-10T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0277",
+    "patient_id": "synthetic-patient-0139",
+    "type": " inpatient ",
+    "start_time": "2025-10-05T08:00:00",
+    "end_time": "2025-10-11T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0278",
+    "patient_id": "synthetic-patient-0139",
+    "type": " inpatient ",
+    "start_time": "2025-10-06T08:00:00",
+    "end_time": "2025-10-12T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0279",
+    "patient_id": "synthetic-patient-0140",
+    "type": " inpatient ",
+    "start_time": "2025-10-07T08:00:00",
+    "end_time": "2025-10-13T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0280",
+    "patient_id": "synthetic-patient-0140",
+    "type": " inpatient ",
+    "start_time": "2025-10-08T08:00:00",
+    "end_time": "2025-10-14T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0281",
+    "patient_id": "synthetic-patient-0141",
+    "type": " inpatient ",
+    "start_time": "2025-10-09T08:00:00",
+    "end_time": "2025-10-15T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0282",
+    "patient_id": "synthetic-patient-0141",
+    "type": " inpatient ",
+    "start_time": "2025-10-10T08:00:00",
+    "end_time": "2025-10-16T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0283",
+    "patient_id": "synthetic-patient-0142",
+    "type": " inpatient ",
+    "start_time": "2025-10-11T08:00:00",
+    "end_time": "2025-10-17T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0284",
+    "patient_id": "synthetic-patient-0142",
+    "type": " inpatient ",
+    "start_time": "2025-10-12T08:00:00",
+    "end_time": "2025-10-18T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0285",
+    "patient_id": "synthetic-patient-0143",
+    "type": " inpatient ",
+    "start_time": "2025-10-13T08:00:00",
+    "end_time": "2025-10-19T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0286",
+    "patient_id": "synthetic-patient-0143",
+    "type": " inpatient ",
+    "start_time": "2025-10-14T08:00:00",
+    "end_time": "2025-10-20T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0287",
+    "patient_id": "synthetic-patient-0144",
+    "type": " inpatient ",
+    "start_time": "2025-10-15T08:00:00",
+    "end_time": "2025-10-21T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0288",
+    "patient_id": "synthetic-patient-0144",
+    "type": " inpatient ",
+    "start_time": "2025-10-16T08:00:00",
+    "end_time": "2025-10-22T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0289",
+    "patient_id": "synthetic-patient-0145",
+    "type": " inpatient ",
+    "start_time": "2025-10-17T08:00:00",
+    "end_time": "2025-10-23T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0290",
+    "patient_id": "synthetic-patient-0145",
+    "type": " inpatient ",
+    "start_time": "2025-10-18T08:00:00",
+    "end_time": "2025-10-24T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0291",
+    "patient_id": "synthetic-patient-0146",
+    "type": " inpatient ",
+    "start_time": "2025-10-19T08:00:00",
+    "end_time": "2025-10-25T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0292",
+    "patient_id": "synthetic-patient-0146",
+    "type": " inpatient ",
+    "start_time": "2025-10-20T08:00:00",
+    "end_time": "2025-10-26T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0293",
+    "patient_id": "synthetic-patient-0147",
+    "type": " inpatient ",
+    "start_time": "2025-10-21T08:00:00",
+    "end_time": "2025-10-27T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0294",
+    "patient_id": "synthetic-patient-0147",
+    "type": " inpatient ",
+    "start_time": "2025-10-22T08:00:00",
+    "end_time": "2025-10-28T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0295",
+    "patient_id": "synthetic-patient-0148",
+    "type": " inpatient ",
+    "start_time": "2025-10-23T08:00:00",
+    "end_time": "2025-10-29T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0296",
+    "patient_id": "synthetic-patient-0148",
+    "type": " inpatient ",
+    "start_time": "2025-10-24T08:00:00",
+    "end_time": "2025-10-30T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0297",
+    "patient_id": "synthetic-patient-0149",
+    "type": " inpatient ",
+    "start_time": "2025-10-25T08:00:00",
+    "end_time": "2025-10-31T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0298",
+    "patient_id": "synthetic-patient-0149",
+    "type": " inpatient ",
+    "start_time": "2025-10-26T08:00:00",
+    "end_time": "2025-11-01T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0299",
+    "patient_id": "synthetic-patient-0150",
+    "type": " inpatient ",
+    "start_time": "2025-10-27T08:00:00",
+    "end_time": "2025-11-02T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0300",
+    "patient_id": "synthetic-patient-0150",
+    "type": " inpatient ",
+    "start_time": "2025-01-01T08:00:00",
+    "end_time": "2025-01-07T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0301",
+    "patient_id": "synthetic-patient-0151",
+    "type": " inpatient ",
+    "start_time": "2025-01-02T08:00:00",
+    "end_time": "2025-01-08T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0302",
+    "patient_id": "synthetic-patient-0151",
+    "type": " inpatient ",
+    "start_time": "2025-01-03T08:00:00",
+    "end_time": "2025-01-09T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0303",
+    "patient_id": "synthetic-patient-0152",
+    "type": " inpatient ",
+    "start_time": "2025-01-04T08:00:00",
+    "end_time": "2025-01-10T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0304",
+    "patient_id": "synthetic-patient-0152",
+    "type": " inpatient ",
+    "start_time": "2025-01-05T08:00:00",
+    "end_time": "2025-01-11T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0305",
+    "patient_id": "synthetic-patient-0153",
+    "type": " inpatient ",
+    "start_time": "2025-01-06T08:00:00",
+    "end_time": "2025-01-12T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0306",
+    "patient_id": "synthetic-patient-0153",
+    "type": " inpatient ",
+    "start_time": "2025-01-07T08:00:00",
+    "end_time": "2025-01-13T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0307",
+    "patient_id": "synthetic-patient-0154",
+    "type": " inpatient ",
+    "start_time": "2025-01-08T08:00:00",
+    "end_time": "2025-01-14T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0308",
+    "patient_id": "synthetic-patient-0154",
+    "type": " inpatient ",
+    "start_time": "2025-01-09T08:00:00",
+    "end_time": "2025-01-15T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0309",
+    "patient_id": "synthetic-patient-0155",
+    "type": " inpatient ",
+    "start_time": "2025-01-10T08:00:00",
+    "end_time": "2025-01-16T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0310",
+    "patient_id": "synthetic-patient-0155",
+    "type": " inpatient ",
+    "start_time": "2025-01-11T08:00:00",
+    "end_time": "2025-01-17T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0311",
+    "patient_id": "synthetic-patient-0156",
+    "type": " inpatient ",
+    "start_time": "2025-01-12T08:00:00",
+    "end_time": "2025-01-18T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0312",
+    "patient_id": "synthetic-patient-0156",
+    "type": " inpatient ",
+    "start_time": "2025-01-13T08:00:00",
+    "end_time": "2025-01-19T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0313",
+    "patient_id": "synthetic-patient-0157",
+    "type": " inpatient ",
+    "start_time": "2025-01-14T08:00:00",
+    "end_time": "2025-01-20T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0314",
+    "patient_id": "synthetic-patient-0157",
+    "type": " inpatient ",
+    "start_time": "2025-01-15T08:00:00",
+    "end_time": "2025-01-21T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0315",
+    "patient_id": "synthetic-patient-0158",
+    "type": " inpatient ",
+    "start_time": "2025-01-16T08:00:00",
+    "end_time": "2025-01-22T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0316",
+    "patient_id": "synthetic-patient-0158",
+    "type": " inpatient ",
+    "start_time": "2025-01-17T08:00:00",
+    "end_time": "2025-01-23T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0317",
+    "patient_id": "synthetic-patient-0159",
+    "type": " inpatient ",
+    "start_time": "2025-01-18T08:00:00",
+    "end_time": "2025-01-24T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0318",
+    "patient_id": "synthetic-patient-0159",
+    "type": " inpatient ",
+    "start_time": "2025-01-19T08:00:00",
+    "end_time": "2025-01-25T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0319",
+    "patient_id": "synthetic-patient-0160",
+    "type": " inpatient ",
+    "start_time": "2025-01-20T08:00:00",
+    "end_time": "2025-01-26T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0320",
+    "patient_id": "synthetic-patient-0160",
+    "type": " inpatient ",
+    "start_time": "2025-01-21T08:00:00",
+    "end_time": "2025-01-27T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0321",
+    "patient_id": "synthetic-patient-0161",
+    "type": " inpatient ",
+    "start_time": "2025-01-22T08:00:00",
+    "end_time": "2025-01-28T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0322",
+    "patient_id": "synthetic-patient-0161",
+    "type": " inpatient ",
+    "start_time": "2025-01-23T08:00:00",
+    "end_time": "2025-01-29T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0323",
+    "patient_id": "synthetic-patient-0162",
+    "type": " inpatient ",
+    "start_time": "2025-01-24T08:00:00",
+    "end_time": "2025-01-30T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0324",
+    "patient_id": "synthetic-patient-0162",
+    "type": " inpatient ",
+    "start_time": "2025-01-25T08:00:00",
+    "end_time": "2025-01-31T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0325",
+    "patient_id": "synthetic-patient-0163",
+    "type": " inpatient ",
+    "start_time": "2025-01-26T08:00:00",
+    "end_time": "2025-02-01T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0326",
+    "patient_id": "synthetic-patient-0163",
+    "type": " inpatient ",
+    "start_time": "2025-01-27T08:00:00",
+    "end_time": "2025-02-02T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0327",
+    "patient_id": "synthetic-patient-0164",
+    "type": " inpatient ",
+    "start_time": "2025-01-28T08:00:00",
+    "end_time": "2025-02-03T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0328",
+    "patient_id": "synthetic-patient-0164",
+    "type": " inpatient ",
+    "start_time": "2025-01-29T08:00:00",
+    "end_time": "2025-02-04T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0329",
+    "patient_id": "synthetic-patient-0165",
+    "type": " inpatient ",
+    "start_time": "2025-01-30T08:00:00",
+    "end_time": "2025-02-05T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0330",
+    "patient_id": "synthetic-patient-0165",
+    "type": " inpatient ",
+    "start_time": "2025-01-31T08:00:00",
+    "end_time": "2025-02-06T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0331",
+    "patient_id": "synthetic-patient-0166",
+    "type": " inpatient ",
+    "start_time": "2025-02-01T08:00:00",
+    "end_time": "2025-02-07T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0332",
+    "patient_id": "synthetic-patient-0166",
+    "type": " inpatient ",
+    "start_time": "2025-02-02T08:00:00",
+    "end_time": "2025-02-08T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0333",
+    "patient_id": "synthetic-patient-0167",
+    "type": " inpatient ",
+    "start_time": "2025-02-03T08:00:00",
+    "end_time": "2025-02-09T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0334",
+    "patient_id": "synthetic-patient-0167",
+    "type": " inpatient ",
+    "start_time": "2025-02-04T08:00:00",
+    "end_time": "2025-02-10T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0335",
+    "patient_id": "synthetic-patient-0168",
+    "type": " inpatient ",
+    "start_time": "2025-02-05T08:00:00",
+    "end_time": "2025-02-11T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0336",
+    "patient_id": "synthetic-patient-0168",
+    "type": " inpatient ",
+    "start_time": "2025-02-06T08:00:00",
+    "end_time": "2025-02-12T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0337",
+    "patient_id": "synthetic-patient-0169",
+    "type": " inpatient ",
+    "start_time": "2025-02-07T08:00:00",
+    "end_time": "2025-02-13T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0338",
+    "patient_id": "synthetic-patient-0169",
+    "type": " inpatient ",
+    "start_time": "2025-02-08T08:00:00",
+    "end_time": "2025-02-14T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0339",
+    "patient_id": "synthetic-patient-0170",
+    "type": " inpatient ",
+    "start_time": "2025-02-09T08:00:00",
+    "end_time": "2025-02-15T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0340",
+    "patient_id": "synthetic-patient-0170",
+    "type": " inpatient ",
+    "start_time": "2025-02-10T08:00:00",
+    "end_time": "2025-02-16T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0341",
+    "patient_id": "synthetic-patient-0171",
+    "type": " inpatient ",
+    "start_time": "2025-02-11T08:00:00",
+    "end_time": "2025-02-17T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0342",
+    "patient_id": "synthetic-patient-0171",
+    "type": " inpatient ",
+    "start_time": "2025-02-12T08:00:00",
+    "end_time": "2025-02-18T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0343",
+    "patient_id": "synthetic-patient-0172",
+    "type": " inpatient ",
+    "start_time": "2025-02-13T08:00:00",
+    "end_time": "2025-02-19T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0344",
+    "patient_id": "synthetic-patient-0172",
+    "type": " inpatient ",
+    "start_time": "2025-02-14T08:00:00",
+    "end_time": "2025-02-20T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0345",
+    "patient_id": "synthetic-patient-0173",
+    "type": " inpatient ",
+    "start_time": "2025-02-15T08:00:00",
+    "end_time": "2025-02-21T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0346",
+    "patient_id": "synthetic-patient-0173",
+    "type": " inpatient ",
+    "start_time": "2025-02-16T08:00:00",
+    "end_time": "2025-02-22T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0347",
+    "patient_id": "synthetic-patient-0174",
+    "type": " inpatient ",
+    "start_time": "2025-02-17T08:00:00",
+    "end_time": "2025-02-23T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0348",
+    "patient_id": "synthetic-patient-0174",
+    "type": " inpatient ",
+    "start_time": "2025-02-18T08:00:00",
+    "end_time": "2025-02-24T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0349",
+    "patient_id": "synthetic-patient-0175",
+    "type": " inpatient ",
+    "start_time": "2025-02-19T08:00:00",
+    "end_time": "2025-02-25T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0350",
+    "patient_id": "synthetic-patient-0175",
+    "type": " inpatient ",
+    "start_time": "2025-02-20T08:00:00",
+    "end_time": "2025-02-26T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0351",
+    "patient_id": "synthetic-patient-0176",
+    "type": " inpatient ",
+    "start_time": "2025-02-21T08:00:00",
+    "end_time": "2025-02-27T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0352",
+    "patient_id": "synthetic-patient-0176",
+    "type": " inpatient ",
+    "start_time": "2025-02-22T08:00:00",
+    "end_time": "2025-02-28T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0353",
+    "patient_id": "synthetic-patient-0177",
+    "type": " inpatient ",
+    "start_time": "2025-02-23T08:00:00",
+    "end_time": "2025-03-01T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0354",
+    "patient_id": "synthetic-patient-0177",
+    "type": " inpatient ",
+    "start_time": "2025-02-24T08:00:00",
+    "end_time": "2025-03-02T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0355",
+    "patient_id": "synthetic-patient-0178",
+    "type": " inpatient ",
+    "start_time": "2025-02-25T08:00:00",
+    "end_time": "2025-03-03T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0356",
+    "patient_id": "synthetic-patient-0178",
+    "type": " inpatient ",
+    "start_time": "2025-02-26T08:00:00",
+    "end_time": "2025-03-04T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0357",
+    "patient_id": "synthetic-patient-0179",
+    "type": " inpatient ",
+    "start_time": "2025-02-27T08:00:00",
+    "end_time": "2025-03-05T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0358",
+    "patient_id": "synthetic-patient-0179",
+    "type": " inpatient ",
+    "start_time": "2025-02-28T08:00:00",
+    "end_time": "2025-03-06T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0359",
+    "patient_id": "synthetic-patient-0180",
+    "type": " inpatient ",
+    "start_time": "2025-03-01T08:00:00",
+    "end_time": "2025-03-07T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0360",
+    "patient_id": "synthetic-patient-0180",
+    "type": " inpatient ",
+    "start_time": "2025-03-02T08:00:00",
+    "end_time": "2025-03-08T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0361",
+    "patient_id": "synthetic-patient-0181",
+    "type": " inpatient ",
+    "start_time": "2025-03-03T08:00:00",
+    "end_time": "2025-03-09T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0362",
+    "patient_id": "synthetic-patient-0181",
+    "type": " inpatient ",
+    "start_time": "2025-03-04T08:00:00",
+    "end_time": "2025-03-10T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0363",
+    "patient_id": "synthetic-patient-0182",
+    "type": " inpatient ",
+    "start_time": "2025-03-05T08:00:00",
+    "end_time": "2025-03-11T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0364",
+    "patient_id": "synthetic-patient-0182",
+    "type": " inpatient ",
+    "start_time": "2025-03-06T08:00:00",
+    "end_time": "2025-03-12T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0365",
+    "patient_id": "synthetic-patient-0183",
+    "type": " inpatient ",
+    "start_time": "2025-03-07T08:00:00",
+    "end_time": "2025-03-13T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0366",
+    "patient_id": "synthetic-patient-0183",
+    "type": " inpatient ",
+    "start_time": "2025-03-08T08:00:00",
+    "end_time": "2025-03-14T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0367",
+    "patient_id": "synthetic-patient-0184",
+    "type": " inpatient ",
+    "start_time": "2025-03-09T08:00:00",
+    "end_time": "2025-03-15T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0368",
+    "patient_id": "synthetic-patient-0184",
+    "type": " inpatient ",
+    "start_time": "2025-03-10T08:00:00",
+    "end_time": "2025-03-16T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0369",
+    "patient_id": "synthetic-patient-0185",
+    "type": " inpatient ",
+    "start_time": "2025-03-11T08:00:00",
+    "end_time": "2025-03-17T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0370",
+    "patient_id": "synthetic-patient-0185",
+    "type": " inpatient ",
+    "start_time": "2025-03-12T08:00:00",
+    "end_time": "2025-03-18T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0371",
+    "patient_id": "synthetic-patient-0186",
+    "type": " inpatient ",
+    "start_time": "2025-03-13T08:00:00",
+    "end_time": "2025-03-19T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0372",
+    "patient_id": "synthetic-patient-0186",
+    "type": " inpatient ",
+    "start_time": "2025-03-14T08:00:00",
+    "end_time": "2025-03-20T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0373",
+    "patient_id": "synthetic-patient-0187",
+    "type": " inpatient ",
+    "start_time": "2025-03-15T08:00:00",
+    "end_time": "2025-03-21T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0374",
+    "patient_id": "synthetic-patient-0187",
+    "type": " inpatient ",
+    "start_time": "2025-03-16T08:00:00",
+    "end_time": "2025-03-22T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0375",
+    "patient_id": "synthetic-patient-0188",
+    "type": " inpatient ",
+    "start_time": "2025-03-17T08:00:00",
+    "end_time": "2025-03-23T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0376",
+    "patient_id": "synthetic-patient-0188",
+    "type": " inpatient ",
+    "start_time": "2025-03-18T08:00:00",
+    "end_time": "2025-03-24T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0377",
+    "patient_id": "synthetic-patient-0189",
+    "type": " inpatient ",
+    "start_time": "2025-03-19T08:00:00",
+    "end_time": "2025-03-25T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0378",
+    "patient_id": "synthetic-patient-0189",
+    "type": " inpatient ",
+    "start_time": "2025-03-20T08:00:00",
+    "end_time": "2025-03-26T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0379",
+    "patient_id": "synthetic-patient-0190",
+    "type": " inpatient ",
+    "start_time": "2025-03-21T08:00:00",
+    "end_time": "2025-03-27T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0380",
+    "patient_id": "synthetic-patient-0190",
+    "type": " inpatient ",
+    "start_time": "2025-03-22T08:00:00",
+    "end_time": "2025-03-28T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0381",
+    "patient_id": "synthetic-patient-0191",
+    "type": " inpatient ",
+    "start_time": "2025-03-23T08:00:00",
+    "end_time": "2025-03-29T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0382",
+    "patient_id": "synthetic-patient-0191",
+    "type": " inpatient ",
+    "start_time": "2025-03-24T08:00:00",
+    "end_time": "2025-03-30T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0383",
+    "patient_id": "synthetic-patient-0192",
+    "type": " inpatient ",
+    "start_time": "2025-03-25T08:00:00",
+    "end_time": "2025-03-31T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0384",
+    "patient_id": "synthetic-patient-0192",
+    "type": " inpatient ",
+    "start_time": "2025-03-26T08:00:00",
+    "end_time": "2025-04-01T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0385",
+    "patient_id": "synthetic-patient-0193",
+    "type": " inpatient ",
+    "start_time": "2025-03-27T08:00:00",
+    "end_time": "2025-04-02T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0386",
+    "patient_id": "synthetic-patient-0193",
+    "type": " inpatient ",
+    "start_time": "2025-03-28T08:00:00",
+    "end_time": "2025-04-03T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0387",
+    "patient_id": "synthetic-patient-0194",
+    "type": " inpatient ",
+    "start_time": "2025-03-29T08:00:00",
+    "end_time": "2025-04-04T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0388",
+    "patient_id": "synthetic-patient-0194",
+    "type": " inpatient ",
+    "start_time": "2025-03-30T08:00:00",
+    "end_time": "2025-04-05T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0389",
+    "patient_id": "synthetic-patient-0195",
+    "type": " inpatient ",
+    "start_time": "2025-03-31T08:00:00",
+    "end_time": "2025-04-06T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0390",
+    "patient_id": "synthetic-patient-0195",
+    "type": " inpatient ",
+    "start_time": "2025-04-01T08:00:00",
+    "end_time": "2025-04-07T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0391",
+    "patient_id": "synthetic-patient-0196",
+    "type": " inpatient ",
+    "start_time": "2025-04-02T08:00:00",
+    "end_time": "2025-04-08T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0392",
+    "patient_id": "synthetic-patient-0196",
+    "type": " inpatient ",
+    "start_time": "2025-04-03T08:00:00",
+    "end_time": "2025-04-09T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0393",
+    "patient_id": "synthetic-patient-0197",
+    "type": " inpatient ",
+    "start_time": "2025-04-04T08:00:00",
+    "end_time": "2025-04-10T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0394",
+    "patient_id": "synthetic-patient-0197",
+    "type": " inpatient ",
+    "start_time": "2025-04-05T08:00:00",
+    "end_time": "2025-04-11T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0395",
+    "patient_id": "synthetic-patient-0198",
+    "type": " inpatient ",
+    "start_time": "2025-04-06T08:00:00",
+    "end_time": "2025-04-12T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0396",
+    "patient_id": "synthetic-patient-0198",
+    "type": " inpatient ",
+    "start_time": "2025-04-07T08:00:00",
+    "end_time": "2025-04-13T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0397",
+    "patient_id": "synthetic-patient-0199",
+    "type": " inpatient ",
+    "start_time": "2025-04-08T08:00:00",
+    "end_time": "2025-04-14T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0398",
+    "patient_id": "synthetic-patient-0199",
+    "type": " inpatient ",
+    "start_time": "2025-04-09T08:00:00",
+    "end_time": "2025-04-15T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0399",
+    "patient_id": "synthetic-patient-0200",
+    "type": " inpatient ",
+    "start_time": "2025-04-10T08:00:00",
+    "end_time": "2025-04-16T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0400",
+    "patient_id": "synthetic-patient-0200",
+    "type": " inpatient ",
+    "start_time": "2025-04-11T08:00:00",
+    "end_time": "2025-04-17T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0401",
+    "patient_id": "synthetic-patient-0201",
+    "type": " inpatient ",
+    "start_time": "2025-04-12T08:00:00",
+    "end_time": "2025-04-18T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0402",
+    "patient_id": "synthetic-patient-0201",
+    "type": " inpatient ",
+    "start_time": "2025-04-13T08:00:00",
+    "end_time": "2025-04-19T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0403",
+    "patient_id": "synthetic-patient-0202",
+    "type": " inpatient ",
+    "start_time": "2025-04-14T08:00:00",
+    "end_time": "2025-04-20T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0404",
+    "patient_id": "synthetic-patient-0202",
+    "type": " inpatient ",
+    "start_time": "2025-04-15T08:00:00",
+    "end_time": "2025-04-21T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0405",
+    "patient_id": "synthetic-patient-0203",
+    "type": " inpatient ",
+    "start_time": "2025-04-16T08:00:00",
+    "end_time": "2025-04-22T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0406",
+    "patient_id": "synthetic-patient-0203",
+    "type": " inpatient ",
+    "start_time": "2025-04-17T08:00:00",
+    "end_time": "2025-04-23T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0407",
+    "patient_id": "synthetic-patient-0204",
+    "type": " inpatient ",
+    "start_time": "2025-04-18T08:00:00",
+    "end_time": "2025-04-24T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0408",
+    "patient_id": "synthetic-patient-0204",
+    "type": " inpatient ",
+    "start_time": "2025-04-19T08:00:00",
+    "end_time": "2025-04-25T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0409",
+    "patient_id": "synthetic-patient-0205",
+    "type": " inpatient ",
+    "start_time": "2025-04-20T08:00:00",
+    "end_time": "2025-04-26T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0410",
+    "patient_id": "synthetic-patient-0205",
+    "type": " inpatient ",
+    "start_time": "2025-04-21T08:00:00",
+    "end_time": "2025-04-27T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0411",
+    "patient_id": "synthetic-patient-0206",
+    "type": " inpatient ",
+    "start_time": "2025-04-22T08:00:00",
+    "end_time": "2025-04-28T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0412",
+    "patient_id": "synthetic-patient-0206",
+    "type": " inpatient ",
+    "start_time": "2025-04-23T08:00:00",
+    "end_time": "2025-04-29T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0413",
+    "patient_id": "synthetic-patient-0207",
+    "type": " inpatient ",
+    "start_time": "2025-04-24T08:00:00",
+    "end_time": "2025-04-30T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0414",
+    "patient_id": "synthetic-patient-0207",
+    "type": " inpatient ",
+    "start_time": "2025-04-25T08:00:00",
+    "end_time": "2025-05-01T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0415",
+    "patient_id": "synthetic-patient-0208",
+    "type": " inpatient ",
+    "start_time": "2025-04-26T08:00:00",
+    "end_time": "2025-05-02T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0416",
+    "patient_id": "synthetic-patient-0208",
+    "type": " inpatient ",
+    "start_time": "2025-04-27T08:00:00",
+    "end_time": "2025-05-03T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0417",
+    "patient_id": "synthetic-patient-0209",
+    "type": " inpatient ",
+    "start_time": "2025-04-28T08:00:00",
+    "end_time": "2025-05-04T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0418",
+    "patient_id": "synthetic-patient-0209",
+    "type": " inpatient ",
+    "start_time": "2025-04-29T08:00:00",
+    "end_time": "2025-05-05T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0419",
+    "patient_id": "synthetic-patient-0210",
+    "type": " inpatient ",
+    "start_time": "2025-04-30T08:00:00",
+    "end_time": "2025-05-06T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0420",
+    "patient_id": "synthetic-patient-0210",
+    "type": " inpatient ",
+    "start_time": "2025-05-01T08:00:00",
+    "end_time": "2025-05-07T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0421",
+    "patient_id": "synthetic-patient-0211",
+    "type": " inpatient ",
+    "start_time": "2025-05-02T08:00:00",
+    "end_time": "2025-05-08T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0422",
+    "patient_id": "synthetic-patient-0211",
+    "type": " inpatient ",
+    "start_time": "2025-05-03T08:00:00",
+    "end_time": "2025-05-09T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0423",
+    "patient_id": "synthetic-patient-0212",
+    "type": " inpatient ",
+    "start_time": "2025-05-04T08:00:00",
+    "end_time": "2025-05-10T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0424",
+    "patient_id": "synthetic-patient-0212",
+    "type": " inpatient ",
+    "start_time": "2025-05-05T08:00:00",
+    "end_time": "2025-05-11T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0425",
+    "patient_id": "synthetic-patient-0213",
+    "type": " inpatient ",
+    "start_time": "2025-05-06T08:00:00",
+    "end_time": "2025-05-12T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0426",
+    "patient_id": "synthetic-patient-0213",
+    "type": " inpatient ",
+    "start_time": "2025-05-07T08:00:00",
+    "end_time": "2025-05-13T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0427",
+    "patient_id": "synthetic-patient-0214",
+    "type": " inpatient ",
+    "start_time": "2025-05-08T08:00:00",
+    "end_time": "2025-05-14T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0428",
+    "patient_id": "synthetic-patient-0214",
+    "type": " inpatient ",
+    "start_time": "2025-05-09T08:00:00",
+    "end_time": "2025-05-15T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0429",
+    "patient_id": "synthetic-patient-0215",
+    "type": " inpatient ",
+    "start_time": "2025-05-10T08:00:00",
+    "end_time": "2025-05-16T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0430",
+    "patient_id": "synthetic-patient-0215",
+    "type": " inpatient ",
+    "start_time": "2025-05-11T08:00:00",
+    "end_time": "2025-05-17T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0431",
+    "patient_id": "synthetic-patient-0216",
+    "type": " inpatient ",
+    "start_time": "2025-05-12T08:00:00",
+    "end_time": "2025-05-18T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0432",
+    "patient_id": "synthetic-patient-0216",
+    "type": " inpatient ",
+    "start_time": "2025-05-13T08:00:00",
+    "end_time": "2025-05-19T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0433",
+    "patient_id": "synthetic-patient-0217",
+    "type": " inpatient ",
+    "start_time": "2025-05-14T08:00:00",
+    "end_time": "2025-05-20T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0434",
+    "patient_id": "synthetic-patient-0217",
+    "type": " inpatient ",
+    "start_time": "2025-05-15T08:00:00",
+    "end_time": "2025-05-21T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0435",
+    "patient_id": "synthetic-patient-0218",
+    "type": " inpatient ",
+    "start_time": "2025-05-16T08:00:00",
+    "end_time": "2025-05-22T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0436",
+    "patient_id": "synthetic-patient-0218",
+    "type": " inpatient ",
+    "start_time": "2025-05-17T08:00:00",
+    "end_time": "2025-05-23T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0437",
+    "patient_id": "synthetic-patient-0219",
+    "type": " inpatient ",
+    "start_time": "2025-05-18T08:00:00",
+    "end_time": "2025-05-24T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0438",
+    "patient_id": "synthetic-patient-0219",
+    "type": " inpatient ",
+    "start_time": "2025-05-19T08:00:00",
+    "end_time": "2025-05-25T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0439",
+    "patient_id": "synthetic-patient-0220",
+    "type": " inpatient ",
+    "start_time": "2025-05-20T08:00:00",
+    "end_time": "2025-05-26T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0440",
+    "patient_id": "synthetic-patient-0220",
+    "type": " inpatient ",
+    "start_time": "2025-05-21T08:00:00",
+    "end_time": "2025-05-27T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0441",
+    "patient_id": "synthetic-patient-0221",
+    "type": " inpatient ",
+    "start_time": "2025-05-22T08:00:00",
+    "end_time": "2025-05-28T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0442",
+    "patient_id": "synthetic-patient-0221",
+    "type": " inpatient ",
+    "start_time": "2025-05-23T08:00:00",
+    "end_time": "2025-05-29T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0443",
+    "patient_id": "synthetic-patient-0222",
+    "type": " inpatient ",
+    "start_time": "2025-05-24T08:00:00",
+    "end_time": "2025-05-30T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0444",
+    "patient_id": "synthetic-patient-0222",
+    "type": " inpatient ",
+    "start_time": "2025-05-25T08:00:00",
+    "end_time": "2025-05-31T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0445",
+    "patient_id": "synthetic-patient-0223",
+    "type": " inpatient ",
+    "start_time": "2025-05-26T08:00:00",
+    "end_time": "2025-06-01T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0446",
+    "patient_id": "synthetic-patient-0223",
+    "type": " inpatient ",
+    "start_time": "2025-05-27T08:00:00",
+    "end_time": "2025-06-02T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0447",
+    "patient_id": "synthetic-patient-0224",
+    "type": " inpatient ",
+    "start_time": "2025-05-28T08:00:00",
+    "end_time": "2025-06-03T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0448",
+    "patient_id": "synthetic-patient-0224",
+    "type": " inpatient ",
+    "start_time": "2025-05-29T08:00:00",
+    "end_time": "2025-06-04T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0449",
+    "patient_id": "synthetic-patient-0225",
+    "type": " inpatient ",
+    "start_time": "2025-05-30T08:00:00",
+    "end_time": "2025-06-05T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0450",
+    "patient_id": "synthetic-patient-0225",
+    "type": " inpatient ",
+    "start_time": "2025-05-31T08:00:00",
+    "end_time": "2025-06-06T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0451",
+    "patient_id": "synthetic-patient-0226",
+    "type": " inpatient ",
+    "start_time": "2025-06-01T08:00:00",
+    "end_time": "2025-06-07T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0452",
+    "patient_id": "synthetic-patient-0226",
+    "type": " inpatient ",
+    "start_time": "2025-06-02T08:00:00",
+    "end_time": "2025-06-08T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0453",
+    "patient_id": "synthetic-patient-0227",
+    "type": " inpatient ",
+    "start_time": "2025-06-03T08:00:00",
+    "end_time": "2025-06-09T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0454",
+    "patient_id": "synthetic-patient-0227",
+    "type": " inpatient ",
+    "start_time": "2025-06-04T08:00:00",
+    "end_time": "2025-06-10T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0455",
+    "patient_id": "synthetic-patient-0228",
+    "type": " inpatient ",
+    "start_time": "2025-06-05T08:00:00",
+    "end_time": "2025-06-11T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0456",
+    "patient_id": "synthetic-patient-0228",
+    "type": " inpatient ",
+    "start_time": "2025-06-06T08:00:00",
+    "end_time": "2025-06-12T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0457",
+    "patient_id": "synthetic-patient-0229",
+    "type": " inpatient ",
+    "start_time": "2025-06-07T08:00:00",
+    "end_time": "2025-06-13T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0458",
+    "patient_id": "synthetic-patient-0229",
+    "type": " inpatient ",
+    "start_time": "2025-06-08T08:00:00",
+    "end_time": "2025-06-14T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0459",
+    "patient_id": "synthetic-patient-0230",
+    "type": " inpatient ",
+    "start_time": "2025-06-09T08:00:00",
+    "end_time": "2025-06-15T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0460",
+    "patient_id": "synthetic-patient-0230",
+    "type": " inpatient ",
+    "start_time": "2025-06-10T08:00:00",
+    "end_time": "2025-06-16T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0461",
+    "patient_id": "synthetic-patient-0231",
+    "type": " inpatient ",
+    "start_time": "2025-06-11T08:00:00",
+    "end_time": "2025-06-17T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0462",
+    "patient_id": "synthetic-patient-0231",
+    "type": " inpatient ",
+    "start_time": "2025-06-12T08:00:00",
+    "end_time": "2025-06-18T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0463",
+    "patient_id": "synthetic-patient-0232",
+    "type": " inpatient ",
+    "start_time": "2025-06-13T08:00:00",
+    "end_time": "2025-06-19T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0464",
+    "patient_id": "synthetic-patient-0232",
+    "type": " inpatient ",
+    "start_time": "2025-06-14T08:00:00",
+    "end_time": "2025-06-20T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0465",
+    "patient_id": "synthetic-patient-0233",
+    "type": " inpatient ",
+    "start_time": "2025-06-15T08:00:00",
+    "end_time": "2025-06-21T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0466",
+    "patient_id": "synthetic-patient-0233",
+    "type": " inpatient ",
+    "start_time": "2025-06-16T08:00:00",
+    "end_time": "2025-06-22T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0467",
+    "patient_id": "synthetic-patient-0234",
+    "type": " inpatient ",
+    "start_time": "2025-06-17T08:00:00",
+    "end_time": "2025-06-23T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0468",
+    "patient_id": "synthetic-patient-0234",
+    "type": " inpatient ",
+    "start_time": "2025-06-18T08:00:00",
+    "end_time": "2025-06-24T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0469",
+    "patient_id": "synthetic-patient-0235",
+    "type": " inpatient ",
+    "start_time": "2025-06-19T08:00:00",
+    "end_time": "2025-06-25T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0470",
+    "patient_id": "synthetic-patient-0235",
+    "type": " inpatient ",
+    "start_time": "2025-06-20T08:00:00",
+    "end_time": "2025-06-26T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0471",
+    "patient_id": "synthetic-patient-0236",
+    "type": " inpatient ",
+    "start_time": "2025-06-21T08:00:00",
+    "end_time": "2025-06-27T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0472",
+    "patient_id": "synthetic-patient-0236",
+    "type": " inpatient ",
+    "start_time": "2025-06-22T08:00:00",
+    "end_time": "2025-06-28T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0473",
+    "patient_id": "synthetic-patient-0237",
+    "type": " inpatient ",
+    "start_time": "2025-06-23T08:00:00",
+    "end_time": "2025-06-29T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0474",
+    "patient_id": "synthetic-patient-0237",
+    "type": " inpatient ",
+    "start_time": "2025-06-24T08:00:00",
+    "end_time": "2025-06-30T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0475",
+    "patient_id": "synthetic-patient-0238",
+    "type": " inpatient ",
+    "start_time": "2025-06-25T08:00:00",
+    "end_time": "2025-07-01T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0476",
+    "patient_id": "synthetic-patient-0238",
+    "type": " inpatient ",
+    "start_time": "2025-06-26T08:00:00",
+    "end_time": "2025-07-02T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0477",
+    "patient_id": "synthetic-patient-0239",
+    "type": " inpatient ",
+    "start_time": "2025-06-27T08:00:00",
+    "end_time": "2025-07-03T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0478",
+    "patient_id": "synthetic-patient-0239",
+    "type": " inpatient ",
+    "start_time": "2025-06-28T08:00:00",
+    "end_time": "2025-07-04T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0479",
+    "patient_id": "synthetic-patient-0240",
+    "type": " inpatient ",
+    "start_time": "2025-06-29T08:00:00",
+    "end_time": "2025-07-05T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0480",
+    "patient_id": "synthetic-patient-0240",
+    "type": " inpatient ",
+    "start_time": "2025-06-30T08:00:00",
+    "end_time": "2025-07-06T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0481",
+    "patient_id": "synthetic-patient-0241",
+    "type": " inpatient ",
+    "start_time": "2025-07-01T08:00:00",
+    "end_time": "2025-07-07T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0482",
+    "patient_id": "synthetic-patient-0241",
+    "type": " inpatient ",
+    "start_time": "2025-07-02T08:00:00",
+    "end_time": "2025-07-08T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0483",
+    "patient_id": "synthetic-patient-0242",
+    "type": " inpatient ",
+    "start_time": "2025-07-03T08:00:00",
+    "end_time": "2025-07-09T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0484",
+    "patient_id": "synthetic-patient-0242",
+    "type": " inpatient ",
+    "start_time": "2025-07-04T08:00:00",
+    "end_time": "2025-07-10T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0485",
+    "patient_id": "synthetic-patient-0243",
+    "type": " inpatient ",
+    "start_time": "2025-07-05T08:00:00",
+    "end_time": "2025-07-11T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0486",
+    "patient_id": "synthetic-patient-0243",
+    "type": " inpatient ",
+    "start_time": "2025-07-06T08:00:00",
+    "end_time": "2025-07-12T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0487",
+    "patient_id": "synthetic-patient-0244",
+    "type": " inpatient ",
+    "start_time": "2025-07-07T08:00:00",
+    "end_time": "2025-07-13T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0488",
+    "patient_id": "synthetic-patient-0244",
+    "type": " inpatient ",
+    "start_time": "2025-07-08T08:00:00",
+    "end_time": "2025-07-14T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0489",
+    "patient_id": "synthetic-patient-0245",
+    "type": " inpatient ",
+    "start_time": "2025-07-09T08:00:00",
+    "end_time": "2025-07-15T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0490",
+    "patient_id": "synthetic-patient-0245",
+    "type": " inpatient ",
+    "start_time": "2025-07-10T08:00:00",
+    "end_time": "2025-07-16T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0491",
+    "patient_id": "synthetic-patient-0246",
+    "type": " inpatient ",
+    "start_time": "2025-07-11T08:00:00",
+    "end_time": "2025-07-17T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0492",
+    "patient_id": "synthetic-patient-0246",
+    "type": " inpatient ",
+    "start_time": "2025-07-12T08:00:00",
+    "end_time": "2025-07-18T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0493",
+    "patient_id": "synthetic-patient-0247",
+    "type": " inpatient ",
+    "start_time": "2025-07-13T08:00:00",
+    "end_time": "2025-07-19T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0494",
+    "patient_id": "synthetic-patient-0247",
+    "type": " inpatient ",
+    "start_time": "2025-07-14T08:00:00",
+    "end_time": "2025-07-20T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0495",
+    "patient_id": "synthetic-patient-0248",
+    "type": " inpatient ",
+    "start_time": "2025-07-15T08:00:00",
+    "end_time": "2025-07-21T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0496",
+    "patient_id": "synthetic-patient-0248",
+    "type": " inpatient ",
+    "start_time": "2025-07-16T08:00:00",
+    "end_time": "2025-07-22T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0497",
+    "patient_id": "synthetic-patient-0249",
+    "type": " inpatient ",
+    "start_time": "2025-07-17T08:00:00",
+    "end_time": "2025-07-23T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0498",
+    "patient_id": "synthetic-patient-0249",
+    "type": " inpatient ",
+    "start_time": "2025-07-18T08:00:00",
+    "end_time": "2025-07-24T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0499",
+    "patient_id": "synthetic-patient-0250",
+    "type": " inpatient ",
+    "start_time": "2025-07-19T08:00:00",
+    "end_time": "2025-07-25T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0500",
+    "patient_id": "synthetic-patient-0250",
+    "type": " inpatient ",
+    "start_time": "2025-07-20T08:00:00",
+    "end_time": "2025-07-26T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0501",
+    "patient_id": "synthetic-patient-0251",
+    "type": " inpatient ",
+    "start_time": "2025-07-21T08:00:00",
+    "end_time": "2025-07-27T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0502",
+    "patient_id": "synthetic-patient-0251",
+    "type": " inpatient ",
+    "start_time": "2025-07-22T08:00:00",
+    "end_time": "2025-07-28T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0503",
+    "patient_id": "synthetic-patient-0252",
+    "type": " inpatient ",
+    "start_time": "2025-07-23T08:00:00",
+    "end_time": "2025-07-29T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0504",
+    "patient_id": "synthetic-patient-0252",
+    "type": " inpatient ",
+    "start_time": "2025-07-24T08:00:00",
+    "end_time": "2025-07-30T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0505",
+    "patient_id": "synthetic-patient-0253",
+    "type": " inpatient ",
+    "start_time": "2025-07-25T08:00:00",
+    "end_time": "2025-07-31T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0506",
+    "patient_id": "synthetic-patient-0253",
+    "type": " inpatient ",
+    "start_time": "2025-07-26T08:00:00",
+    "end_time": "2025-08-01T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0507",
+    "patient_id": "synthetic-patient-0254",
+    "type": " inpatient ",
+    "start_time": "2025-07-27T08:00:00",
+    "end_time": "2025-08-02T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0508",
+    "patient_id": "synthetic-patient-0254",
+    "type": " inpatient ",
+    "start_time": "2025-07-28T08:00:00",
+    "end_time": "2025-08-03T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0509",
+    "patient_id": "synthetic-patient-0255",
+    "type": " inpatient ",
+    "start_time": "2025-07-29T08:00:00",
+    "end_time": "2025-08-04T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0510",
+    "patient_id": "synthetic-patient-0255",
+    "type": " inpatient ",
+    "start_time": "2025-07-30T08:00:00",
+    "end_time": "2025-08-05T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0511",
+    "patient_id": "synthetic-patient-0256",
+    "type": " inpatient ",
+    "start_time": "2025-07-31T08:00:00",
+    "end_time": "2025-08-06T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0512",
+    "patient_id": "synthetic-patient-0256",
+    "type": " inpatient ",
+    "start_time": "2025-08-01T08:00:00",
+    "end_time": "2025-08-07T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0513",
+    "patient_id": "synthetic-patient-0257",
+    "type": " inpatient ",
+    "start_time": "2025-08-02T08:00:00",
+    "end_time": "2025-08-08T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0514",
+    "patient_id": "synthetic-patient-0257",
+    "type": " inpatient ",
+    "start_time": "2025-08-03T08:00:00",
+    "end_time": "2025-08-09T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0515",
+    "patient_id": "synthetic-patient-0258",
+    "type": " inpatient ",
+    "start_time": "2025-08-04T08:00:00",
+    "end_time": "2025-08-10T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0516",
+    "patient_id": "synthetic-patient-0258",
+    "type": " inpatient ",
+    "start_time": "2025-08-05T08:00:00",
+    "end_time": "2025-08-11T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0517",
+    "patient_id": "synthetic-patient-0259",
+    "type": " inpatient ",
+    "start_time": "2025-08-06T08:00:00",
+    "end_time": "2025-08-12T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0518",
+    "patient_id": "synthetic-patient-0259",
+    "type": " inpatient ",
+    "start_time": "2025-08-07T08:00:00",
+    "end_time": "2025-08-13T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0519",
+    "patient_id": "synthetic-patient-0260",
+    "type": " inpatient ",
+    "start_time": "2025-08-08T08:00:00",
+    "end_time": "2025-08-14T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  },
+  {
+    "id": "synthetic-encounter-0520",
+    "patient_id": "synthetic-patient-0260",
+    "type": " inpatient ",
+    "start_time": "2025-08-09T08:00:00",
+    "end_time": "2025-08-15T10:00:00",
+    "reason_description": "Synthetic encounter for scale regression"
+  }
+]

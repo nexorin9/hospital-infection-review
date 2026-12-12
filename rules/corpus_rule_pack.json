@@ -1,0 +1,295 @@
+{
+  "pack_id": "hospital-infection-review-corpus-rules",
+  "pack_version": "2026.11.1",
+  "format": "json",
+  "format_note": "JSON 是 YAML 1.2 的子集，规则包用 JSON 落盘可由 json 与 yaml 两种加载器读取；本轮只用标准库 json 解析，避免为读规则包引入强依赖。",
+  "effective_from": "2026-11-09",
+  "scope": "本规则包只承载「判定候选层」与「上报字段核对层」的确定性规则。每条规则必须写明 domain/ 语料依据（来源文件 + 文号 + 锚点 + 逐字摘录）；无依据的规则不得入包。",
+  "corpus_basis_summary": "规则依据全部取自仓库 domain/ 资产层（CH S-DRG 分组逻辑、医保编码规则、结算清单字段规范、医保违规负面清单、处方审核规则体系、病历书写基本规范）；模型记忆与项目自拟口径不得写入本包。",
+  "known_gaps": [
+    "WS/T 857—2025《医院感染诊断标准》与 WS/T 312—2009《医院感染监测标准》原文不在 domain/ 资产层内，临床判定层（感染灶部位、48h/14d 时间窗）尚无可对拍的金标准，待人工标注。",
+    "MDC 大类粒度不足以区分呼吸道感染与呼吸系统其他疾病（社区获得性肺炎归 MDCE 而非 MDCS），判定候选层只作大类级提示，不作临床判定。",
+    "诊断→MDC 的映射表未收录于 domain/，本包只锁定先期分组与治疗方式分流两类可直接推导的分层结果。",
+    "女性专属诊断清单当前仅收录语料已出现的条目（子宫肌瘤），扩充需人工标注。",
+    "必须做皮试的药品清单当前仅收录语料已出现的条目（青霉素类注射剂），扩充需人工标注。"
+  ],
+  "rules": {
+    "R-MDC-CATEGORY": {
+      "family": "mdc_category",
+      "statement": "26 个 MDC 大类中，类目名称含「感染」的为感染相关类目（MDCS 感染及寄生虫病、MDCY HIV感染疾病）；其余类目不得据以发起医院感染判定，只能判不出。",
+      "basis": {
+        "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+        "doc_no": "医保办发〔2019〕36号",
+        "anchor": "§3 26 个 MDC 全表（第 19 / 25 行）",
+        "excerpt": "| 19 | MDCS | 感染及寄生虫病（全身性或不明确部位的） |"
+      },
+      "params": {
+        "criterion": "类目名称含「感染」",
+        "infection_related_categories": ["MDCS", "MDCY"]
+      }
+    },
+    "R-PREGROUP": {
+      "family": "drg_pregroup",
+      "statement": "先期分组（Pre-MDC）五条件：器官移植 → MDCA；呼吸机使用超过 96 小时 → MDCA；年龄 < 29 天 → MDCP；主要诊断或其他诊断为 HIV → MDCY；严重创伤 → MDCZ。先期分组优先于大类归组。",
+      "basis": {
+        "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+        "doc_no": "医保办发〔2019〕36号",
+        "anchor": "§2 先期分组（Pre-MDC）",
+        "excerpt": "- 主要诊断或其他诊断为 HIV → MDCY"
+      },
+      "params": {
+        "precedence_note": "语料未规定五条件之间的优先级，本包按 器官移植 > 呼吸机 > 年龄 <29 天 > HIV > 严重创伤 顺序取首个命中；金标准用例不存在多条件同时命中，故该顺序不影响对拍结果。",
+        "conditions": [
+          {
+            "key": "organ_transplant",
+            "mdc": "MDCA",
+            "label": "器官移植",
+            "match": {"fields": ["主要操作", "主诊断"], "contains": "移植"}
+          },
+          {
+            "key": "ventilator_over_96h",
+            "mdc": "MDCA",
+            "label": "呼吸机使用超过 96 小时",
+            "match": {"field": "呼吸机使用", "number": 96, "strictly_greater": true}
+          },
+          {
+            "key": "age_under_29_days",
+            "mdc": "MDCP",
+            "label": "年龄 < 29 天",
+            "match": {"field": "年龄", "unit_field": "年龄单位", "days_limit": 29}
+          },
+          {
+            "key": "hiv_diagnosis",
+            "mdc": "MDCY",
+            "label": "主要诊断或其他诊断为 HIV",
+            "match": {"fields": ["主诊断", "其他诊断"], "contains": "HIV"}
+          },
+          {
+            "key": "severe_trauma",
+            "mdc": "MDCZ",
+            "label": "严重创伤",
+            "match": {"fields": ["主诊断"], "contains": "创伤"}
+          }
+        ]
+      }
+    },
+    "R-TREATMENT-TYPE": {
+      "family": "drg_pregroup",
+      "statement": "非先期分组病例按治疗方式分流：有手术室手术 → 外科；无手术操作 → 内科。",
+      "basis": {
+        "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+        "doc_no": "医保办发〔2019〕36号",
+        "anchor": "§1 分组三步法（第 2 步 ADRG）",
+        "excerpt": "各大类下按治疗方式分外科、非手术室操作、内科三类"
+      },
+      "params": {
+        "surgical_type": "外科",
+        "medical_type": "内科",
+        "surgery_fields": ["主要操作"]
+      }
+    },
+    "R-SEX-SPLIT": {
+      "family": "report_field",
+      "statement": "生殖系统诊断按性别差异分流；女性专属诊断出现在男性患者身上属业务校验不通过。",
+      "basis": {
+        "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+        "doc_no": "医保办发〔2019〕36号",
+        "anchor": "§3 26 个 MDC 全表 表下注",
+        "excerpt": "注意：生殖系统诊断按性别差异分入 MDCN 或 MDCM。"
+      },
+      "params": {
+        "female_only_diagnoses": ["子宫肌瘤"],
+        "female_only_diagnoses_gap": "语料仅收录 子宫肌瘤（见 cases/drg_mdc_cases.json drg-008 与 cases/settlement_qc_cases.json qc-007），扩充需人工标注。"
+      }
+    },
+    "R-ICD-STRUCTURE": {
+      "family": "icd_structure",
+      "statement": "疾病诊断编码为 ICD-10 医保版 6 位结构：第 1-3 位类目（1 位大写英文字母 + 2 位阿拉伯数字）、第 4 位亚目（1 位阿拉伯数字）、第 5-6 位延拓区分码（2 位阿拉伯数字）。校验第一层为结构校验（位数、字符集、章节归属）。",
+      "basis": {
+        "source_file": "domain/dictionaries/医保编码规则_ICD与药品.md",
+        "doc_no": "医保发〔2019〕55号",
+        "anchor": "§1 疾病诊断编码（ICD-10 医保版）与 §5 应用要点",
+        "excerpt": "| 第 4 位 | 亚目 | 1 位阿拉伯数字，疾病大类细分 |"
+      },
+      "params": {
+        "accept_alnum_length": [4, 6],
+        "accept_length_note": "语料 cases/settlement_qc_cases.json qc-005 判定「A09.9」（去分隔点后 4 位）为结构合规，故下限取 4；上限 6 对应第 5-6 位延拓区分码。",
+        "allow_single_dot_after_position": 3,
+        "require_upper_leading_letter": true,
+        "digits_after_leading_letter": true
+      }
+    },
+    "R-REPORT-MAIN-DIAG": {
+      "family": "report_field",
+      "statement": "质控硬校验：主诊断有且只有一个，否则校验不通过；手术操作不为空时主手术操作有且只有一个。",
+      "basis": {
+        "source_file": "domain/dictionaries/医保结算清单字段规范.md",
+        "doc_no": "医保办发〔2021〕34号",
+        "anchor": "§3 填报硬规则 第 4 条（质控硬校验）",
+        "excerpt": "主诊断有且只有一个，否则校验不通过；手术操作不为空时主手术操作有且只有一个；离院方式为 2 或 3 时拟接收机构名称、代码必有值。"
+      },
+      "params": {
+        "empty_markers": ["空", "", "-", "无", null]
+      }
+    },
+    "R-REPORT-DISCHARGE": {
+      "family": "report_field",
+      "statement": "离院方式为 2 或 3（转院/转社区）时拟接收机构名称与代码必有值。",
+      "basis": {
+        "source_file": "domain/dictionaries/医保结算清单字段规范.md",
+        "doc_no": "医保办发〔2021〕34号",
+        "anchor": "§2 住院诊疗信息关键字段（离院方式）",
+        "excerpt": "离院方式（2/3 时须填拟接收机构名称与代码）。"
+      },
+      "params": {
+        "linked_discharge_codes": ["2", "3"]
+      }
+    },
+    "R-REPORT-FEE-DATE": {
+      "family": "report_field",
+      "statement": "费用发生日期超出住院日期范围时校验不通过（费用日期不在住院期间）。",
+      "basis": {
+        "source_file": "domain/rules/医保违规负面清单.md",
+        "doc_no": "国务院令第735号 / 武汉市 10 大类负面清单",
+        "anchor": "§4 智能审核规则条目 第 6 条",
+        "excerpt": "**费用日期不在住院期间**：费用发生日期超出住院日期范围，或一次性补传费用明细；"
+      },
+      "params": {
+        "fee_date_key_hint": "费用",
+        "admission_key": "入院时间",
+        "discharge_key": "出院时间"
+      }
+    },
+    "R-REPORT-NAME-CODE": {
+      "family": "report_field",
+      "statement": "填写疾病诊断、手术及操作项目时应当同时填写名称及代码。",
+      "basis": {
+        "source_file": "domain/dictionaries/医保结算清单字段规范.md",
+        "doc_no": "医保办发〔2021〕34号",
+        "anchor": "§3 填报硬规则 第 2 条",
+        "excerpt": "诊断代码：西医用医保 ICD-10 版，手术操作用医保 ICD-9-CM-3 版，中医用医保中医版，名称与代码同时填报。"
+      },
+      "params": {
+        "flag_field": "填报要求",
+        "flag_contains": "仅填代码不填名称"
+      }
+    },
+    "R-REPORT-ZONE": {
+      "family": "report_field",
+      "statement": "住院诊疗信息与门诊慢特病诊疗信息按就诊类型分区互斥填报；日间手术（住院医疗类型 2）走住院分区且住院诊疗信息可为空，普通住院（住院医疗类型 1）住院诊疗信息不得为空。",
+      "basis": {
+        "source_file": "domain/dictionaries/医保结算清单字段规范.md",
+        "doc_no": "医保办发〔2021〕34号",
+        "anchor": "§1 数据指标分区 与 §3 填报硬规则 第 3 条",
+        "excerpt": "有则必填，无则空项；所有项目均为必填数据指标。"
+      },
+      "params": {
+        "inpatient_type_field": "住院医疗类型",
+        "day_surgery_marker": "2",
+        "ordinary_inpatient_marker": "1",
+        "inpatient_zone_field": "住院诊疗信息"
+      }
+    },
+    "R-REPORT-REQUIRED": {
+      "family": "report_field",
+      "statement": "清单全表均为必填项（选填项已取消），上报报文不得存在缺项。",
+      "basis": {
+        "source_file": "domain/corpus/settlement/settlement_list_js_江苏省贯彻结算清单修订通知含修订要点.txt",
+        "doc_no": "苏医保办发〔2021〕38号（贯彻医保办发〔2021〕34号）",
+        "anchor": "二、准确把握清单修订事项及内容",
+        "excerpt": "一是取消了选填项，清单全表均为必填项；"
+      },
+      "params": {
+        "required_report_fields": ["清单流水号", "医疗机构代码", "患者姓名", "主要诊断", "诊断代码", "入院时间", "出院时间"]
+      }
+    },
+    "R-REPORT-AMOUNT": {
+      "family": "report_field",
+      "statement": "收费信息勾稽关系：金额合计=医保统筹基金支付+补充医疗保险支付+医疗救助支付+个人负担，个人负担=其他支付+个人支付。",
+      "basis": {
+        "source_file": "domain/corpus/settlement/settlement_list_js_江苏省贯彻结算清单修订通知含修订要点.txt",
+        "doc_no": "苏医保办发〔2021〕38号（贯彻医保办发〔2021〕34号）",
+        "anchor": "二、准确把握清单修订事项及内容（勾稽关系）",
+        "excerpt": "金额合计=医保统筹基金支付+补充医疗保险支付+医疗救助支付+个人负担，个人负担=其他支付+个人支付"
+      },
+      "params": {
+        "amount_total_field": "金额合计",
+        "amount_components": ["医保统筹基金支付", "补充医疗保险支付", "医疗救助支付", "个人负担"],
+        "personal_components": ["其他支付", "个人支付"],
+        "personal_field": "个人负担"
+      }
+    },
+    "R-EVIDENCE-DOC-SET": {
+      "family": "evidence_completeness",
+      "statement": "住院病历内容包括住院病案首页、入院记录、病程记录、医嘱单、辅助检查报告单等；判定证据包所需文书以该清单为界，缺件不产出结论。",
+      "basis": {
+        "source_file": "domain/corpus/records/mr_writing_spec_2010_病历书写基本规范.html",
+        "doc_no": "卫医政发〔2010〕11号",
+        "anchor": "第三章 第十六条",
+        "excerpt": "住院病历内容包括住院病案首页、入院记录、病程记录、手术同意书、麻醉同意书、输血治疗知情同意书、特殊检查(特殊治疗)同意书、病危(重)通知书、医嘱单、辅助检查报告单、体温单、医学影像检查资料、病理资料等。"
+      },
+      "params": {
+        "required_documents": ["入院记录", "病程记录", "医嘱单", "辅助检查报告单"],
+        "required_documents_note": "第十六条列全 13 类住院病历内容；本产品判定证据包只取其中四类（入院记录、病程记录、医嘱单、辅助检查报告单），其余类别不参与齐备性闸门。"
+      }
+    },
+    "R-EVIDENCE-TIMELINESS": {
+      "family": "evidence_completeness",
+      "statement": "入院记录、再次或多次入院记录应当于患者入院后 24 小时内完成；24 小时内入出院记录应当于患者出院后 24 小时内完成。超时属时效不合规，应拒收。",
+      "basis": {
+        "source_file": "domain/corpus/records/mr_writing_spec_2010_病历书写基本规范.html",
+        "doc_no": "卫医政发〔2010〕11号",
+        "anchor": "第三章 第十七条",
+        "excerpt": "入院记录、再次或多次入院记录应当于患者入院后24小时内完成；24小时内入出院记录应当于患者出院后24小时内完成"
+      },
+      "params": {
+        "admission_record_limit_hours": 24,
+        "discharge_record_limit_hours": 24,
+        "ordinary_path": "普通住院",
+        "short_stay_path": "24小时内入出院"
+      }
+    },
+    "R-MED-NORMATIVE": {
+      "family": "medication_evidence",
+      "statement": "规范性审核：用法用量表述清楚，不得用「遵医嘱」「自用」含糊字句。",
+      "basis": {
+        "source_file": "domain/rules/处方审核规则体系.md",
+        "doc_no": "国卫办医发〔2018〕14号 / 卫生部令第53号",
+        "anchor": "§1 审核三层次 第 2 条（规范性审核）",
+        "excerpt": "用法用量表述清楚，不得用\"遵医嘱\"\"自用\"含糊字句；儿童处方写实际年龄，婴幼儿写日/月龄或体重；超量使用注明原因或再次签字。"
+      },
+      "params": {
+        "vague_usage": ["遵医嘱", "自用"]
+      }
+    },
+    "R-MED-SKIN-TEST": {
+      "family": "medication_evidence",
+      "statement": "适宜性审核第 1 项：规定必须做皮试的药品，是否注明过敏试验及结果判定；未注明应拦截并转药师复核。",
+      "basis": {
+        "source_file": "domain/rules/处方审核规则体系.md",
+        "doc_no": "国卫办医发〔2018〕14号",
+        "anchor": "§1 审核三层次 第 3 条（适宜性审核七项 第 1 项）",
+        "excerpt": "规定必须做皮试的药品，是否注明过敏试验及结果判定；"
+      },
+      "params": {
+        "skin_test_required_drugs": ["青霉素类注射剂"],
+        "skin_test_missing_marker": "未注明"
+      }
+    },
+    "R-MED-INDICATION": {
+      "family": "medication_evidence",
+      "statement": "适宜性审核第 2 项：处方用药与临床诊断的相符性。该判断需药品—适应症知识库，语料未收录知识库数据，按合规底线一律转人工复核，不得自动放行。",
+      "basis": {
+        "source_file": "domain/rules/处方审核规则体系.md",
+        "doc_no": "国卫办医发〔2018〕14号",
+        "anchor": "§1 审核三层次 第 3 条（适宜性审核七项 第 2 项）与 §5 引擎化要点",
+        "excerpt": "临床规则（适应症相符、相互作用）需知识库 + 人工复核；"
+      },
+      "params": {
+        "indication_dictionary_available": false,
+        "indication_fallback_verdict": "需人工复核",
+        "indication_fallback_note": "同 §4：系统筛选出的不合理处方及系统不能审核的部分必须人工审核。"
+      }
+    }
+  }
+}

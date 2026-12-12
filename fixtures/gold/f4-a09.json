@@ -1,0 +1,31 @@
+{
+  "case_id": "f4-a09",
+  "family": "icd_structure",
+  "title": "结构违规输入 'A09' 的结构校验",
+  "input": {
+    "code": "A09"
+  },
+  "expect": {
+    "verdict": "拒绝",
+    "check": "ICD-10 医保版结构",
+    "detail": {}
+  },
+  "negative": true,
+  "is_negative": true,
+  "sample_type": "negative",
+  "basis": {
+    "source_file": "domain/dictionaries/医保编码规则_ICD与药品.md",
+    "source_doc_no": "医保发〔2019〕55号",
+    "source_anchor": "§1 疾病诊断编码（ICD-10 医保版）与 §5 应用要点（第一层结构校验）",
+    "source_excerpt": "| 第 4 位 | 亚目 | 1 位阿拉伯数字，疾病大类细分 |",
+    "input_origin": "rule_clause_derived",
+    "source_sha256": "e7c011b97ac718da02b35047af3ce4ee44918834f3e3f27eb3e0c666427a7ee8",
+    "rule_source_file": "domain/dictionaries/医保编码规则_ICD与药品.md",
+    "rule_doc_no": "医保发〔2019〕55号",
+    "rule_anchor": "§1 疾病诊断编码（ICD-10 医保版）与 §5 应用要点",
+    "rule_excerpt": "| 第 4 位 | 亚目 | 1 位阿拉伯数字，疾病大类细分 |"
+  },
+  "source_file": "domain/dictionaries/医保编码规则_ICD与药品.md",
+  "source_doc_no": "医保发〔2019〕55号",
+  "source_anchor": "§1 疾病诊断编码（ICD-10 医保版）与 §5 应用要点（第一层结构校验）"
+}

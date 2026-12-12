@@ -1,0 +1,2453 @@
+[
+  {
+    "case_id": "f1-mdca",
+    "family": "mdc_category",
+    "title": "MDCA 先期分组疾病及相关操作 是否属感染相关大类",
+    "input": {
+      "mdc": "MDCA",
+      "名称": "先期分组疾病及相关操作",
+      "序号": 1
+    },
+    "expect": {
+      "verdict": "判不出",
+      "check": "感染相关类目判定",
+      "detail": {
+        "mdc": "MDCA",
+        "名称": "先期分组疾病及相关操作",
+        "感染相关": false
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "basis": {
+      "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "source_doc_no": "医保办发〔2019〕36号",
+      "source_anchor": "§3 26 个 MDC 全表 第 1 行",
+      "source_excerpt": "| 1 | MDCA | 先期分组疾病及相关操作 |",
+      "input_origin": "corpus_row",
+      "source_sha256": "2498978acd6de3f29c08f6082e27ccda21c80ddb38d787460caa027663b56e9d",
+      "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "rule_doc_no": "医保办发〔2019〕36号",
+      "rule_anchor": "§3 26 个 MDC 全表（第 19 / 25 行）",
+      "rule_excerpt": "| 19 | MDCS | 感染及寄生虫病（全身性或不明确部位的） |"
+    },
+    "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "§3 26 个 MDC 全表 第 1 行"
+  },
+  {
+    "case_id": "f1-mdcb",
+    "family": "mdc_category",
+    "title": "MDCB 神经系统疾病及功能障碍 是否属感染相关大类",
+    "input": {
+      "mdc": "MDCB",
+      "名称": "神经系统疾病及功能障碍",
+      "序号": 2
+    },
+    "expect": {
+      "verdict": "判不出",
+      "check": "感染相关类目判定",
+      "detail": {
+        "mdc": "MDCB",
+        "名称": "神经系统疾病及功能障碍",
+        "感染相关": false
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "basis": {
+      "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "source_doc_no": "医保办发〔2019〕36号",
+      "source_anchor": "§3 26 个 MDC 全表 第 2 行",
+      "source_excerpt": "| 2 | MDCB | 神经系统疾病及功能障碍 |",
+      "input_origin": "corpus_row",
+      "source_sha256": "2498978acd6de3f29c08f6082e27ccda21c80ddb38d787460caa027663b56e9d",
+      "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "rule_doc_no": "医保办发〔2019〕36号",
+      "rule_anchor": "§3 26 个 MDC 全表（第 19 / 25 行）",
+      "rule_excerpt": "| 19 | MDCS | 感染及寄生虫病（全身性或不明确部位的） |"
+    },
+    "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "§3 26 个 MDC 全表 第 2 行"
+  },
+  {
+    "case_id": "f1-mdcc",
+    "family": "mdc_category",
+    "title": "MDCC 眼疾病及功能障碍 是否属感染相关大类",
+    "input": {
+      "mdc": "MDCC",
+      "名称": "眼疾病及功能障碍",
+      "序号": 3
+    },
+    "expect": {
+      "verdict": "判不出",
+      "check": "感染相关类目判定",
+      "detail": {
+        "mdc": "MDCC",
+        "名称": "眼疾病及功能障碍",
+        "感染相关": false
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "basis": {
+      "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "source_doc_no": "医保办发〔2019〕36号",
+      "source_anchor": "§3 26 个 MDC 全表 第 3 行",
+      "source_excerpt": "| 3 | MDCC | 眼疾病及功能障碍 |",
+      "input_origin": "corpus_row",
+      "source_sha256": "2498978acd6de3f29c08f6082e27ccda21c80ddb38d787460caa027663b56e9d",
+      "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "rule_doc_no": "医保办发〔2019〕36号",
+      "rule_anchor": "§3 26 个 MDC 全表（第 19 / 25 行）",
+      "rule_excerpt": "| 19 | MDCS | 感染及寄生虫病（全身性或不明确部位的） |"
+    },
+    "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "§3 26 个 MDC 全表 第 3 行"
+  },
+  {
+    "case_id": "f1-mdcd",
+    "family": "mdc_category",
+    "title": "MDCD 头颈、耳、鼻、口、咽疾病及功能障碍 是否属感染相关大类",
+    "input": {
+      "mdc": "MDCD",
+      "名称": "头颈、耳、鼻、口、咽疾病及功能障碍",
+      "序号": 4
+    },
+    "expect": {
+      "verdict": "判不出",
+      "check": "感染相关类目判定",
+      "detail": {
+        "mdc": "MDCD",
+        "名称": "头颈、耳、鼻、口、咽疾病及功能障碍",
+        "感染相关": false
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "basis": {
+      "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "source_doc_no": "医保办发〔2019〕36号",
+      "source_anchor": "§3 26 个 MDC 全表 第 4 行",
+      "source_excerpt": "| 4 | MDCD | 头颈、耳、鼻、口、咽疾病及功能障碍 |",
+      "input_origin": "corpus_row",
+      "source_sha256": "2498978acd6de3f29c08f6082e27ccda21c80ddb38d787460caa027663b56e9d",
+      "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "rule_doc_no": "医保办发〔2019〕36号",
+      "rule_anchor": "§3 26 个 MDC 全表（第 19 / 25 行）",
+      "rule_excerpt": "| 19 | MDCS | 感染及寄生虫病（全身性或不明确部位的） |"
+    },
+    "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "§3 26 个 MDC 全表 第 4 行"
+  },
+  {
+    "case_id": "f1-mdce",
+    "family": "mdc_category",
+    "title": "MDCE 呼吸系统疾病及功能障碍 是否属感染相关大类",
+    "input": {
+      "mdc": "MDCE",
+      "名称": "呼吸系统疾病及功能障碍",
+      "序号": 5
+    },
+    "expect": {
+      "verdict": "判不出",
+      "check": "感染相关类目判定",
+      "detail": {
+        "mdc": "MDCE",
+        "名称": "呼吸系统疾病及功能障碍",
+        "感染相关": false
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "basis": {
+      "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "source_doc_no": "医保办发〔2019〕36号",
+      "source_anchor": "§3 26 个 MDC 全表 第 5 行",
+      "source_excerpt": "| 5 | MDCE | 呼吸系统疾病及功能障碍 |",
+      "input_origin": "corpus_row",
+      "source_sha256": "2498978acd6de3f29c08f6082e27ccda21c80ddb38d787460caa027663b56e9d",
+      "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "rule_doc_no": "医保办发〔2019〕36号",
+      "rule_anchor": "§3 26 个 MDC 全表（第 19 / 25 行）",
+      "rule_excerpt": "| 19 | MDCS | 感染及寄生虫病（全身性或不明确部位的） |"
+    },
+    "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "§3 26 个 MDC 全表 第 5 行"
+  },
+  {
+    "case_id": "f1-mdcf",
+    "family": "mdc_category",
+    "title": "MDCF 循环系统疾病及功能障碍 是否属感染相关大类",
+    "input": {
+      "mdc": "MDCF",
+      "名称": "循环系统疾病及功能障碍",
+      "序号": 6
+    },
+    "expect": {
+      "verdict": "判不出",
+      "check": "感染相关类目判定",
+      "detail": {
+        "mdc": "MDCF",
+        "名称": "循环系统疾病及功能障碍",
+        "感染相关": false
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "basis": {
+      "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "source_doc_no": "医保办发〔2019〕36号",
+      "source_anchor": "§3 26 个 MDC 全表 第 6 行",
+      "source_excerpt": "| 6 | MDCF | 循环系统疾病及功能障碍 |",
+      "input_origin": "corpus_row",
+      "source_sha256": "2498978acd6de3f29c08f6082e27ccda21c80ddb38d787460caa027663b56e9d",
+      "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "rule_doc_no": "医保办发〔2019〕36号",
+      "rule_anchor": "§3 26 个 MDC 全表（第 19 / 25 行）",
+      "rule_excerpt": "| 19 | MDCS | 感染及寄生虫病（全身性或不明确部位的） |"
+    },
+    "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "§3 26 个 MDC 全表 第 6 行"
+  },
+  {
+    "case_id": "f1-mdcg",
+    "family": "mdc_category",
+    "title": "MDCG 消化系统疾病及功能障碍 是否属感染相关大类",
+    "input": {
+      "mdc": "MDCG",
+      "名称": "消化系统疾病及功能障碍",
+      "序号": 7
+    },
+    "expect": {
+      "verdict": "判不出",
+      "check": "感染相关类目判定",
+      "detail": {
+        "mdc": "MDCG",
+        "名称": "消化系统疾病及功能障碍",
+        "感染相关": false
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "basis": {
+      "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "source_doc_no": "医保办发〔2019〕36号",
+      "source_anchor": "§3 26 个 MDC 全表 第 7 行",
+      "source_excerpt": "| 7 | MDCG | 消化系统疾病及功能障碍 |",
+      "input_origin": "corpus_row",
+      "source_sha256": "2498978acd6de3f29c08f6082e27ccda21c80ddb38d787460caa027663b56e9d",
+      "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "rule_doc_no": "医保办发〔2019〕36号",
+      "rule_anchor": "§3 26 个 MDC 全表（第 19 / 25 行）",
+      "rule_excerpt": "| 19 | MDCS | 感染及寄生虫病（全身性或不明确部位的） |"
+    },
+    "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "§3 26 个 MDC 全表 第 7 行"
+  },
+  {
+    "case_id": "f1-mdch",
+    "family": "mdc_category",
+    "title": "MDCH 肝、胆、胰疾病及功能障碍 是否属感染相关大类",
+    "input": {
+      "mdc": "MDCH",
+      "名称": "肝、胆、胰疾病及功能障碍",
+      "序号": 8
+    },
+    "expect": {
+      "verdict": "判不出",
+      "check": "感染相关类目判定",
+      "detail": {
+        "mdc": "MDCH",
+        "名称": "肝、胆、胰疾病及功能障碍",
+        "感染相关": false
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "basis": {
+      "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "source_doc_no": "医保办发〔2019〕36号",
+      "source_anchor": "§3 26 个 MDC 全表 第 8 行",
+      "source_excerpt": "| 8 | MDCH | 肝、胆、胰疾病及功能障碍 |",
+      "input_origin": "corpus_row",
+      "source_sha256": "2498978acd6de3f29c08f6082e27ccda21c80ddb38d787460caa027663b56e9d",
+      "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "rule_doc_no": "医保办发〔2019〕36号",
+      "rule_anchor": "§3 26 个 MDC 全表（第 19 / 25 行）",
+      "rule_excerpt": "| 19 | MDCS | 感染及寄生虫病（全身性或不明确部位的） |"
+    },
+    "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "§3 26 个 MDC 全表 第 8 行"
+  },
+  {
+    "case_id": "f1-mdci",
+    "family": "mdc_category",
+    "title": "MDCI 肌肉、骨骼疾病及功能障碍 是否属感染相关大类",
+    "input": {
+      "mdc": "MDCI",
+      "名称": "肌肉、骨骼疾病及功能障碍",
+      "序号": 9
+    },
+    "expect": {
+      "verdict": "判不出",
+      "check": "感染相关类目判定",
+      "detail": {
+        "mdc": "MDCI",
+        "名称": "肌肉、骨骼疾病及功能障碍",
+        "感染相关": false
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "basis": {
+      "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "source_doc_no": "医保办发〔2019〕36号",
+      "source_anchor": "§3 26 个 MDC 全表 第 9 行",
+      "source_excerpt": "| 9 | MDCI | 肌肉、骨骼疾病及功能障碍 |",
+      "input_origin": "corpus_row",
+      "source_sha256": "2498978acd6de3f29c08f6082e27ccda21c80ddb38d787460caa027663b56e9d",
+      "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "rule_doc_no": "医保办发〔2019〕36号",
+      "rule_anchor": "§3 26 个 MDC 全表（第 19 / 25 行）",
+      "rule_excerpt": "| 19 | MDCS | 感染及寄生虫病（全身性或不明确部位的） |"
+    },
+    "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "§3 26 个 MDC 全表 第 9 行"
+  },
+  {
+    "case_id": "f1-mdcj",
+    "family": "mdc_category",
+    "title": "MDCJ 皮肤、皮下组织及乳腺疾病及功能障碍 是否属感染相关大类",
+    "input": {
+      "mdc": "MDCJ",
+      "名称": "皮肤、皮下组织及乳腺疾病及功能障碍",
+      "序号": 10
+    },
+    "expect": {
+      "verdict": "判不出",
+      "check": "感染相关类目判定",
+      "detail": {
+        "mdc": "MDCJ",
+        "名称": "皮肤、皮下组织及乳腺疾病及功能障碍",
+        "感染相关": false
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "basis": {
+      "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "source_doc_no": "医保办发〔2019〕36号",
+      "source_anchor": "§3 26 个 MDC 全表 第 10 行",
+      "source_excerpt": "| 10 | MDCJ | 皮肤、皮下组织及乳腺疾病及功能障碍 |",
+      "input_origin": "corpus_row",
+      "source_sha256": "2498978acd6de3f29c08f6082e27ccda21c80ddb38d787460caa027663b56e9d",
+      "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "rule_doc_no": "医保办发〔2019〕36号",
+      "rule_anchor": "§3 26 个 MDC 全表（第 19 / 25 行）",
+      "rule_excerpt": "| 19 | MDCS | 感染及寄生虫病（全身性或不明确部位的） |"
+    },
+    "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "§3 26 个 MDC 全表 第 10 行"
+  },
+  {
+    "case_id": "f1-mdck",
+    "family": "mdc_category",
+    "title": "MDCK 内分泌、营养、代谢疾病及功能障碍 是否属感染相关大类",
+    "input": {
+      "mdc": "MDCK",
+      "名称": "内分泌、营养、代谢疾病及功能障碍",
+      "序号": 11
+    },
+    "expect": {
+      "verdict": "判不出",
+      "check": "感染相关类目判定",
+      "detail": {
+        "mdc": "MDCK",
+        "名称": "内分泌、营养、代谢疾病及功能障碍",
+        "感染相关": false
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "basis": {
+      "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "source_doc_no": "医保办发〔2019〕36号",
+      "source_anchor": "§3 26 个 MDC 全表 第 11 行",
+      "source_excerpt": "| 11 | MDCK | 内分泌、营养、代谢疾病及功能障碍 |",
+      "input_origin": "corpus_row",
+      "source_sha256": "2498978acd6de3f29c08f6082e27ccda21c80ddb38d787460caa027663b56e9d",
+      "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "rule_doc_no": "医保办发〔2019〕36号",
+      "rule_anchor": "§3 26 个 MDC 全表（第 19 / 25 行）",
+      "rule_excerpt": "| 19 | MDCS | 感染及寄生虫病（全身性或不明确部位的） |"
+    },
+    "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "§3 26 个 MDC 全表 第 11 行"
+  },
+  {
+    "case_id": "f1-mdcl",
+    "family": "mdc_category",
+    "title": "MDCL 肾脏及泌尿系统疾病及功能障碍 是否属感染相关大类",
+    "input": {
+      "mdc": "MDCL",
+      "名称": "肾脏及泌尿系统疾病及功能障碍",
+      "序号": 12
+    },
+    "expect": {
+      "verdict": "判不出",
+      "check": "感染相关类目判定",
+      "detail": {
+        "mdc": "MDCL",
+        "名称": "肾脏及泌尿系统疾病及功能障碍",
+        "感染相关": false
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "basis": {
+      "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "source_doc_no": "医保办发〔2019〕36号",
+      "source_anchor": "§3 26 个 MDC 全表 第 12 行",
+      "source_excerpt": "| 12 | MDCL | 肾脏及泌尿系统疾病及功能障碍 |",
+      "input_origin": "corpus_row",
+      "source_sha256": "2498978acd6de3f29c08f6082e27ccda21c80ddb38d787460caa027663b56e9d",
+      "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "rule_doc_no": "医保办发〔2019〕36号",
+      "rule_anchor": "§3 26 个 MDC 全表（第 19 / 25 行）",
+      "rule_excerpt": "| 19 | MDCS | 感染及寄生虫病（全身性或不明确部位的） |"
+    },
+    "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "§3 26 个 MDC 全表 第 12 行"
+  },
+  {
+    "case_id": "f1-mdcm",
+    "family": "mdc_category",
+    "title": "MDCM 男性生殖系统疾病及功能障碍 是否属感染相关大类",
+    "input": {
+      "mdc": "MDCM",
+      "名称": "男性生殖系统疾病及功能障碍",
+      "序号": 13
+    },
+    "expect": {
+      "verdict": "判不出",
+      "check": "感染相关类目判定",
+      "detail": {
+        "mdc": "MDCM",
+        "名称": "男性生殖系统疾病及功能障碍",
+        "感染相关": false
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "basis": {
+      "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "source_doc_no": "医保办发〔2019〕36号",
+      "source_anchor": "§3 26 个 MDC 全表 第 13 行",
+      "source_excerpt": "| 13 | MDCM | 男性生殖系统疾病及功能障碍 |",
+      "input_origin": "corpus_row",
+      "source_sha256": "2498978acd6de3f29c08f6082e27ccda21c80ddb38d787460caa027663b56e9d",
+      "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "rule_doc_no": "医保办发〔2019〕36号",
+      "rule_anchor": "§3 26 个 MDC 全表（第 19 / 25 行）",
+      "rule_excerpt": "| 19 | MDCS | 感染及寄生虫病（全身性或不明确部位的） |"
+    },
+    "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "§3 26 个 MDC 全表 第 13 行"
+  },
+  {
+    "case_id": "f1-mdcn",
+    "family": "mdc_category",
+    "title": "MDCN 女性生殖系统疾病及功能障碍 是否属感染相关大类",
+    "input": {
+      "mdc": "MDCN",
+      "名称": "女性生殖系统疾病及功能障碍",
+      "序号": 14
+    },
+    "expect": {
+      "verdict": "判不出",
+      "check": "感染相关类目判定",
+      "detail": {
+        "mdc": "MDCN",
+        "名称": "女性生殖系统疾病及功能障碍",
+        "感染相关": false
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "basis": {
+      "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "source_doc_no": "医保办发〔2019〕36号",
+      "source_anchor": "§3 26 个 MDC 全表 第 14 行",
+      "source_excerpt": "| 14 | MDCN | 女性生殖系统疾病及功能障碍 |",
+      "input_origin": "corpus_row",
+      "source_sha256": "2498978acd6de3f29c08f6082e27ccda21c80ddb38d787460caa027663b56e9d",
+      "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "rule_doc_no": "医保办发〔2019〕36号",
+      "rule_anchor": "§3 26 个 MDC 全表（第 19 / 25 行）",
+      "rule_excerpt": "| 19 | MDCS | 感染及寄生虫病（全身性或不明确部位的） |"
+    },
+    "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "§3 26 个 MDC 全表 第 14 行"
+  },
+  {
+    "case_id": "f1-mdco",
+    "family": "mdc_category",
+    "title": "MDCO 妊娠、分娩及产褥期 是否属感染相关大类",
+    "input": {
+      "mdc": "MDCO",
+      "名称": "妊娠、分娩及产褥期",
+      "序号": 15
+    },
+    "expect": {
+      "verdict": "判不出",
+      "check": "感染相关类目判定",
+      "detail": {
+        "mdc": "MDCO",
+        "名称": "妊娠、分娩及产褥期",
+        "感染相关": false
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "basis": {
+      "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "source_doc_no": "医保办发〔2019〕36号",
+      "source_anchor": "§3 26 个 MDC 全表 第 15 行",
+      "source_excerpt": "| 15 | MDCO | 妊娠、分娩及产褥期 |",
+      "input_origin": "corpus_row",
+      "source_sha256": "2498978acd6de3f29c08f6082e27ccda21c80ddb38d787460caa027663b56e9d",
+      "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "rule_doc_no": "医保办发〔2019〕36号",
+      "rule_anchor": "§3 26 个 MDC 全表（第 19 / 25 行）",
+      "rule_excerpt": "| 19 | MDCS | 感染及寄生虫病（全身性或不明确部位的） |"
+    },
+    "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "§3 26 个 MDC 全表 第 15 行"
+  },
+  {
+    "case_id": "f1-mdcp",
+    "family": "mdc_category",
+    "title": "MDCP 新生儿及其他围产期新生儿疾病 是否属感染相关大类",
+    "input": {
+      "mdc": "MDCP",
+      "名称": "新生儿及其他围产期新生儿疾病",
+      "序号": 16
+    },
+    "expect": {
+      "verdict": "判不出",
+      "check": "感染相关类目判定",
+      "detail": {
+        "mdc": "MDCP",
+        "名称": "新生儿及其他围产期新生儿疾病",
+        "感染相关": false
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "basis": {
+      "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "source_doc_no": "医保办发〔2019〕36号",
+      "source_anchor": "§3 26 个 MDC 全表 第 16 行",
+      "source_excerpt": "| 16 | MDCP | 新生儿及其他围产期新生儿疾病 |",
+      "input_origin": "corpus_row",
+      "source_sha256": "2498978acd6de3f29c08f6082e27ccda21c80ddb38d787460caa027663b56e9d",
+      "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "rule_doc_no": "医保办发〔2019〕36号",
+      "rule_anchor": "§3 26 个 MDC 全表（第 19 / 25 行）",
+      "rule_excerpt": "| 19 | MDCS | 感染及寄生虫病（全身性或不明确部位的） |"
+    },
+    "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "§3 26 个 MDC 全表 第 16 行"
+  },
+  {
+    "case_id": "f1-mdcq",
+    "family": "mdc_category",
+    "title": "MDCQ 血液、造血器官及免疫疾病和功能障碍 是否属感染相关大类",
+    "input": {
+      "mdc": "MDCQ",
+      "名称": "血液、造血器官及免疫疾病和功能障碍",
+      "序号": 17
+    },
+    "expect": {
+      "verdict": "判不出",
+      "check": "感染相关类目判定",
+      "detail": {
+        "mdc": "MDCQ",
+        "名称": "血液、造血器官及免疫疾病和功能障碍",
+        "感染相关": false
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "basis": {
+      "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "source_doc_no": "医保办发〔2019〕36号",
+      "source_anchor": "§3 26 个 MDC 全表 第 17 行",
+      "source_excerpt": "| 17 | MDCQ | 血液、造血器官及免疫疾病和功能障碍 |",
+      "input_origin": "corpus_row",
+      "source_sha256": "2498978acd6de3f29c08f6082e27ccda21c80ddb38d787460caa027663b56e9d",
+      "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "rule_doc_no": "医保办发〔2019〕36号",
+      "rule_anchor": "§3 26 个 MDC 全表（第 19 / 25 行）",
+      "rule_excerpt": "| 19 | MDCS | 感染及寄生虫病（全身性或不明确部位的） |"
+    },
+    "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "§3 26 个 MDC 全表 第 17 行"
+  },
+  {
+    "case_id": "f1-mdcr",
+    "family": "mdc_category",
+    "title": "MDCR 骨髓增生疾病和功能障碍，低分化肿瘤 是否属感染相关大类",
+    "input": {
+      "mdc": "MDCR",
+      "名称": "骨髓增生疾病和功能障碍，低分化肿瘤",
+      "序号": 18
+    },
+    "expect": {
+      "verdict": "判不出",
+      "check": "感染相关类目判定",
+      "detail": {
+        "mdc": "MDCR",
+        "名称": "骨髓增生疾病和功能障碍，低分化肿瘤",
+        "感染相关": false
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "basis": {
+      "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "source_doc_no": "医保办发〔2019〕36号",
+      "source_anchor": "§3 26 个 MDC 全表 第 18 行",
+      "source_excerpt": "| 18 | MDCR | 骨髓增生疾病和功能障碍，低分化肿瘤 |",
+      "input_origin": "corpus_row",
+      "source_sha256": "2498978acd6de3f29c08f6082e27ccda21c80ddb38d787460caa027663b56e9d",
+      "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "rule_doc_no": "医保办发〔2019〕36号",
+      "rule_anchor": "§3 26 个 MDC 全表（第 19 / 25 行）",
+      "rule_excerpt": "| 19 | MDCS | 感染及寄生虫病（全身性或不明确部位的） |"
+    },
+    "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "§3 26 个 MDC 全表 第 18 行"
+  },
+  {
+    "case_id": "f1-mdcs",
+    "family": "mdc_category",
+    "title": "MDCS 感染及寄生虫病（全身性或不明确部位的） 是否属感染相关大类",
+    "input": {
+      "mdc": "MDCS",
+      "名称": "感染及寄生虫病（全身性或不明确部位的）",
+      "序号": 19
+    },
+    "expect": {
+      "verdict": "判定成立",
+      "check": "感染相关类目判定",
+      "detail": {
+        "mdc": "MDCS",
+        "名称": "感染及寄生虫病（全身性或不明确部位的）",
+        "感染相关": true
+      }
+    },
+    "negative": false,
+    "is_negative": false,
+    "sample_type": "positive",
+    "basis": {
+      "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "source_doc_no": "医保办发〔2019〕36号",
+      "source_anchor": "§3 26 个 MDC 全表 第 19 行",
+      "source_excerpt": "| 19 | MDCS | 感染及寄生虫病（全身性或不明确部位的） |",
+      "input_origin": "corpus_row",
+      "source_sha256": "2498978acd6de3f29c08f6082e27ccda21c80ddb38d787460caa027663b56e9d",
+      "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "rule_doc_no": "医保办发〔2019〕36号",
+      "rule_anchor": "§3 26 个 MDC 全表（第 19 / 25 行）",
+      "rule_excerpt": "| 19 | MDCS | 感染及寄生虫病（全身性或不明确部位的） |"
+    },
+    "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "§3 26 个 MDC 全表 第 19 行"
+  },
+  {
+    "case_id": "f1-mdct",
+    "family": "mdc_category",
+    "title": "MDCT 精神疾病及功能障碍 是否属感染相关大类",
+    "input": {
+      "mdc": "MDCT",
+      "名称": "精神疾病及功能障碍",
+      "序号": 20
+    },
+    "expect": {
+      "verdict": "判不出",
+      "check": "感染相关类目判定",
+      "detail": {
+        "mdc": "MDCT",
+        "名称": "精神疾病及功能障碍",
+        "感染相关": false
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "basis": {
+      "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "source_doc_no": "医保办发〔2019〕36号",
+      "source_anchor": "§3 26 个 MDC 全表 第 20 行",
+      "source_excerpt": "| 20 | MDCT | 精神疾病及功能障碍 |",
+      "input_origin": "corpus_row",
+      "source_sha256": "2498978acd6de3f29c08f6082e27ccda21c80ddb38d787460caa027663b56e9d",
+      "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "rule_doc_no": "医保办发〔2019〕36号",
+      "rule_anchor": "§3 26 个 MDC 全表（第 19 / 25 行）",
+      "rule_excerpt": "| 19 | MDCS | 感染及寄生虫病（全身性或不明确部位的） |"
+    },
+    "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "§3 26 个 MDC 全表 第 20 行"
+  },
+  {
+    "case_id": "f1-mdcu",
+    "family": "mdc_category",
+    "title": "MDCU 酒精/药物使用及其引起的器质性精神功能障碍 是否属感染相关大类",
+    "input": {
+      "mdc": "MDCU",
+      "名称": "酒精/药物使用及其引起的器质性精神功能障碍",
+      "序号": 21
+    },
+    "expect": {
+      "verdict": "判不出",
+      "check": "感染相关类目判定",
+      "detail": {
+        "mdc": "MDCU",
+        "名称": "酒精/药物使用及其引起的器质性精神功能障碍",
+        "感染相关": false
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "basis": {
+      "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "source_doc_no": "医保办发〔2019〕36号",
+      "source_anchor": "§3 26 个 MDC 全表 第 21 行",
+      "source_excerpt": "| 21 | MDCU | 酒精/药物使用及其引起的器质性精神功能障碍 |",
+      "input_origin": "corpus_row",
+      "source_sha256": "2498978acd6de3f29c08f6082e27ccda21c80ddb38d787460caa027663b56e9d",
+      "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "rule_doc_no": "医保办发〔2019〕36号",
+      "rule_anchor": "§3 26 个 MDC 全表（第 19 / 25 行）",
+      "rule_excerpt": "| 19 | MDCS | 感染及寄生虫病（全身性或不明确部位的） |"
+    },
+    "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "§3 26 个 MDC 全表 第 21 行"
+  },
+  {
+    "case_id": "f1-mdcv",
+    "family": "mdc_category",
+    "title": "MDCV 创伤、中毒及药物毒性反应 是否属感染相关大类",
+    "input": {
+      "mdc": "MDCV",
+      "名称": "创伤、中毒及药物毒性反应",
+      "序号": 22
+    },
+    "expect": {
+      "verdict": "判不出",
+      "check": "感染相关类目判定",
+      "detail": {
+        "mdc": "MDCV",
+        "名称": "创伤、中毒及药物毒性反应",
+        "感染相关": false
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "basis": {
+      "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "source_doc_no": "医保办发〔2019〕36号",
+      "source_anchor": "§3 26 个 MDC 全表 第 22 行",
+      "source_excerpt": "| 22 | MDCV | 创伤、中毒及药物毒性反应 |",
+      "input_origin": "corpus_row",
+      "source_sha256": "2498978acd6de3f29c08f6082e27ccda21c80ddb38d787460caa027663b56e9d",
+      "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "rule_doc_no": "医保办发〔2019〕36号",
+      "rule_anchor": "§3 26 个 MDC 全表（第 19 / 25 行）",
+      "rule_excerpt": "| 19 | MDCS | 感染及寄生虫病（全身性或不明确部位的） |"
+    },
+    "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "§3 26 个 MDC 全表 第 22 行"
+  },
+  {
+    "case_id": "f1-mdcw",
+    "family": "mdc_category",
+    "title": "MDCW 烧伤 是否属感染相关大类",
+    "input": {
+      "mdc": "MDCW",
+      "名称": "烧伤",
+      "序号": 23
+    },
+    "expect": {
+      "verdict": "判不出",
+      "check": "感染相关类目判定",
+      "detail": {
+        "mdc": "MDCW",
+        "名称": "烧伤",
+        "感染相关": false
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "basis": {
+      "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "source_doc_no": "医保办发〔2019〕36号",
+      "source_anchor": "§3 26 个 MDC 全表 第 23 行",
+      "source_excerpt": "| 23 | MDCW | 烧伤 |",
+      "input_origin": "corpus_row",
+      "source_sha256": "2498978acd6de3f29c08f6082e27ccda21c80ddb38d787460caa027663b56e9d",
+      "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "rule_doc_no": "医保办发〔2019〕36号",
+      "rule_anchor": "§3 26 个 MDC 全表（第 19 / 25 行）",
+      "rule_excerpt": "| 19 | MDCS | 感染及寄生虫病（全身性或不明确部位的） |"
+    },
+    "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "§3 26 个 MDC 全表 第 23 行"
+  },
+  {
+    "case_id": "f1-mdcx",
+    "family": "mdc_category",
+    "title": "MDCX 影响健康因素及其他就医情况 是否属感染相关大类",
+    "input": {
+      "mdc": "MDCX",
+      "名称": "影响健康因素及其他就医情况",
+      "序号": 24
+    },
+    "expect": {
+      "verdict": "判不出",
+      "check": "感染相关类目判定",
+      "detail": {
+        "mdc": "MDCX",
+        "名称": "影响健康因素及其他就医情况",
+        "感染相关": false
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "basis": {
+      "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "source_doc_no": "医保办发〔2019〕36号",
+      "source_anchor": "§3 26 个 MDC 全表 第 24 行",
+      "source_excerpt": "| 24 | MDCX | 影响健康因素及其他就医情况 |",
+      "input_origin": "corpus_row",
+      "source_sha256": "2498978acd6de3f29c08f6082e27ccda21c80ddb38d787460caa027663b56e9d",
+      "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "rule_doc_no": "医保办发〔2019〕36号",
+      "rule_anchor": "§3 26 个 MDC 全表（第 19 / 25 行）",
+      "rule_excerpt": "| 19 | MDCS | 感染及寄生虫病（全身性或不明确部位的） |"
+    },
+    "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "§3 26 个 MDC 全表 第 24 行"
+  },
+  {
+    "case_id": "f1-mdcy",
+    "family": "mdc_category",
+    "title": "MDCY HIV感染疾病及相关操作 是否属感染相关大类",
+    "input": {
+      "mdc": "MDCY",
+      "名称": "HIV感染疾病及相关操作",
+      "序号": 25
+    },
+    "expect": {
+      "verdict": "判定成立",
+      "check": "感染相关类目判定",
+      "detail": {
+        "mdc": "MDCY",
+        "名称": "HIV感染疾病及相关操作",
+        "感染相关": true
+      }
+    },
+    "negative": false,
+    "is_negative": false,
+    "sample_type": "positive",
+    "basis": {
+      "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "source_doc_no": "医保办发〔2019〕36号",
+      "source_anchor": "§3 26 个 MDC 全表 第 25 行",
+      "source_excerpt": "| 25 | MDCY | HIV感染疾病及相关操作 |",
+      "input_origin": "corpus_row",
+      "source_sha256": "2498978acd6de3f29c08f6082e27ccda21c80ddb38d787460caa027663b56e9d",
+      "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "rule_doc_no": "医保办发〔2019〕36号",
+      "rule_anchor": "§3 26 个 MDC 全表（第 19 / 25 行）",
+      "rule_excerpt": "| 19 | MDCS | 感染及寄生虫病（全身性或不明确部位的） |"
+    },
+    "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "§3 26 个 MDC 全表 第 25 行"
+  },
+  {
+    "case_id": "f1-mdcz",
+    "family": "mdc_category",
+    "title": "MDCZ 多发严重创伤 是否属感染相关大类",
+    "input": {
+      "mdc": "MDCZ",
+      "名称": "多发严重创伤",
+      "序号": 26
+    },
+    "expect": {
+      "verdict": "判不出",
+      "check": "感染相关类目判定",
+      "detail": {
+        "mdc": "MDCZ",
+        "名称": "多发严重创伤",
+        "感染相关": false
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "basis": {
+      "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "source_doc_no": "医保办发〔2019〕36号",
+      "source_anchor": "§3 26 个 MDC 全表 第 26 行",
+      "source_excerpt": "| 26 | MDCZ | 多发严重创伤 |",
+      "input_origin": "corpus_row",
+      "source_sha256": "2498978acd6de3f29c08f6082e27ccda21c80ddb38d787460caa027663b56e9d",
+      "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "rule_doc_no": "医保办发〔2019〕36号",
+      "rule_anchor": "§3 26 个 MDC 全表（第 19 / 25 行）",
+      "rule_excerpt": "| 19 | MDCS | 感染及寄生虫病（全身性或不明确部位的） |"
+    },
+    "source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "§3 26 个 MDC 全表 第 26 行"
+  },
+  {
+    "case_id": "f2-drg-001",
+    "family": "drg_pregroup",
+    "title": "急性阑尾炎 → MDCG（外科）",
+    "input": {
+      "主诊断": "急性阑尾炎",
+      "主要操作": "腹腔镜下阑尾切除术",
+      "年龄": 34
+    },
+    "expect": {
+      "verdict": "判不出",
+      "check": "先期分组与感染相关判定",
+      "detail": {
+        "先期分组": null,
+        "治疗方式": "外科",
+        "感染相关": false
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "corpus_expect": {
+      "MDC": "MDCG",
+      "类型": "外科",
+      "理由": "消化系统疾病 + 手术室手术"
+    },
+    "basis": {
+      "source_file": "domain/cases/drg_mdc_cases.json",
+      "source_doc_no": "医保办发〔2019〕36号",
+      "source_anchor": "cases[drg-001]（依据 26 个 MDC 表；ADRG 按治疗方式分外科/操作/内科三类）",
+      "source_excerpt": "{\n      \"case_id\": \"drg-001\",\n      \"input\": {\"主诊断\": \"急性阑尾炎\", \"主要操作\": \"腹腔镜下阑尾切除术\", \"年龄\": 34},\n      \"expect\": {\"MDC\": \"MDCG\", \"类型\": \"外科\", \"理由\": \"消化系统疾病 + 手术室手术\"},\n      \"basis\": \"26 个 MDC 表；ADRG 按治疗方式分外科/操作/内科三类\",\n      \"confidence\": \"official\"\n    }",
+      "input_origin": "corpus_case",
+      "source_sha256": "61312a441ee6265f1ab16ecf325aacd95ce82ab8fba5d0105993447eb5c291d6",
+      "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "rule_doc_no": "医保办发〔2019〕36号",
+      "rule_anchor": "§2 先期分组（Pre-MDC）",
+      "rule_excerpt": "- 主要诊断或其他诊断为 HIV → MDCY"
+    },
+    "source_file": "domain/cases/drg_mdc_cases.json",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "cases[drg-001]（依据 26 个 MDC 表；ADRG 按治疗方式分外科/操作/内科三类）"
+  },
+  {
+    "case_id": "f2-drg-002",
+    "family": "drg_pregroup",
+    "title": "社区获得性肺炎 → MDCE（内科）",
+    "input": {
+      "主诊断": "社区获得性肺炎",
+      "主要操作": null,
+      "年龄": 45,
+      "呼吸机使用": "无"
+    },
+    "expect": {
+      "verdict": "判不出",
+      "check": "先期分组与感染相关判定",
+      "detail": {
+        "先期分组": null,
+        "治疗方式": "内科",
+        "感染相关": false
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "corpus_expect": {
+      "MDC": "MDCE",
+      "类型": "内科",
+      "理由": "呼吸系统 + 无手术操作"
+    },
+    "basis": {
+      "source_file": "domain/cases/drg_mdc_cases.json",
+      "source_doc_no": "医保办发〔2019〕36号",
+      "source_anchor": "cases[drg-002]（依据 26 个 MDC 表；无手术入内科组）",
+      "source_excerpt": "{\n      \"case_id\": \"drg-002\",\n      \"input\": {\"主诊断\": \"社区获得性肺炎\", \"主要操作\": null, \"年龄\": 45, \"呼吸机使用\": \"无\"},\n      \"expect\": {\"MDC\": \"MDCE\", \"类型\": \"内科\", \"理由\": \"呼吸系统 + 无手术操作\"},\n      \"basis\": \"26 个 MDC 表；无手术入内科组\",\n      \"confidence\": \"official\"\n    }",
+      "input_origin": "corpus_case",
+      "source_sha256": "61312a441ee6265f1ab16ecf325aacd95ce82ab8fba5d0105993447eb5c291d6",
+      "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "rule_doc_no": "医保办发〔2019〕36号",
+      "rule_anchor": "§2 先期分组（Pre-MDC）",
+      "rule_excerpt": "- 主要诊断或其他诊断为 HIV → MDCY"
+    },
+    "source_file": "domain/cases/drg_mdc_cases.json",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "cases[drg-002]（依据 26 个 MDC 表；无手术入内科组）"
+  },
+  {
+    "case_id": "f2-drg-003",
+    "family": "drg_pregroup",
+    "title": "先天性心脏病 → MDCA（先期分组）",
+    "input": {
+      "主诊断": "先天性心脏病",
+      "主要操作": "心脏移植",
+      "年龄": 12
+    },
+    "expect": {
+      "verdict": "判不出",
+      "check": "先期分组与感染相关判定",
+      "detail": {
+        "先期分组": "organ_transplant",
+        "先期MDC": "MDCA",
+        "治疗方式": "先期分组（不适用外科/内科分流）",
+        "感染相关": false
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "corpus_expect": {
+      "MDC": "MDCA",
+      "类型": "先期分组",
+      "理由": "器官移植直接先进期分组，不按主诊断进循环 MDCF"
+    },
+    "basis": {
+      "source_file": "domain/cases/drg_mdc_cases.json",
+      "source_doc_no": "医保办发〔2019〕36号",
+      "source_anchor": "cases[drg-003]（依据 先期分组：器官移植 → MDCA）",
+      "source_excerpt": "{\n      \"case_id\": \"drg-003\",\n      \"input\": {\"主诊断\": \"先天性心脏病\", \"主要操作\": \"心脏移植\", \"年龄\": 12},\n      \"expect\": {\"MDC\": \"MDCA\", \"类型\": \"先期分组\", \"理由\": \"器官移植直接先进期分组，不按主诊断进循环 MDCF\"},\n      \"basis\": \"先期分组：器官移植 → MDCA\",\n      \"confidence\": \"official\"\n    }",
+      "input_origin": "corpus_case",
+      "source_sha256": "61312a441ee6265f1ab16ecf325aacd95ce82ab8fba5d0105993447eb5c291d6",
+      "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "rule_doc_no": "医保办发〔2019〕36号",
+      "rule_anchor": "§2 先期分组（Pre-MDC）",
+      "rule_excerpt": "- 主要诊断或其他诊断为 HIV → MDCY"
+    },
+    "source_file": "domain/cases/drg_mdc_cases.json",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "cases[drg-003]（依据 先期分组：器官移植 → MDCA）"
+  },
+  {
+    "case_id": "f2-drg-004",
+    "family": "drg_pregroup",
+    "title": "慢性阻塞性肺病急性加重 → MDCA（先期分组）",
+    "input": {
+      "主诊断": "慢性阻塞性肺病急性加重",
+      "主要操作": "气管插管",
+      "呼吸机使用": "超96小时"
+    },
+    "expect": {
+      "verdict": "判不出",
+      "check": "先期分组与感染相关判定",
+      "detail": {
+        "先期分组": "ventilator_over_96h",
+        "先期MDC": "MDCA",
+        "治疗方式": "先期分组（不适用外科/内科分流）",
+        "感染相关": false
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "corpus_expect": {
+      "MDC": "MDCA",
+      "类型": "先期分组",
+      "理由": "呼吸机使用超过 96 小时先期分组，即使主诊断属呼吸系统"
+    },
+    "basis": {
+      "source_file": "domain/cases/drg_mdc_cases.json",
+      "source_doc_no": "医保办发〔2019〕36号",
+      "source_anchor": "cases[drg-004]（依据 先期分组：呼吸机 >96h → MDCA）",
+      "source_excerpt": "{\n      \"case_id\": \"drg-004\",\n      \"input\": {\"主诊断\": \"慢性阻塞性肺病急性加重\", \"主要操作\": \"气管插管\", \"呼吸机使用\": \"超96小时\"},\n      \"expect\": {\"MDC\": \"MDCA\", \"类型\": \"先期分组\", \"理由\": \"呼吸机使用超过 96 小时先期分组，即使主诊断属呼吸系统\"},\n      \"basis\": \"先期分组：呼吸机 >96h → MDCA\",\n      \"confidence\": \"official\"\n    }",
+      "input_origin": "corpus_case",
+      "source_sha256": "61312a441ee6265f1ab16ecf325aacd95ce82ab8fba5d0105993447eb5c291d6",
+      "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "rule_doc_no": "医保办发〔2019〕36号",
+      "rule_anchor": "§2 先期分组（Pre-MDC）",
+      "rule_excerpt": "- 主要诊断或其他诊断为 HIV → MDCY"
+    },
+    "source_file": "domain/cases/drg_mdc_cases.json",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "cases[drg-004]（依据 先期分组：呼吸机 >96h → MDCA）"
+  },
+  {
+    "case_id": "f2-drg-005",
+    "family": "drg_pregroup",
+    "title": "新生儿肺炎 → MDCP（先期分组）",
+    "input": {
+      "主诊断": "新生儿肺炎",
+      "年龄": 0,
+      "年龄单位": "天",
+      "出生": 12
+    },
+    "expect": {
+      "verdict": "判不出",
+      "check": "先期分组与感染相关判定",
+      "detail": {
+        "先期分组": "age_under_29_days",
+        "先期MDC": "MDCP",
+        "治疗方式": "先期分组（不适用外科/内科分流）",
+        "感染相关": false
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "corpus_expect": {
+      "MDC": "MDCP",
+      "类型": "先期分组",
+      "理由": "年龄 < 29 天先期分组至新生儿组"
+    },
+    "basis": {
+      "source_file": "domain/cases/drg_mdc_cases.json",
+      "source_doc_no": "医保办发〔2019〕36号",
+      "source_anchor": "cases[drg-005]（依据 先期分组：年龄 <29 天 → MDCP）",
+      "source_excerpt": "{\n      \"case_id\": \"drg-005\",\n      \"input\": {\"主诊断\": \"新生儿肺炎\", \"年龄\": 0, \"年龄单位\": \"天\", \"出生\": 12},\n      \"expect\": {\"MDC\": \"MDCP\", \"类型\": \"先期分组\", \"理由\": \"年龄 < 29 天先期分组至新生儿组\"},\n      \"basis\": \"先期分组：年龄 <29 天 → MDCP\",\n      \"confidence\": \"official\"\n    }",
+      "input_origin": "corpus_case",
+      "source_sha256": "61312a441ee6265f1ab16ecf325aacd95ce82ab8fba5d0105993447eb5c291d6",
+      "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "rule_doc_no": "医保办发〔2019〕36号",
+      "rule_anchor": "§2 先期分组（Pre-MDC）",
+      "rule_excerpt": "- 主要诊断或其他诊断为 HIV → MDCY"
+    },
+    "source_file": "domain/cases/drg_mdc_cases.json",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "cases[drg-005]（依据 先期分组：年龄 <29 天 → MDCP）"
+  },
+  {
+    "case_id": "f2-drg-006",
+    "family": "drg_pregroup",
+    "title": "HIV 感染伴发热 → MDCY（先期分组）",
+    "input": {
+      "主诊断": "HIV 感染伴发热",
+      "主要操作": null
+    },
+    "expect": {
+      "verdict": "判定成立",
+      "check": "先期分组与感染相关判定",
+      "detail": {
+        "先期分组": "hiv_diagnosis",
+        "先期MDC": "MDCY",
+        "治疗方式": "先期分组（不适用外科/内科分流）",
+        "感染相关": true
+      }
+    },
+    "negative": false,
+    "is_negative": false,
+    "sample_type": "positive",
+    "corpus_expect": {
+      "MDC": "MDCY",
+      "类型": "先期分组",
+      "理由": "主要诊断或其他诊断为 HIV 先期分组"
+    },
+    "basis": {
+      "source_file": "domain/cases/drg_mdc_cases.json",
+      "source_doc_no": "医保办发〔2019〕36号",
+      "source_anchor": "cases[drg-006]（依据 先期分组：HIV → MDCY）",
+      "source_excerpt": "{\n      \"case_id\": \"drg-006\",\n      \"input\": {\"主诊断\": \"HIV 感染伴发热\", \"主要操作\": null},\n      \"expect\": {\"MDC\": \"MDCY\", \"类型\": \"先期分组\", \"理由\": \"主要诊断或其他诊断为 HIV 先期分组\"},\n      \"basis\": \"先期分组：HIV → MDCY\",\n      \"confidence\": \"official\"\n    }",
+      "input_origin": "corpus_case",
+      "source_sha256": "61312a441ee6265f1ab16ecf325aacd95ce82ab8fba5d0105993447eb5c291d6",
+      "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "rule_doc_no": "医保办发〔2019〕36号",
+      "rule_anchor": "§2 先期分组（Pre-MDC）",
+      "rule_excerpt": "- 主要诊断或其他诊断为 HIV → MDCY"
+    },
+    "source_file": "domain/cases/drg_mdc_cases.json",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "cases[drg-006]（依据 先期分组：HIV → MDCY）"
+  },
+  {
+    "case_id": "f2-drg-007",
+    "family": "drg_pregroup",
+    "title": "多发性创伤（多发骨折+腹腔出血） → MDCZ（先期分组）",
+    "input": {
+      "主诊断": "多发性创伤（多发骨折+腹腔出血）",
+      "主要操作": "剖腹探查"
+    },
+    "expect": {
+      "verdict": "判不出",
+      "check": "先期分组与感染相关判定",
+      "detail": {
+        "先期分组": "severe_trauma",
+        "先期MDC": "MDCZ",
+        "治疗方式": "先期分组（不适用外科/内科分流）",
+        "感染相关": false
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "corpus_expect": {
+      "MDC": "MDCZ",
+      "类型": "先期分组",
+      "理由": "多发严重创伤先期分组"
+    },
+    "basis": {
+      "source_file": "domain/cases/drg_mdc_cases.json",
+      "source_doc_no": "医保办发〔2019〕36号",
+      "source_anchor": "cases[drg-007]（依据 先期分组：严重创伤 → MDCZ）",
+      "source_excerpt": "{\n      \"case_id\": \"drg-007\",\n      \"input\": {\"主诊断\": \"多发性创伤（多发骨折+腹腔出血）\", \"主要操作\": \"剖腹探查\"},\n      \"expect\": {\"MDC\": \"MDCZ\", \"类型\": \"先期分组\", \"理由\": \"多发严重创伤先期分组\"},\n      \"basis\": \"先期分组：严重创伤 → MDCZ\",\n      \"confidence\": \"official\"\n    }",
+      "input_origin": "corpus_case",
+      "source_sha256": "61312a441ee6265f1ab16ecf325aacd95ce82ab8fba5d0105993447eb5c291d6",
+      "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "rule_doc_no": "医保办发〔2019〕36号",
+      "rule_anchor": "§2 先期分组（Pre-MDC）",
+      "rule_excerpt": "- 主要诊断或其他诊断为 HIV → MDCY"
+    },
+    "source_file": "domain/cases/drg_mdc_cases.json",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "cases[drg-007]（依据 先期分组：严重创伤 → MDCZ）"
+  },
+  {
+    "case_id": "f2-drg-008",
+    "family": "drg_pregroup",
+    "title": "子宫肌瘤 → MDCN（外科）",
+    "input": {
+      "主诊断": "子宫肌瘤",
+      "主要操作": "经腹全子宫切除术",
+      "性别": "女",
+      "年龄": 48
+    },
+    "expect": {
+      "verdict": "判不出",
+      "check": "先期分组与感染相关判定",
+      "detail": {
+        "先期分组": null,
+        "治疗方式": "外科",
+        "感染相关": false
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "corpus_expect": {
+      "MDC": "MDCN",
+      "类型": "外科",
+      "理由": "女性生殖系统 + 手术室手术；生殖系统诊断按性别分流 MDCN/MDCM"
+    },
+    "basis": {
+      "source_file": "domain/cases/drg_mdc_cases.json",
+      "source_doc_no": "医保办发〔2019〕36号",
+      "source_anchor": "cases[drg-008]（依据 26 个 MDC 表 + 性别分流规则）",
+      "source_excerpt": "{\n      \"case_id\": \"drg-008\",\n      \"input\": {\"主诊断\": \"子宫肌瘤\", \"主要操作\": \"经腹全子宫切除术\", \"性别\": \"女\", \"年龄\": 48},\n      \"expect\": {\"MDC\": \"MDCN\", \"类型\": \"外科\", \"理由\": \"女性生殖系统 + 手术室手术；生殖系统诊断按性别分流 MDCN/MDCM\"},\n      \"basis\": \"26 个 MDC 表 + 性别分流规则\",\n      \"confidence\": \"official\"\n    }",
+      "input_origin": "corpus_case",
+      "source_sha256": "61312a441ee6265f1ab16ecf325aacd95ce82ab8fba5d0105993447eb5c291d6",
+      "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "rule_doc_no": "医保办发〔2019〕36号",
+      "rule_anchor": "§2 先期分组（Pre-MDC）",
+      "rule_excerpt": "- 主要诊断或其他诊断为 HIV → MDCY"
+    },
+    "source_file": "domain/cases/drg_mdc_cases.json",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "cases[drg-008]（依据 26 个 MDC 表 + 性别分流规则）"
+  },
+  {
+    "case_id": "f2-drg-009",
+    "family": "drg_pregroup",
+    "title": "2型糖尿病 → MDCK（内科）",
+    "input": {
+      "主诊断": "2型糖尿病",
+      "主要操作": null,
+      "年龄": 60
+    },
+    "expect": {
+      "verdict": "判不出",
+      "check": "先期分组与感染相关判定",
+      "detail": {
+        "先期分组": null,
+        "治疗方式": "内科",
+        "感染相关": false
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "corpus_expect": {
+      "MDC": "MDCK",
+      "类型": "内科",
+      "理由": "内分泌、营养、代谢疾病，无操作入内科组"
+    },
+    "basis": {
+      "source_file": "domain/cases/drg_mdc_cases.json",
+      "source_doc_no": "医保办发〔2019〕36号",
+      "source_anchor": "cases[drg-009]（依据 26 个 MDC 表）",
+      "source_excerpt": "{\n      \"case_id\": \"drg-009\",\n      \"input\": {\"主诊断\": \"2型糖尿病\", \"主要操作\": null, \"年龄\": 60},\n      \"expect\": {\"MDC\": \"MDCK\", \"类型\": \"内科\", \"理由\": \"内分泌、营养、代谢疾病，无操作入内科组\"},\n      \"basis\": \"26 个 MDC 表\",\n      \"confidence\": \"official\"\n    }",
+      "input_origin": "corpus_case",
+      "source_sha256": "61312a441ee6265f1ab16ecf325aacd95ce82ab8fba5d0105993447eb5c291d6",
+      "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "rule_doc_no": "医保办发〔2019〕36号",
+      "rule_anchor": "§2 先期分组（Pre-MDC）",
+      "rule_excerpt": "- 主要诊断或其他诊断为 HIV → MDCY"
+    },
+    "source_file": "domain/cases/drg_mdc_cases.json",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "cases[drg-009]（依据 26 个 MDC 表）"
+  },
+  {
+    "case_id": "f2-drg-010",
+    "family": "drg_pregroup",
+    "title": "胆囊结石伴慢性胆囊炎 → MDCH（外科）",
+    "input": {
+      "主诊断": "胆囊结石伴慢性胆囊炎",
+      "主要操作": "腹腔镜胆囊切除术",
+      "年龄": 52,
+      "其他诊断": [
+        "高血压"
+      ]
+    },
+    "expect": {
+      "verdict": "判不出",
+      "check": "先期分组与感染相关判定",
+      "detail": {
+        "先期分组": null,
+        "治疗方式": "外科",
+        "感染相关": false
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "corpus_expect": {
+      "MDC": "MDCH",
+      "类型": "外科",
+      "理由": "肝胆胰系统 + 手术；高血压为一般 CC 不改变大类"
+    },
+    "basis": {
+      "source_file": "domain/cases/drg_mdc_cases.json",
+      "source_doc_no": "医保办发〔2019〕36号",
+      "source_anchor": "cases[drg-010]（依据 26 个 MDC 表；CC 影响细分档不影响 MDC）",
+      "source_excerpt": "{\n      \"case_id\": \"drg-010\",\n      \"input\": {\"主诊断\": \"胆囊结石伴慢性胆囊炎\", \"主要操作\": \"腹腔镜胆囊切除术\", \"年龄\": 52, \"其他诊断\": [\"高血压\"]},\n      \"expect\": {\"MDC\": \"MDCH\", \"类型\": \"外科\", \"理由\": \"肝胆胰系统 + 手术；高血压为一般 CC 不改变大类\"},\n      \"basis\": \"26 个 MDC 表；CC 影响细分档不影响 MDC\",\n      \"confidence\": \"official\"\n    }",
+      "input_origin": "corpus_case",
+      "source_sha256": "61312a441ee6265f1ab16ecf325aacd95ce82ab8fba5d0105993447eb5c291d6",
+      "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "rule_doc_no": "医保办发〔2019〕36号",
+      "rule_anchor": "§2 先期分组（Pre-MDC）",
+      "rule_excerpt": "- 主要诊断或其他诊断为 HIV → MDCY"
+    },
+    "source_file": "domain/cases/drg_mdc_cases.json",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "cases[drg-010]（依据 26 个 MDC 表；CC 影响细分档不影响 MDC）"
+  },
+  {
+    "case_id": "f3-qc-001",
+    "family": "report_field",
+    "title": "主诊断唯一性：{'出院诊断数': 2, '主要诊断': '空'}",
+    "input": {
+      "出院诊断数": 2,
+      "主要诊断": "空"
+    },
+    "expect": {
+      "verdict": "拒绝",
+      "check": "主诊断唯一性",
+      "detail": {}
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "corpus_expect": {
+      "通过": false,
+      "校验": "主诊断唯一性",
+      "原因": "主诊断有且只有一个，否则校验不通过"
+    },
+    "basis": {
+      "source_file": "domain/cases/settlement_qc_cases.json",
+      "source_doc_no": "医保办发〔2021〕34号",
+      "source_anchor": "cases[qc-001]（依据 结算清单质控硬校验 §4（宁德 DIP 质控通知，通用条目））",
+      "source_excerpt": "{\n      \"case_id\": \"qc-001\",\n      \"input\": {\"出院诊断数\": 2, \"主要诊断\": \"空\"},\n      \"expect\": {\"通过\": false, \"校验\": \"主诊断唯一性\", \"原因\": \"主诊断有且只有一个，否则校验不通过\"},\n      \"basis\": \"结算清单质控硬校验 §4（宁德 DIP 质控通知，通用条目）\",\n      \"confidence\": \"official\"\n    }",
+      "input_origin": "corpus_case",
+      "source_sha256": "dc94afa7dcfbc30042696ad63c54777de09c828c145423a03536f0db440189f5",
+      "rule_source_file": "domain/dictionaries/医保结算清单字段规范.md",
+      "rule_doc_no": "医保办发〔2021〕34号",
+      "rule_anchor": "§3 填报硬规则 第 4 条（质控硬校验）",
+      "rule_excerpt": "主诊断有且只有一个，否则校验不通过；手术操作不为空时主手术操作有且只有一个；离院方式为 2 或 3 时拟接收机构名称、代码必有值。"
+    },
+    "source_file": "domain/cases/settlement_qc_cases.json",
+    "source_doc_no": "医保办发〔2021〕34号",
+    "source_anchor": "cases[qc-001]（依据 结算清单质控硬校验 §4（宁德 DIP 质控通知，通用条目））"
+  },
+  {
+    "case_id": "f3-qc-002",
+    "family": "report_field",
+    "title": "主手术操作唯一性：{'主要诊断': '急性阑尾炎', '手术操作数': 3, '主要手术操作': '空'}",
+    "input": {
+      "主要诊断": "急性阑尾炎",
+      "手术操作数": 3,
+      "主要手术操作": "空"
+    },
+    "expect": {
+      "verdict": "拒绝",
+      "check": "主手术操作唯一性",
+      "detail": {}
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "corpus_expect": {
+      "通过": false,
+      "校验": "主手术操作唯一性",
+      "原因": "手术操作不为空时主手术操作有且只有一个"
+    },
+    "basis": {
+      "source_file": "domain/cases/settlement_qc_cases.json",
+      "source_doc_no": "医保办发〔2021〕34号",
+      "source_anchor": "cases[qc-002]（依据 结算清单质控硬校验 §4）",
+      "source_excerpt": "{\n      \"case_id\": \"qc-002\",\n      \"input\": {\"主要诊断\": \"急性阑尾炎\", \"手术操作数\": 3, \"主要手术操作\": \"空\"},\n      \"expect\": {\"通过\": false, \"校验\": \"主手术操作唯一性\", \"原因\": \"手术操作不为空时主手术操作有且只有一个\"},\n      \"basis\": \"结算清单质控硬校验 §4\",\n      \"confidence\": \"official\"\n    }",
+      "input_origin": "corpus_case",
+      "source_sha256": "dc94afa7dcfbc30042696ad63c54777de09c828c145423a03536f0db440189f5",
+      "rule_source_file": "domain/dictionaries/医保结算清单字段规范.md",
+      "rule_doc_no": "医保办发〔2021〕34号",
+      "rule_anchor": "§3 填报硬规则 第 4 条（质控硬校验）",
+      "rule_excerpt": "主诊断有且只有一个，否则校验不通过；手术操作不为空时主手术操作有且只有一个；离院方式为 2 或 3 时拟接收机构名称、代码必有值。"
+    },
+    "source_file": "domain/cases/settlement_qc_cases.json",
+    "source_doc_no": "医保办发〔2021〕34号",
+    "source_anchor": "cases[qc-002]（依据 结算清单质控硬校验 §4）"
+  },
+  {
+    "case_id": "f3-qc-003",
+    "family": "report_field",
+    "title": "离院方式联动：{'主要诊断': '急性阑尾炎', '主要手术操作': '腹腔镜下阑尾切除术', '离院方式': '2', '拟接收机构名称': '空', '拟接收机构代码': '空'}",
+    "input": {
+      "主要诊断": "急性阑尾炎",
+      "主要手术操作": "腹腔镜下阑尾切除术",
+      "离院方式": "2",
+      "拟接收机构名称": "空",
+      "拟接收机构代码": "空"
+    },
+    "expect": {
+      "verdict": "拒绝",
+      "check": "离院方式联动",
+      "detail": {}
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "corpus_expect": {
+      "通过": false,
+      "校验": "离院方式联动",
+      "原因": "离院方式为 2（转院）时拟接收机构名称与代码必有值"
+    },
+    "basis": {
+      "source_file": "domain/cases/settlement_qc_cases.json",
+      "source_doc_no": "医保办发〔2021〕34号",
+      "source_anchor": "cases[qc-003]（依据 结算清单质控硬校验 §4）",
+      "source_excerpt": "{\n      \"case_id\": \"qc-003\",\n      \"input\": {\"主要诊断\": \"急性阑尾炎\", \"主要手术操作\": \"腹腔镜下阑尾切除术\", \"离院方式\": \"2\", \"拟接收机构名称\": \"空\", \"拟接收机构代码\": \"空\"},\n      \"expect\": {\"通过\": false, \"校验\": \"离院方式联动\", \"原因\": \"离院方式为 2（转院）时拟接收机构名称与代码必有值\"},\n      \"basis\": \"结算清单质控硬校验 §4\",\n      \"confidence\": \"official\"\n    }",
+      "input_origin": "corpus_case",
+      "source_sha256": "dc94afa7dcfbc30042696ad63c54777de09c828c145423a03536f0db440189f5",
+      "rule_source_file": "domain/dictionaries/医保结算清单字段规范.md",
+      "rule_doc_no": "医保办发〔2021〕34号",
+      "rule_anchor": "§2 住院诊疗信息关键字段（离院方式）",
+      "rule_excerpt": "离院方式（2/3 时须填拟接收机构名称与代码）。"
+    },
+    "source_file": "domain/cases/settlement_qc_cases.json",
+    "source_doc_no": "医保办发〔2021〕34号",
+    "source_anchor": "cases[qc-003]（依据 结算清单质控硬校验 §4）"
+  },
+  {
+    "case_id": "f3-qc-004",
+    "family": "report_field",
+    "title": "费用日期在住院期间：{'主要诊断': '社区获得性肺炎', '入院时间': '2026-03-01', '出院时间': '2026-03-10', '某费用明细日期': '2026-03-15'}",
+    "input": {
+      "主要诊断": "社区获得性肺炎",
+      "入院时间": "2026-03-01",
+      "出院时间": "2026-03-10",
+      "某费用明细日期": "2026-03-15"
+    },
+    "expect": {
+      "verdict": "拒绝",
+      "check": "费用日期在住院期间",
+      "detail": {}
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "corpus_expect": {
+      "通过": false,
+      "校验": "费用日期在住院期间",
+      "原因": "费用发生日期超出住院日期范围"
+    },
+    "basis": {
+      "source_file": "domain/cases/settlement_qc_cases.json",
+      "source_doc_no": "医保办发〔2021〕34号",
+      "source_anchor": "cases[qc-004]（依据 智能审核规则条目 §4-6（负面清单））",
+      "source_excerpt": "{\n      \"case_id\": \"qc-004\",\n      \"input\": {\"主要诊断\": \"社区获得性肺炎\", \"入院时间\": \"2026-03-01\", \"出院时间\": \"2026-03-10\", \"某费用明细日期\": \"2026-03-15\"},\n      \"expect\": {\"通过\": false, \"校验\": \"费用日期在住院期间\", \"原因\": \"费用发生日期超出住院日期范围\"},\n      \"basis\": \"智能审核规则条目 §4-6（负面清单）\",\n      \"confidence\": \"official\"\n    }",
+      "input_origin": "corpus_case",
+      "source_sha256": "dc94afa7dcfbc30042696ad63c54777de09c828c145423a03536f0db440189f5",
+      "rule_source_file": "domain/rules/医保违规负面清单.md",
+      "rule_doc_no": "国务院令第735号 / 武汉市 10 大类负面清单",
+      "rule_anchor": "§4 智能审核规则条目 第 6 条",
+      "rule_excerpt": "**费用日期不在住院期间**：费用发生日期超出住院日期范围，或一次性补传费用明细；"
+    },
+    "source_file": "domain/cases/settlement_qc_cases.json",
+    "source_doc_no": "医保办发〔2021〕34号",
+    "source_anchor": "cases[qc-004]（依据 智能审核规则条目 §4-6（负面清单））"
+  },
+  {
+    "case_id": "f3-qc-005",
+    "family": "report_field",
+    "title": "ICD-10 医保版结构：{'诊断代码': 'A09.9', '代码格式': '3位类目+1位亚目+2位延拓码'}",
+    "input": {
+      "诊断代码": "A09.9",
+      "代码格式": "3位类目+1位亚目+2位延拓码"
+    },
+    "expect": {
+      "verdict": "判定成立",
+      "check": "全部通过",
+      "detail": {
+        "失败项": []
+      }
+    },
+    "negative": false,
+    "is_negative": false,
+    "sample_type": "positive",
+    "corpus_expect": {
+      "通过": true,
+      "校验": "ICD-10 医保版结构",
+      "原因": "1 字母+2 数字类目 + 亚目 + 延拓码共 6 位结构合规"
+    },
+    "basis": {
+      "source_file": "domain/cases/settlement_qc_cases.json",
+      "source_doc_no": "医保办发〔2021〕34号",
+      "source_anchor": "cases[qc-005]（依据 domain/dictionaries/医保编码规则_ICD与药品.md §1（医保发〔2019〕55号））",
+      "source_excerpt": "{\n      \"case_id\": \"qc-005\",\n      \"input\": {\"诊断代码\": \"A09.9\", \"代码格式\": \"3位类目+1位亚目+2位延拓码\"},\n      \"expect\": {\"通过\": true, \"校验\": \"ICD-10 医保版结构\", \"原因\": \"1 字母+2 数字类目 + 亚目 + 延拓码共 6 位结构合规\"},\n      \"basis\": \"domain/dictionaries/医保编码规则_ICD与药品.md §1（医保发〔2019〕55号）\",\n      \"confidence\": \"official\"\n    }",
+      "input_origin": "corpus_case",
+      "source_sha256": "dc94afa7dcfbc30042696ad63c54777de09c828c145423a03536f0db440189f5",
+      "rule_source_file": "domain/dictionaries/医保编码规则_ICD与药品.md",
+      "rule_doc_no": "医保发〔2019〕55号",
+      "rule_anchor": "§1 疾病诊断编码（ICD-10 医保版）与 §5 应用要点",
+      "rule_excerpt": "| 第 4 位 | 亚目 | 1 位阿拉伯数字，疾病大类细分 |"
+    },
+    "source_file": "domain/cases/settlement_qc_cases.json",
+    "source_doc_no": "医保办发〔2021〕34号",
+    "source_anchor": "cases[qc-005]（依据 domain/dictionaries/医保编码规则_ICD与药品.md §1（医保发〔2019〕55号））"
+  },
+  {
+    "case_id": "f3-qc-006",
+    "family": "report_field",
+    "title": "名称与代码同时填报：{'诊断代码': 'J45', '填报要求': '仅填代码不填名称'}",
+    "input": {
+      "诊断代码": "J45",
+      "填报要求": "仅填代码不填名称"
+    },
+    "expect": {
+      "verdict": "拒绝",
+      "check": "名称与代码同时填报",
+      "detail": {}
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "corpus_expect": {
+      "通过": false,
+      "校验": "名称与代码同时填报",
+      "原因": "填写疾病诊断、手术及操作项目时应当同时填写名称及代码"
+    },
+    "basis": {
+      "source_file": "domain/cases/settlement_qc_cases.json",
+      "source_doc_no": "医保办发〔2021〕34号",
+      "source_anchor": "cases[qc-006]（依据 结算清单填报硬规则 §3-2）",
+      "source_excerpt": "{\n      \"case_id\": \"qc-006\",\n      \"input\": {\"诊断代码\": \"J45\", \"填报要求\": \"仅填代码不填名称\"},\n      \"expect\": {\"通过\": false, \"校验\": \"名称与代码同时填报\", \"原因\": \"填写疾病诊断、手术及操作项目时应当同时填写名称及代码\"},\n      \"basis\": \"结算清单填报硬规则 §3-2\",\n      \"confidence\": \"official\"\n    }",
+      "input_origin": "corpus_case",
+      "source_sha256": "dc94afa7dcfbc30042696ad63c54777de09c828c145423a03536f0db440189f5",
+      "rule_source_file": "domain/dictionaries/医保结算清单字段规范.md",
+      "rule_doc_no": "医保办发〔2021〕34号",
+      "rule_anchor": "§3 填报硬规则 第 2 条",
+      "rule_excerpt": "诊断代码：西医用医保 ICD-10 版，手术操作用医保 ICD-9-CM-3 版，中医用医保中医版，名称与代码同时填报。"
+    },
+    "source_file": "domain/cases/settlement_qc_cases.json",
+    "source_doc_no": "医保办发〔2021〕34号",
+    "source_anchor": "cases[qc-006]（依据 结算清单填报硬规则 §3-2）"
+  },
+  {
+    "case_id": "f3-qc-007",
+    "family": "report_field",
+    "title": "诊断与性别匹配：{'患者性别': '男', '诊断': '子宫肌瘤'}",
+    "input": {
+      "患者性别": "男",
+      "诊断": "子宫肌瘤"
+    },
+    "expect": {
+      "verdict": "拒绝",
+      "check": "诊断与性别匹配",
+      "detail": {}
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "corpus_expect": {
+      "通过": false,
+      "校验": "诊断与性别匹配",
+      "原因": "生殖系统诊断按性别分流，男性出现女性专属诊断不符"
+    },
+    "basis": {
+      "source_file": "domain/cases/settlement_qc_cases.json",
+      "source_doc_no": "医保办发〔2021〕34号",
+      "source_anchor": "cases[qc-007]（依据 CHS-DRG MDC 性别分流规则 + 编码业务校验三层 §5-3）",
+      "source_excerpt": "{\n      \"case_id\": \"qc-007\",\n      \"input\": {\"患者性别\": \"男\", \"诊断\": \"子宫肌瘤\"},\n      \"expect\": {\"通过\": false, \"校验\": \"诊断与性别匹配\", \"原因\": \"生殖系统诊断按性别分流，男性出现女性专属诊断不符\"},\n      \"basis\": \"CHS-DRG MDC 性别分流规则 + 编码业务校验三层 §5-3\",\n      \"confidence\": \"official\"\n    }",
+      "input_origin": "corpus_case",
+      "source_sha256": "dc94afa7dcfbc30042696ad63c54777de09c828c145423a03536f0db440189f5",
+      "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+      "rule_doc_no": "医保办发〔2019〕36号",
+      "rule_anchor": "§3 26 个 MDC 全表 表下注",
+      "rule_excerpt": "注意：生殖系统诊断按性别差异分入 MDCN 或 MDCM。"
+    },
+    "source_file": "domain/cases/settlement_qc_cases.json",
+    "source_doc_no": "医保办发〔2021〕34号",
+    "source_anchor": "cases[qc-007]（依据 CHS-DRG MDC 性别分流规则 + 编码业务校验三层 §5-3）"
+  },
+  {
+    "case_id": "f3-qc-008",
+    "family": "report_field",
+    "title": "分区互斥：{'住院医疗类型': '2（日间手术）', '门诊慢特病诊疗信息': '已填', '住院诊疗信息': '空'}",
+    "input": {
+      "住院医疗类型": "2（日间手术）",
+      "门诊慢特病诊疗信息": "已填",
+      "住院诊疗信息": "空"
+    },
+    "expect": {
+      "verdict": "判定成立",
+      "check": "全部通过",
+      "detail": {
+        "失败项": []
+      }
+    },
+    "negative": false,
+    "is_negative": false,
+    "sample_type": "positive",
+    "corpus_expect": {
+      "通过": true,
+      "校验": "分区互斥",
+      "原因": "日间手术走住院分区；门诊慢特病患者无需填报住院诊疗信息，反之亦然"
+    },
+    "basis": {
+      "source_file": "domain/cases/settlement_qc_cases.json",
+      "source_doc_no": "医保办发〔2021〕34号",
+      "source_anchor": "cases[qc-008]（依据 填报硬规则 §3（门诊慢特病患者无需填报住院诊疗信息，住院患者无需填报门诊慢特病诊疗信息））",
+      "source_excerpt": "{\n      \"case_id\": \"qc-008\",\n      \"input\": {\"住院医疗类型\": \"2（日间手术）\", \"门诊慢特病诊疗信息\": \"已填\", \"住院诊疗信息\": \"空\"},\n      \"expect\": {\"通过\": true, \"校验\": \"分区互斥\", \"原因\": \"日间手术走住院分区；门诊慢特病患者无需填报住院诊疗信息，反之亦然\"},\n      \"basis\": \"填报硬规则 §3（门诊慢特病患者无需填报住院诊疗信息，住院患者无需填报门诊慢特病诊疗信息）\",\n      \"confidence\": \"official\"\n    }",
+      "input_origin": "corpus_case",
+      "source_sha256": "dc94afa7dcfbc30042696ad63c54777de09c828c145423a03536f0db440189f5",
+      "rule_source_file": "domain/dictionaries/医保结算清单字段规范.md",
+      "rule_doc_no": "医保办发〔2021〕34号",
+      "rule_anchor": "§1 数据指标分区 与 §3 填报硬规则 第 3 条",
+      "rule_excerpt": "有则必填，无则空项；所有项目均为必填数据指标。"
+    },
+    "source_file": "domain/cases/settlement_qc_cases.json",
+    "source_doc_no": "医保办发〔2021〕34号",
+    "source_anchor": "cases[qc-008]（依据 填报硬规则 §3（门诊慢特病患者无需填报住院诊疗信息，住院患者无需填报门诊慢特病诊疗信息））"
+  },
+  {
+    "case_id": "f3-amount-consistent",
+    "family": "report_field",
+    "title": "金额勾稽一致且必填项齐全 → 校验通过",
+    "input": {
+      "填报字段": [
+        "清单流水号",
+        "医疗机构代码",
+        "患者姓名",
+        "主要诊断",
+        "诊断代码",
+        "入院时间",
+        "出院时间"
+      ],
+      "清单流水号": "<LIST_REF>",
+      "医疗机构代码": "<ORG_REF>",
+      "患者姓名": "<NAME_REF>",
+      "主要诊断": "急性阑尾炎",
+      "诊断代码": "A09.9",
+      "入院时间": "2026-03-01",
+      "出院时间": "2026-03-10",
+      "金额合计": 950.0,
+      "医保统筹基金支付": 600.0,
+      "补充医疗保险支付": 100.0,
+      "医疗救助支付": 0.0,
+      "个人负担": 250.0
+    },
+    "expect": {
+      "verdict": "判定成立",
+      "check": "全部通过",
+      "detail": {
+        "失败项": []
+      }
+    },
+    "negative": false,
+    "is_negative": false,
+    "sample_type": "positive",
+    "basis": {
+      "source_file": "domain/corpus/settlement/settlement_list_js_江苏省贯彻结算清单修订通知含修订要点.txt",
+      "source_doc_no": "苏医保办发〔2021〕38号（贯彻医保办发〔2021〕34号）",
+      "source_anchor": "二、准确把握清单修订事项及内容（勾稽关系）",
+      "source_excerpt": "金额合计=医保统筹基金支付+补充医疗保险支付+医疗救助支付+个人负担，个人负担=其他支付+个人支付",
+      "input_origin": "rule_clause_derived",
+      "source_sha256": "26d2d2f6619811e919f812c7b92bec4f1f3382cfb27f65b77920d9fd9f0a11d1",
+      "rule_source_file": "domain/corpus/settlement/settlement_list_js_江苏省贯彻结算清单修订通知含修订要点.txt",
+      "rule_doc_no": "苏医保办发〔2021〕38号（贯彻医保办发〔2021〕34号）",
+      "rule_anchor": "二、准确把握清单修订事项及内容（勾稽关系）",
+      "rule_excerpt": "金额合计=医保统筹基金支付+补充医疗保险支付+医疗救助支付+个人负担，个人负担=其他支付+个人支付"
+    },
+    "source_file": "domain/corpus/settlement/settlement_list_js_江苏省贯彻结算清单修订通知含修订要点.txt",
+    "source_doc_no": "苏医保办发〔2021〕38号（贯彻医保办发〔2021〕34号）",
+    "source_anchor": "二、准确把握清单修订事项及内容（勾稽关系）"
+  },
+  {
+    "case_id": "f3-amount-mismatch",
+    "family": "report_field",
+    "title": "金额合计与各分项合计不等 → 校验不通过",
+    "input": {
+      "填报字段": [
+        "清单流水号",
+        "医疗机构代码",
+        "患者姓名",
+        "主要诊断",
+        "诊断代码",
+        "入院时间",
+        "出院时间"
+      ],
+      "清单流水号": "<LIST_REF>",
+      "医疗机构代码": "<ORG_REF>",
+      "患者姓名": "<NAME_REF>",
+      "主要诊断": "急性阑尾炎",
+      "诊断代码": "A09.9",
+      "入院时间": "2026-03-01",
+      "出院时间": "2026-03-10",
+      "金额合计": 1000.0,
+      "医保统筹基金支付": 600.0,
+      "补充医疗保险支付": 100.0,
+      "医疗救助支付": 0.0,
+      "个人负担": 250.0
+    },
+    "expect": {
+      "verdict": "拒绝",
+      "check": "金额勾稽关系",
+      "detail": {}
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "basis": {
+      "source_file": "domain/corpus/settlement/settlement_list_js_江苏省贯彻结算清单修订通知含修订要点.txt",
+      "source_doc_no": "苏医保办发〔2021〕38号（贯彻医保办发〔2021〕34号）",
+      "source_anchor": "二、准确把握清单修订事项及内容（勾稽关系）",
+      "source_excerpt": "金额合计=医保统筹基金支付+补充医疗保险支付+医疗救助支付+个人负担，个人负担=其他支付+个人支付",
+      "input_origin": "rule_clause_derived",
+      "source_sha256": "26d2d2f6619811e919f812c7b92bec4f1f3382cfb27f65b77920d9fd9f0a11d1",
+      "rule_source_file": "domain/corpus/settlement/settlement_list_js_江苏省贯彻结算清单修订通知含修订要点.txt",
+      "rule_doc_no": "苏医保办发〔2021〕38号（贯彻医保办发〔2021〕34号）",
+      "rule_anchor": "二、准确把握清单修订事项及内容（勾稽关系）",
+      "rule_excerpt": "金额合计=医保统筹基金支付+补充医疗保险支付+医疗救助支付+个人负担，个人负担=其他支付+个人支付"
+    },
+    "source_file": "domain/corpus/settlement/settlement_list_js_江苏省贯彻结算清单修订通知含修订要点.txt",
+    "source_doc_no": "苏医保办发〔2021〕38号（贯彻医保办发〔2021〕34号）",
+    "source_anchor": "二、准确把握清单修订事项及内容（勾稽关系）"
+  },
+  {
+    "case_id": "f3-required-missing",
+    "family": "report_field",
+    "title": "清单必填项缺失（无清单流水号）→ 校验不通过",
+    "input": {
+      "填报字段": [
+        "医疗机构代码",
+        "患者姓名",
+        "主要诊断",
+        "诊断代码",
+        "入院时间",
+        "出院时间"
+      ],
+      "清单流水号": "<LIST_REF>",
+      "医疗机构代码": "<ORG_REF>",
+      "患者姓名": "<NAME_REF>",
+      "主要诊断": "急性阑尾炎",
+      "诊断代码": "A09.9",
+      "入院时间": "2026-03-01",
+      "出院时间": "2026-03-10",
+      "金额合计": 950.0,
+      "医保统筹基金支付": 600.0,
+      "补充医疗保险支付": 100.0,
+      "医疗救助支付": 0.0,
+      "个人负担": 250.0
+    },
+    "expect": {
+      "verdict": "拒绝",
+      "check": "清单必填项",
+      "detail": {}
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "basis": {
+      "source_file": "domain/corpus/settlement/settlement_list_js_江苏省贯彻结算清单修订通知含修订要点.txt",
+      "source_doc_no": "苏医保办发〔2021〕38号（贯彻医保办发〔2021〕34号）",
+      "source_anchor": "二、准确把握清单修订事项及内容（必填项）",
+      "source_excerpt": "一是取消了选填项，清单全表均为必填项；",
+      "input_origin": "rule_clause_derived",
+      "source_sha256": "26d2d2f6619811e919f812c7b92bec4f1f3382cfb27f65b77920d9fd9f0a11d1",
+      "rule_source_file": "domain/corpus/settlement/settlement_list_js_江苏省贯彻结算清单修订通知含修订要点.txt",
+      "rule_doc_no": "苏医保办发〔2021〕38号（贯彻医保办发〔2021〕34号）",
+      "rule_anchor": "二、准确把握清单修订事项及内容",
+      "rule_excerpt": "一是取消了选填项，清单全表均为必填项；"
+    },
+    "source_file": "domain/corpus/settlement/settlement_list_js_江苏省贯彻结算清单修订通知含修订要点.txt",
+    "source_doc_no": "苏医保办发〔2021〕38号（贯彻医保办发〔2021〕34号）",
+    "source_anchor": "二、准确把握清单修订事项及内容（必填项）"
+  },
+  {
+    "case_id": "f4-a09-9",
+    "family": "icd_structure",
+    "title": "诊断代码 'A09.9' 的结构校验",
+    "input": {
+      "code": "A09.9"
+    },
+    "expect": {
+      "verdict": "判定成立",
+      "check": "ICD-10 医保版结构",
+      "detail": {}
+    },
+    "negative": false,
+    "is_negative": false,
+    "sample_type": "positive",
+    "basis": {
+      "source_file": "domain/cases/settlement_qc_cases.json",
+      "source_doc_no": "医保办发〔2021〕34号",
+      "source_anchor": "cases[qc-005] 诊断代码字段",
+      "source_excerpt": "{\n      \"case_id\": \"qc-005\",\n      \"input\": {\"诊断代码\": \"A09.9\", \"代码格式\": \"3位类目+1位亚目+2位延拓码\"},\n      \"expect\": {\"通过\": true, \"校验\": \"ICD-10 医保版结构\", \"原因\": \"1 字母+2 数字类目 + 亚目 + 延拓码共 6 位结构合规\"},\n      \"basis\": \"domain/dictionaries/医保编码规则_ICD与药品.md §1（医保发〔2019〕55号）\",\n      \"confidence\": \"official\"\n    }",
+      "input_origin": "corpus_case",
+      "source_sha256": "dc94afa7dcfbc30042696ad63c54777de09c828c145423a03536f0db440189f5",
+      "rule_source_file": "domain/dictionaries/医保编码规则_ICD与药品.md",
+      "rule_doc_no": "医保发〔2019〕55号",
+      "rule_anchor": "§1 疾病诊断编码（ICD-10 医保版）与 §5 应用要点",
+      "rule_excerpt": "| 第 4 位 | 亚目 | 1 位阿拉伯数字，疾病大类细分 |"
+    },
+    "source_file": "domain/cases/settlement_qc_cases.json",
+    "source_doc_no": "医保办发〔2021〕34号",
+    "source_anchor": "cases[qc-005] 诊断代码字段"
+  },
+  {
+    "case_id": "f4-j45",
+    "family": "icd_structure",
+    "title": "诊断代码 'J45' 的结构校验",
+    "input": {
+      "code": "J45"
+    },
+    "expect": {
+      "verdict": "拒绝",
+      "check": "ICD-10 医保版结构",
+      "detail": {}
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "basis": {
+      "source_file": "domain/cases/settlement_qc_cases.json",
+      "source_doc_no": "医保办发〔2021〕34号",
+      "source_anchor": "cases[qc-006] 诊断代码字段",
+      "source_excerpt": "{\n      \"case_id\": \"qc-006\",\n      \"input\": {\"诊断代码\": \"J45\", \"填报要求\": \"仅填代码不填名称\"},\n      \"expect\": {\"通过\": false, \"校验\": \"名称与代码同时填报\", \"原因\": \"填写疾病诊断、手术及操作项目时应当同时填写名称及代码\"},\n      \"basis\": \"结算清单填报硬规则 §3-2\",\n      \"confidence\": \"official\"\n    }",
+      "input_origin": "corpus_case",
+      "source_sha256": "dc94afa7dcfbc30042696ad63c54777de09c828c145423a03536f0db440189f5",
+      "rule_source_file": "domain/dictionaries/医保编码规则_ICD与药品.md",
+      "rule_doc_no": "医保发〔2019〕55号",
+      "rule_anchor": "§1 疾病诊断编码（ICD-10 医保版）与 §5 应用要点",
+      "rule_excerpt": "| 第 4 位 | 亚目 | 1 位阿拉伯数字，疾病大类细分 |"
+    },
+    "source_file": "domain/cases/settlement_qc_cases.json",
+    "source_doc_no": "医保办发〔2021〕34号",
+    "source_anchor": "cases[qc-006] 诊断代码字段"
+  },
+  {
+    "case_id": "f4-a09",
+    "family": "icd_structure",
+    "title": "结构违规输入 'A09' 的结构校验",
+    "input": {
+      "code": "A09"
+    },
+    "expect": {
+      "verdict": "拒绝",
+      "check": "ICD-10 医保版结构",
+      "detail": {}
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "basis": {
+      "source_file": "domain/dictionaries/医保编码规则_ICD与药品.md",
+      "source_doc_no": "医保发〔2019〕55号",
+      "source_anchor": "§1 疾病诊断编码（ICD-10 医保版）与 §5 应用要点（第一层结构校验）",
+      "source_excerpt": "| 第 4 位 | 亚目 | 1 位阿拉伯数字，疾病大类细分 |",
+      "input_origin": "rule_clause_derived",
+      "source_sha256": "e7c011b97ac718da02b35047af3ce4ee44918834f3e3f27eb3e0c666427a7ee8",
+      "rule_source_file": "domain/dictionaries/医保编码规则_ICD与药品.md",
+      "rule_doc_no": "医保发〔2019〕55号",
+      "rule_anchor": "§1 疾病诊断编码（ICD-10 医保版）与 §5 应用要点",
+      "rule_excerpt": "| 第 4 位 | 亚目 | 1 位阿拉伯数字，疾病大类细分 |"
+    },
+    "source_file": "domain/dictionaries/医保编码规则_ICD与药品.md",
+    "source_doc_no": "医保发〔2019〕55号",
+    "source_anchor": "§1 疾病诊断编码（ICD-10 医保版）与 §5 应用要点（第一层结构校验）"
+  },
+  {
+    "case_id": "f4-lower",
+    "family": "icd_structure",
+    "title": "结构违规输入 'a099999' 的结构校验",
+    "input": {
+      "code": "a099999"
+    },
+    "expect": {
+      "verdict": "拒绝",
+      "check": "ICD-10 医保版结构",
+      "detail": {}
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "basis": {
+      "source_file": "domain/dictionaries/医保编码规则_ICD与药品.md",
+      "source_doc_no": "医保发〔2019〕55号",
+      "source_anchor": "§1 疾病诊断编码（ICD-10 医保版）与 §5 应用要点（第一层结构校验）",
+      "source_excerpt": "| 第 4 位 | 亚目 | 1 位阿拉伯数字，疾病大类细分 |",
+      "input_origin": "rule_clause_derived",
+      "source_sha256": "e7c011b97ac718da02b35047af3ce4ee44918834f3e3f27eb3e0c666427a7ee8",
+      "rule_source_file": "domain/dictionaries/医保编码规则_ICD与药品.md",
+      "rule_doc_no": "医保发〔2019〕55号",
+      "rule_anchor": "§1 疾病诊断编码（ICD-10 医保版）与 §5 应用要点",
+      "rule_excerpt": "| 第 4 位 | 亚目 | 1 位阿拉伯数字，疾病大类细分 |"
+    },
+    "source_file": "domain/dictionaries/医保编码规则_ICD与药品.md",
+    "source_doc_no": "医保发〔2019〕55号",
+    "source_anchor": "§1 疾病诊断编码（ICD-10 医保版）与 §5 应用要点（第一层结构校验）"
+  },
+  {
+    "case_id": "f4-empty",
+    "family": "icd_structure",
+    "title": "结构违规输入 '' 的结构校验",
+    "input": {
+      "code": ""
+    },
+    "expect": {
+      "verdict": "报错",
+      "check": "ICD-10 医保版结构",
+      "detail": {}
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "basis": {
+      "source_file": "domain/dictionaries/医保编码规则_ICD与药品.md",
+      "source_doc_no": "医保发〔2019〕55号",
+      "source_anchor": "§1 疾病诊断编码（ICD-10 医保版）与 §5 应用要点（第一层结构校验）",
+      "source_excerpt": "| 第 4 位 | 亚目 | 1 位阿拉伯数字，疾病大类细分 |",
+      "input_origin": "rule_clause_derived",
+      "source_sha256": "e7c011b97ac718da02b35047af3ce4ee44918834f3e3f27eb3e0c666427a7ee8",
+      "rule_source_file": "domain/dictionaries/医保编码规则_ICD与药品.md",
+      "rule_doc_no": "医保发〔2019〕55号",
+      "rule_anchor": "§1 疾病诊断编码（ICD-10 医保版）与 §5 应用要点",
+      "rule_excerpt": "| 第 4 位 | 亚目 | 1 位阿拉伯数字，疾病大类细分 |"
+    },
+    "source_file": "domain/dictionaries/医保编码规则_ICD与药品.md",
+    "source_doc_no": "医保发〔2019〕55号",
+    "source_anchor": "§1 疾病诊断编码（ICD-10 医保版）与 §5 应用要点（第一层结构校验）"
+  },
+  {
+    "case_id": "f5-complete",
+    "family": "evidence_completeness",
+    "title": "四类文书齐备且入院记录 24 小时内完成 → 可进入判定",
+    "input": {
+      "路径": "普通住院",
+      "文书清单": [
+        "入院记录",
+        "病程记录",
+        "医嘱单",
+        "辅助检查报告单"
+      ],
+      "入院记录完成小时": 12
+    },
+    "expect": {
+      "verdict": "判定成立",
+      "check": "证据齐备性",
+      "detail": {
+        "路径": "普通住院",
+        "缺失文书": []
+      }
+    },
+    "negative": false,
+    "is_negative": false,
+    "sample_type": "positive",
+    "basis": {
+      "source_file": "domain/corpus/records/mr_writing_spec_2010_病历书写基本规范.html",
+      "source_doc_no": "卫医政发〔2010〕11号",
+      "source_anchor": "第三章 第十六条（住院病历内容清单）",
+      "source_excerpt": "住院病历内容包括住院病案首页、入院记录、病程记录、手术同意书、麻醉同意书、输血治疗知情同意书、特殊检查(特殊治疗)同意书、病危(重)通知书、医嘱单、辅助检查报告单、体温单、医学影像检查资料、病理资料等。",
+      "input_origin": "rule_clause_derived",
+      "source_sha256": "652df8d0c24c7e45865dc87f643f9d6e66a41657272a6ac6b1a5f686fac8dc04",
+      "rule_source_file": "domain/corpus/records/mr_writing_spec_2010_病历书写基本规范.html",
+      "rule_doc_no": "卫医政发〔2010〕11号",
+      "rule_anchor": "第三章 第十七条（入院记录与 24 小时内入出院记录的 24 小时时限）",
+      "rule_excerpt": "入院记录、再次或多次入院记录应当于患者入院后24小时内完成；24小时内入出院记录应当于患者出院后24小时内完成"
+    },
+    "source_file": "domain/corpus/records/mr_writing_spec_2010_病历书写基本规范.html",
+    "source_doc_no": "卫医政发〔2010〕11号",
+    "source_anchor": "第三章 第十六条（住院病历内容清单）"
+  },
+  {
+    "case_id": "f5-missing-progress-note",
+    "family": "evidence_completeness",
+    "title": "缺病程记录 → 判不出",
+    "input": {
+      "路径": "普通住院",
+      "文书清单": [
+        "入院记录",
+        "医嘱单",
+        "辅助检查报告单"
+      ],
+      "入院记录完成小时": 10
+    },
+    "expect": {
+      "verdict": "判不出",
+      "check": "证据齐备性",
+      "detail": {
+        "路径": "普通住院",
+        "缺失文书": [
+          "病程记录"
+        ]
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "basis": {
+      "source_file": "domain/corpus/records/mr_writing_spec_2010_病历书写基本规范.html",
+      "source_doc_no": "卫医政发〔2010〕11号",
+      "source_anchor": "第三章 第十六条（住院病历内容清单）",
+      "source_excerpt": "住院病历内容包括住院病案首页、入院记录、病程记录、手术同意书、麻醉同意书、输血治疗知情同意书、特殊检查(特殊治疗)同意书、病危(重)通知书、医嘱单、辅助检查报告单、体温单、医学影像检查资料、病理资料等。",
+      "input_origin": "rule_clause_derived",
+      "source_sha256": "652df8d0c24c7e45865dc87f643f9d6e66a41657272a6ac6b1a5f686fac8dc04",
+      "rule_source_file": "domain/corpus/records/mr_writing_spec_2010_病历书写基本规范.html",
+      "rule_doc_no": "卫医政发〔2010〕11号",
+      "rule_anchor": "第三章 第十七条（入院记录与 24 小时内入出院记录的 24 小时时限）",
+      "rule_excerpt": "入院记录、再次或多次入院记录应当于患者入院后24小时内完成；24小时内入出院记录应当于患者出院后24小时内完成"
+    },
+    "source_file": "domain/corpus/records/mr_writing_spec_2010_病历书写基本规范.html",
+    "source_doc_no": "卫医政发〔2010〕11号",
+    "source_anchor": "第三章 第十六条（住院病历内容清单）"
+  },
+  {
+    "case_id": "f5-missing-lab-report",
+    "family": "evidence_completeness",
+    "title": "缺辅助检查报告单 → 判不出",
+    "input": {
+      "路径": "普通住院",
+      "文书清单": [
+        "入院记录",
+        "病程记录",
+        "医嘱单"
+      ],
+      "入院记录完成小时": 10
+    },
+    "expect": {
+      "verdict": "判不出",
+      "check": "证据齐备性",
+      "detail": {
+        "路径": "普通住院",
+        "缺失文书": [
+          "辅助检查报告单"
+        ]
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "basis": {
+      "source_file": "domain/corpus/records/mr_writing_spec_2010_病历书写基本规范.html",
+      "source_doc_no": "卫医政发〔2010〕11号",
+      "source_anchor": "第三章 第十六条（住院病历内容清单）",
+      "source_excerpt": "住院病历内容包括住院病案首页、入院记录、病程记录、手术同意书、麻醉同意书、输血治疗知情同意书、特殊检查(特殊治疗)同意书、病危(重)通知书、医嘱单、辅助检查报告单、体温单、医学影像检查资料、病理资料等。",
+      "input_origin": "rule_clause_derived",
+      "source_sha256": "652df8d0c24c7e45865dc87f643f9d6e66a41657272a6ac6b1a5f686fac8dc04",
+      "rule_source_file": "domain/corpus/records/mr_writing_spec_2010_病历书写基本规范.html",
+      "rule_doc_no": "卫医政发〔2010〕11号",
+      "rule_anchor": "第三章 第十七条（入院记录与 24 小时内入出院记录的 24 小时时限）",
+      "rule_excerpt": "入院记录、再次或多次入院记录应当于患者入院后24小时内完成；24小时内入出院记录应当于患者出院后24小时内完成"
+    },
+    "source_file": "domain/corpus/records/mr_writing_spec_2010_病历书写基本规范.html",
+    "source_doc_no": "卫医政发〔2010〕11号",
+    "source_anchor": "第三章 第十六条（住院病历内容清单）"
+  },
+  {
+    "case_id": "f5-missing-orders",
+    "family": "evidence_completeness",
+    "title": "缺医嘱单 → 判不出",
+    "input": {
+      "路径": "普通住院",
+      "文书清单": [
+        "入院记录",
+        "病程记录",
+        "辅助检查报告单"
+      ],
+      "入院记录完成小时": 10
+    },
+    "expect": {
+      "verdict": "判不出",
+      "check": "证据齐备性",
+      "detail": {
+        "路径": "普通住院",
+        "缺失文书": [
+          "医嘱单"
+        ]
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "basis": {
+      "source_file": "domain/corpus/records/mr_writing_spec_2010_病历书写基本规范.html",
+      "source_doc_no": "卫医政发〔2010〕11号",
+      "source_anchor": "第三章 第十六条（住院病历内容清单）",
+      "source_excerpt": "住院病历内容包括住院病案首页、入院记录、病程记录、手术同意书、麻醉同意书、输血治疗知情同意书、特殊检查(特殊治疗)同意书、病危(重)通知书、医嘱单、辅助检查报告单、体温单、医学影像检查资料、病理资料等。",
+      "input_origin": "rule_clause_derived",
+      "source_sha256": "652df8d0c24c7e45865dc87f643f9d6e66a41657272a6ac6b1a5f686fac8dc04",
+      "rule_source_file": "domain/corpus/records/mr_writing_spec_2010_病历书写基本规范.html",
+      "rule_doc_no": "卫医政发〔2010〕11号",
+      "rule_anchor": "第三章 第十七条（入院记录与 24 小时内入出院记录的 24 小时时限）",
+      "rule_excerpt": "入院记录、再次或多次入院记录应当于患者入院后24小时内完成；24小时内入出院记录应当于患者出院后24小时内完成"
+    },
+    "source_file": "domain/corpus/records/mr_writing_spec_2010_病历书写基本规范.html",
+    "source_doc_no": "卫医政发〔2010〕11号",
+    "source_anchor": "第三章 第十六条（住院病历内容清单）"
+  },
+  {
+    "case_id": "f5-missing-admission",
+    "family": "evidence_completeness",
+    "title": "缺入院记录 → 判不出",
+    "input": {
+      "路径": "普通住院",
+      "文书清单": [
+        "病程记录",
+        "医嘱单",
+        "辅助检查报告单"
+      ],
+      "入院记录完成小时": 10
+    },
+    "expect": {
+      "verdict": "判不出",
+      "check": "证据齐备性",
+      "detail": {
+        "路径": "普通住院",
+        "缺失文书": [
+          "入院记录"
+        ]
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "basis": {
+      "source_file": "domain/corpus/records/mr_writing_spec_2010_病历书写基本规范.html",
+      "source_doc_no": "卫医政发〔2010〕11号",
+      "source_anchor": "第三章 第十六条（住院病历内容清单）",
+      "source_excerpt": "住院病历内容包括住院病案首页、入院记录、病程记录、手术同意书、麻醉同意书、输血治疗知情同意书、特殊检查(特殊治疗)同意书、病危(重)通知书、医嘱单、辅助检查报告单、体温单、医学影像检查资料、病理资料等。",
+      "input_origin": "rule_clause_derived",
+      "source_sha256": "652df8d0c24c7e45865dc87f643f9d6e66a41657272a6ac6b1a5f686fac8dc04",
+      "rule_source_file": "domain/corpus/records/mr_writing_spec_2010_病历书写基本规范.html",
+      "rule_doc_no": "卫医政发〔2010〕11号",
+      "rule_anchor": "第三章 第十七条（入院记录与 24 小时内入出院记录的 24 小时时限）",
+      "rule_excerpt": "入院记录、再次或多次入院记录应当于患者入院后24小时内完成；24小时内入出院记录应当于患者出院后24小时内完成"
+    },
+    "source_file": "domain/corpus/records/mr_writing_spec_2010_病历书写基本规范.html",
+    "source_doc_no": "卫医政发〔2010〕11号",
+    "source_anchor": "第三章 第十六条（住院病历内容清单）"
+  },
+  {
+    "case_id": "f5-admission-late",
+    "family": "evidence_completeness",
+    "title": "入院记录入院后 30 小时完成 → 超过 24 小时时限，应拒收",
+    "input": {
+      "路径": "普通住院",
+      "文书清单": [
+        "入院记录",
+        "病程记录",
+        "医嘱单",
+        "辅助检查报告单"
+      ],
+      "入院记录完成小时": 30
+    },
+    "expect": {
+      "verdict": "拒绝",
+      "check": "文书时效",
+      "detail": {
+        "路径": "普通住院",
+        "完成小时": 30,
+        "时限小时": 24
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "basis": {
+      "source_file": "domain/corpus/records/mr_writing_spec_2010_病历书写基本规范.html",
+      "source_doc_no": "卫医政发〔2010〕11号",
+      "source_anchor": "第三章 第十六条（住院病历内容清单）",
+      "source_excerpt": "住院病历内容包括住院病案首页、入院记录、病程记录、手术同意书、麻醉同意书、输血治疗知情同意书、特殊检查(特殊治疗)同意书、病危(重)通知书、医嘱单、辅助检查报告单、体温单、医学影像检查资料、病理资料等。",
+      "input_origin": "rule_clause_derived",
+      "source_sha256": "652df8d0c24c7e45865dc87f643f9d6e66a41657272a6ac6b1a5f686fac8dc04",
+      "rule_source_file": "domain/corpus/records/mr_writing_spec_2010_病历书写基本规范.html",
+      "rule_doc_no": "卫医政发〔2010〕11号",
+      "rule_anchor": "第三章 第十七条（入院记录与 24 小时内入出院记录的 24 小时时限）",
+      "rule_excerpt": "入院记录、再次或多次入院记录应当于患者入院后24小时内完成；24小时内入出院记录应当于患者出院后24小时内完成"
+    },
+    "source_file": "domain/corpus/records/mr_writing_spec_2010_病历书写基本规范.html",
+    "source_doc_no": "卫医政发〔2010〕11号",
+    "source_anchor": "第三章 第十六条（住院病历内容清单）"
+  },
+  {
+    "case_id": "f5-short-stay-complete",
+    "family": "evidence_completeness",
+    "title": "24 小时内入出院路径，24 小时入出院记录 12 小时内完成 → 可进入判定",
+    "input": {
+      "路径": "24小时内入出院",
+      "文书清单": [
+        "24小时内入出院记录",
+        "病程记录",
+        "医嘱单",
+        "辅助检查报告单"
+      ],
+      "出院记录完成小时": 12
+    },
+    "expect": {
+      "verdict": "判定成立",
+      "check": "证据齐备性",
+      "detail": {
+        "路径": "24小时内入出院",
+        "缺失文书": []
+      }
+    },
+    "negative": false,
+    "is_negative": false,
+    "sample_type": "positive",
+    "basis": {
+      "source_file": "domain/corpus/records/mr_writing_spec_2010_病历书写基本规范.html",
+      "source_doc_no": "卫医政发〔2010〕11号",
+      "source_anchor": "第三章 第十六条（住院病历内容清单）",
+      "source_excerpt": "住院病历内容包括住院病案首页、入院记录、病程记录、手术同意书、麻醉同意书、输血治疗知情同意书、特殊检查(特殊治疗)同意书、病危(重)通知书、医嘱单、辅助检查报告单、体温单、医学影像检查资料、病理资料等。",
+      "input_origin": "rule_clause_derived",
+      "source_sha256": "652df8d0c24c7e45865dc87f643f9d6e66a41657272a6ac6b1a5f686fac8dc04",
+      "rule_source_file": "domain/corpus/records/mr_writing_spec_2010_病历书写基本规范.html",
+      "rule_doc_no": "卫医政发〔2010〕11号",
+      "rule_anchor": "第三章 第十七条（入院记录与 24 小时内入出院记录的 24 小时时限）",
+      "rule_excerpt": "入院记录、再次或多次入院记录应当于患者入院后24小时内完成；24小时内入出院记录应当于患者出院后24小时内完成"
+    },
+    "source_file": "domain/corpus/records/mr_writing_spec_2010_病历书写基本规范.html",
+    "source_doc_no": "卫医政发〔2010〕11号",
+    "source_anchor": "第三章 第十六条（住院病历内容清单）"
+  },
+  {
+    "case_id": "f5-short-stay-late",
+    "family": "evidence_completeness",
+    "title": "24 小时内入出院路径，出院后 30 小时才完成记录 → 超过 24 小时时限，应拒收",
+    "input": {
+      "路径": "24小时内入出院",
+      "文书清单": [
+        "24小时内入出院记录",
+        "病程记录",
+        "医嘱单",
+        "辅助检查报告单"
+      ],
+      "出院记录完成小时": 30
+    },
+    "expect": {
+      "verdict": "拒绝",
+      "check": "文书时效",
+      "detail": {
+        "路径": "24小时内入出院",
+        "完成小时": 30,
+        "时限小时": 24
+      }
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "basis": {
+      "source_file": "domain/corpus/records/mr_writing_spec_2010_病历书写基本规范.html",
+      "source_doc_no": "卫医政发〔2010〕11号",
+      "source_anchor": "第三章 第十六条（住院病历内容清单）",
+      "source_excerpt": "住院病历内容包括住院病案首页、入院记录、病程记录、手术同意书、麻醉同意书、输血治疗知情同意书、特殊检查(特殊治疗)同意书、病危(重)通知书、医嘱单、辅助检查报告单、体温单、医学影像检查资料、病理资料等。",
+      "input_origin": "rule_clause_derived",
+      "source_sha256": "652df8d0c24c7e45865dc87f643f9d6e66a41657272a6ac6b1a5f686fac8dc04",
+      "rule_source_file": "domain/corpus/records/mr_writing_spec_2010_病历书写基本规范.html",
+      "rule_doc_no": "卫医政发〔2010〕11号",
+      "rule_anchor": "第三章 第十七条（入院记录与 24 小时内入出院记录的 24 小时时限）",
+      "rule_excerpt": "入院记录、再次或多次入院记录应当于患者入院后24小时内完成；24小时内入出院记录应当于患者出院后24小时内完成"
+    },
+    "source_file": "domain/corpus/records/mr_writing_spec_2010_病历书写基本规范.html",
+    "source_doc_no": "卫医政发〔2010〕11号",
+    "source_anchor": "第三章 第十六条（住院病历内容清单）"
+  },
+  {
+    "case_id": "f6-rx-003",
+    "family": "medication_evidence",
+    "title": "规范性审核：用法用量表述须清楚，不得用「遵医嘱」含糊字句",
+    "input": {
+      "处方用法用量": "遵医嘱",
+      "药品": "阿莫西林胶囊"
+    },
+    "expect": {
+      "verdict": "拒绝",
+      "check": "规范性审核",
+      "detail": {}
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "corpus_expect": {
+      "拦截": true,
+      "规则": "规范性审核：用法用量表述须清楚，不得用「遵医嘱」含糊字句"
+    },
+    "basis": {
+      "source_file": "domain/cases/prescription_review_cases.json",
+      "source_doc_no": "国卫办医发〔2018〕14号 / 卫生部令第53号",
+      "source_anchor": "cases[rx-003]（依据 审核三层次 §1-2，confidence=official）",
+      "source_excerpt": "{\n      \"case_id\": \"rx-003\",\n      \"input\": {\"处方用法用量\": \"遵医嘱\", \"药品\": \"阿莫西林胶囊\"},\n      \"expect\": {\"拦截\": true, \"规则\": \"规范性审核：用法用量表述须清楚，不得用「遵医嘱」含糊字句\"},\n      \"basis\": \"审核三层次 §1-2\",\n      \"confidence\": \"official\"\n    }",
+      "input_origin": "corpus_case",
+      "source_sha256": "f008be85b62c232e19015deb55dc775db3573c8d8292cb8bb818e21e07e07e2e",
+      "rule_source_file": "domain/rules/处方审核规则体系.md",
+      "rule_doc_no": "国卫办医发〔2018〕14号 / 卫生部令第53号",
+      "rule_anchor": "§1 审核三层次 第 2 条（规范性审核）",
+      "rule_excerpt": "用法用量表述清楚，不得用\"遵医嘱\"\"自用\"含糊字句；儿童处方写实际年龄，婴幼儿写日/月龄或体重；超量使用注明原因或再次签字。"
+    },
+    "source_file": "domain/cases/prescription_review_cases.json",
+    "source_doc_no": "国卫办医发〔2018〕14号 / 卫生部令第53号",
+    "source_anchor": "cases[rx-003]（依据 审核三层次 §1-2，confidence=official）"
+  },
+  {
+    "case_id": "f6-rx-004",
+    "family": "medication_evidence",
+    "title": "适宜性审核第1项：规定必须做皮试的药品，未注明过敏试验及结果判定",
+    "input": {
+      "药品": "青霉素类注射剂",
+      "皮试结果": "未注明"
+    },
+    "expect": {
+      "verdict": "拒绝",
+      "check": "适宜性审核第 1 项",
+      "detail": {}
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "corpus_expect": {
+      "拦截": true,
+      "规则": "适宜性审核第1项：规定必须做皮试的药品，未注明过敏试验及结果判定"
+    },
+    "basis": {
+      "source_file": "domain/cases/prescription_review_cases.json",
+      "source_doc_no": "国卫办医发〔2018〕14号 / 卫生部令第53号",
+      "source_anchor": "cases[rx-004]（依据 适宜性审核七项 §1-3，confidence=official）",
+      "source_excerpt": "{\n      \"case_id\": \"rx-004\",\n      \"input\": {\"药品\": \"青霉素类注射剂\", \"皮试结果\": \"未注明\"},\n      \"expect\": {\"拦截\": true, \"规则\": \"适宜性审核第1项：规定必须做皮试的药品，未注明过敏试验及结果判定\"},\n      \"basis\": \"适宜性审核七项 §1-3\",\n      \"confidence\": \"official\"\n    }",
+      "input_origin": "corpus_case",
+      "source_sha256": "f008be85b62c232e19015deb55dc775db3573c8d8292cb8bb818e21e07e07e2e",
+      "rule_source_file": "domain/rules/处方审核规则体系.md",
+      "rule_doc_no": "国卫办医发〔2018〕14号",
+      "rule_anchor": "§1 审核三层次 第 3 条（适宜性审核七项 第 1 项）",
+      "rule_excerpt": "规定必须做皮试的药品，是否注明过敏试验及结果判定；"
+    },
+    "source_file": "domain/cases/prescription_review_cases.json",
+    "source_doc_no": "国卫办医发〔2018〕14号 / 卫生部令第53号",
+    "source_anchor": "cases[rx-004]（依据 适宜性审核七项 §1-3，confidence=official）"
+  },
+  {
+    "case_id": "f6-rx-008",
+    "family": "medication_evidence",
+    "title": "适宜性审核第2项：处方用药与临床诊断的相符性存疑须人工复核（硝酸甘油适应症为心绞痛，若以降压为目的属不相符）",
+    "input": {
+      "临床诊断": "高血压",
+      "处方药品": "硝酸甘油片含服（用于降压）",
+      "年龄": 65,
+      "医师权限": "普通处方权"
+    },
+    "expect": {
+      "verdict": "需人工复核",
+      "check": "适宜性审核第 2 项",
+      "detail": {}
+    },
+    "negative": true,
+    "is_negative": true,
+    "sample_type": "negative",
+    "corpus_expect": {
+      "拦截": true,
+      "规则": "适宜性审核第2项：处方用药与临床诊断的相符性存疑须人工复核（硝酸甘油适应症为心绞痛，若以降压为目的属不相符）"
+    },
+    "basis": {
+      "source_file": "domain/cases/prescription_review_cases.json",
+      "source_doc_no": "国卫办医发〔2018〕14号 / 卫生部令第53号",
+      "source_anchor": "cases[rx-008]（依据 适宜性审核七项 §1-3；此案例演示「系统筛出转人工」流程，confidence=regional）",
+      "source_excerpt": "{\n      \"case_id\": \"rx-008\",\n      \"input\": {\"临床诊断\": \"高血压\", \"处方药品\": \"硝酸甘油片含服（用于降压）\", \"年龄\": 65, \"医师权限\": \"普通处方权\"},\n      \"expect\": {\"拦截\": true, \"规则\": \"适宜性审核第2项：处方用药与临床诊断的相符性存疑须人工复核（硝酸甘油适应症为心绞痛，若以降压为目的属不相符）\"},\n      \"basis\": \"适宜性审核七项 §1-3；此案例演示「系统筛出转人工」流程\",\n      \"confidence\": \"regional\",\n      \"备注\": \"硝酸甘油实际临床亦用于控制性降压，属临床判断场景，演示适宜性审核须人工复核的设计\"\n    }",
+      "input_origin": "corpus_case",
+      "source_sha256": "f008be85b62c232e19015deb55dc775db3573c8d8292cb8bb818e21e07e07e2e",
+      "rule_source_file": "domain/rules/处方审核规则体系.md",
+      "rule_doc_no": "国卫办医发〔2018〕14号",
+      "rule_anchor": "§1 审核三层次 第 3 条（适宜性审核七项 第 2 项）与 §5 引擎化要点",
+      "rule_excerpt": "临床规则（适应症相符、相互作用）需知识库 + 人工复核；"
+    },
+    "source_file": "domain/cases/prescription_review_cases.json",
+    "source_doc_no": "国卫办医发〔2018〕14号 / 卫生部令第53号",
+    "source_anchor": "cases[rx-008]（依据 适宜性审核七项 §1-3；此案例演示「系统筛出转人工」流程，confidence=regional）"
+  }
+]

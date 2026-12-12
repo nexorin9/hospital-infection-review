@@ -1,0 +1,40 @@
+{
+  "case_id": "f3-qc-008",
+  "family": "report_field",
+  "title": "分区互斥：{'住院医疗类型': '2（日间手术）', '门诊慢特病诊疗信息': '已填', '住院诊疗信息': '空'}",
+  "input": {
+    "住院医疗类型": "2（日间手术）",
+    "门诊慢特病诊疗信息": "已填",
+    "住院诊疗信息": "空"
+  },
+  "expect": {
+    "verdict": "判定成立",
+    "check": "全部通过",
+    "detail": {
+      "失败项": []
+    }
+  },
+  "negative": false,
+  "is_negative": false,
+  "sample_type": "positive",
+  "corpus_expect": {
+    "通过": true,
+    "校验": "分区互斥",
+    "原因": "日间手术走住院分区；门诊慢特病患者无需填报住院诊疗信息，反之亦然"
+  },
+  "basis": {
+    "source_file": "domain/cases/settlement_qc_cases.json",
+    "source_doc_no": "医保办发〔2021〕34号",
+    "source_anchor": "cases[qc-008]（依据 填报硬规则 §3（门诊慢特病患者无需填报住院诊疗信息，住院患者无需填报门诊慢特病诊疗信息））",
+    "source_excerpt": "{\n      \"case_id\": \"qc-008\",\n      \"input\": {\"住院医疗类型\": \"2（日间手术）\", \"门诊慢特病诊疗信息\": \"已填\", \"住院诊疗信息\": \"空\"},\n      \"expect\": {\"通过\": true, \"校验\": \"分区互斥\", \"原因\": \"日间手术走住院分区；门诊慢特病患者无需填报住院诊疗信息，反之亦然\"},\n      \"basis\": \"填报硬规则 §3（门诊慢特病患者无需填报住院诊疗信息，住院患者无需填报门诊慢特病诊疗信息）\",\n      \"confidence\": \"official\"\n    }",
+    "input_origin": "corpus_case",
+    "source_sha256": "dc94afa7dcfbc30042696ad63c54777de09c828c145423a03536f0db440189f5",
+    "rule_source_file": "domain/dictionaries/医保结算清单字段规范.md",
+    "rule_doc_no": "医保办发〔2021〕34号",
+    "rule_anchor": "§1 数据指标分区 与 §3 填报硬规则 第 3 条",
+    "rule_excerpt": "有则必填，无则空项；所有项目均为必填数据指标。"
+  },
+  "source_file": "domain/cases/settlement_qc_cases.json",
+  "source_doc_no": "医保办发〔2021〕34号",
+  "source_anchor": "cases[qc-008]（依据 填报硬规则 §3（门诊慢特病患者无需填报住院诊疗信息，住院患者无需填报门诊慢特病诊疗信息））"
+}

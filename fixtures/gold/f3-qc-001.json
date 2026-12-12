@@ -1,0 +1,37 @@
+{
+  "case_id": "f3-qc-001",
+  "family": "report_field",
+  "title": "主诊断唯一性：{'出院诊断数': 2, '主要诊断': '空'}",
+  "input": {
+    "出院诊断数": 2,
+    "主要诊断": "空"
+  },
+  "expect": {
+    "verdict": "拒绝",
+    "check": "主诊断唯一性",
+    "detail": {}
+  },
+  "negative": true,
+  "is_negative": true,
+  "sample_type": "negative",
+  "corpus_expect": {
+    "通过": false,
+    "校验": "主诊断唯一性",
+    "原因": "主诊断有且只有一个，否则校验不通过"
+  },
+  "basis": {
+    "source_file": "domain/cases/settlement_qc_cases.json",
+    "source_doc_no": "医保办发〔2021〕34号",
+    "source_anchor": "cases[qc-001]（依据 结算清单质控硬校验 §4（宁德 DIP 质控通知，通用条目））",
+    "source_excerpt": "{\n      \"case_id\": \"qc-001\",\n      \"input\": {\"出院诊断数\": 2, \"主要诊断\": \"空\"},\n      \"expect\": {\"通过\": false, \"校验\": \"主诊断唯一性\", \"原因\": \"主诊断有且只有一个，否则校验不通过\"},\n      \"basis\": \"结算清单质控硬校验 §4（宁德 DIP 质控通知，通用条目）\",\n      \"confidence\": \"official\"\n    }",
+    "input_origin": "corpus_case",
+    "source_sha256": "dc94afa7dcfbc30042696ad63c54777de09c828c145423a03536f0db440189f5",
+    "rule_source_file": "domain/dictionaries/医保结算清单字段规范.md",
+    "rule_doc_no": "医保办发〔2021〕34号",
+    "rule_anchor": "§3 填报硬规则 第 4 条（质控硬校验）",
+    "rule_excerpt": "主诊断有且只有一个，否则校验不通过；手术操作不为空时主手术操作有且只有一个；离院方式为 2 或 3 时拟接收机构名称、代码必有值。"
+  },
+  "source_file": "domain/cases/settlement_qc_cases.json",
+  "source_doc_no": "医保办发〔2021〕34号",
+  "source_anchor": "cases[qc-001]（依据 结算清单质控硬校验 §4（宁德 DIP 质控通知，通用条目））"
+}

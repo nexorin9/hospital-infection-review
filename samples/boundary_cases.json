@@ -1,0 +1,124 @@
+{
+  "generated_by": "scripts/build_data_ladder.py",
+  "cases": [
+    {
+      "case_ref": "BND-001",
+      "kind": "同住院号两次住院",
+      "manifest": {
+        "encounter_ref": "<ENC_A>",
+        "inpatient_no": "<INPATIENT_A>"
+      },
+      "lis": {
+        "results": [
+          {
+            "encounter_id": "<ENC_A>"
+          },
+          {
+            "encounter_id": "<ENC_B>",
+            "inpatient_no": "<INPATIENT_A>"
+          }
+        ]
+      }
+    },
+    {
+      "case_ref": "BND-002",
+      "kind": "姓名相同不同住院号",
+      "manifest": {
+        "name": "<PATIENT_REF>",
+        "encounter_ref": "<ENC_C>"
+      },
+      "lis": {
+        "results": [
+          {
+            "encounter_id": "<ENC_D>",
+            "name": "<PATIENT_REF>"
+          }
+        ]
+      }
+    },
+    {
+      "case_ref": "BND-003",
+      "kind": "病原体别名",
+      "manifest": {
+        "encounter_ref": "<ENC_E>"
+      },
+      "lis": {
+        "results": [
+          {
+            "organism": "MRSA",
+            "specimen_date": "2026-01-01",
+            "specimen_no": "<S1>"
+          },
+          {
+            "organism": "金葡菌",
+            "specimen_date": "2026-01-05",
+            "specimen_no": "<S2>"
+          }
+        ]
+      }
+    },
+    {
+      "case_ref": "BND-004",
+      "kind": "标本部位与感染部位不符",
+      "manifest": {
+        "encounter_ref": "<ENC_F>"
+      },
+      "lis": {
+        "results": [
+          {
+            "specimen_site": "尿液"
+          }
+        ]
+      },
+      "emr": {
+        "documents": [
+          {
+            "body_text": "切口红肿渗液"
+          }
+        ]
+      }
+    },
+    {
+      "case_ref": "WIN-48-EXACT",
+      "kind": "48h 整",
+      "manifest": {
+        "admission_at": "2026-01-01T08:00:00"
+      },
+      "onset_at": "2026-01-03T08:00:00"
+    },
+    {
+      "case_ref": "WIN-47H59",
+      "kind": "47h59min",
+      "manifest": {
+        "admission_at": "2026-01-01T08:00:00"
+      },
+      "onset_at": "2026-01-03T07:59:00"
+    },
+    {
+      "case_ref": "WIN-49H",
+      "kind": "49h",
+      "manifest": {
+        "admission_at": "2026-01-01T08:00:00"
+      },
+      "onset_at": "2026-01-03T09:00:00"
+    },
+    {
+      "case_ref": "WIN-14-13D",
+      "kind": "13 天",
+      "first_date": "2026-01-01",
+      "second_date": "2026-01-14"
+    },
+    {
+      "case_ref": "WIN-14-14D",
+      "kind": "14 天整",
+      "first_date": "2026-01-01",
+      "second_date": "2026-01-15"
+    },
+    {
+      "case_ref": "WIN-14-15D",
+      "kind": "15 天",
+      "first_date": "2026-01-01",
+      "second_date": "2026-01-16"
+    }
+  ]
+}

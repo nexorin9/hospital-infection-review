@@ -1,0 +1,61 @@
+version: "2026.11.1"
+pack_id: ws_t_857_2025
+effective_from: "2025-11-01"
+effective_to: ""
+standard: WS/T 857—2025
+verification_note: 标准原文不在本地 domain/ 资产层；以下条目来自产品规格口径，文号待人工核对原文后补齐
+entries:
+  - id: R-48H
+    statement: 无明确潜伏期者，入院 48 小时以后发生的感染计入医院感染；临界含。早于临界判为非医院感染。
+    params:
+      hours: 48
+      inclusive: true
+      basis_source: spec.md §7
+    basis:
+      doc_no: WS/T 857—2025 判定依据 5.x
+      anchor: 48 h 判定窗
+      verification: spec_derived
+  - id: R-14D
+    statement: 同一患者同一部位 14 天内再次发生感染按同一次感染事件合并，不重复上报；超过 14 天按独立事件。
+    params:
+      days: 14
+      inclusive: true
+      basis_source: spec.md §8
+    basis:
+      doc_no: WS/T 857—2025
+      anchor: 14 d 重复感染时间窗
+      verification: spec_derived
+  - id: R-SITE-CLASS
+    statement: 感染部位映射到附录 A 分类枚举；命中多条取最具体，并记录次选。
+    params:
+      basis_source: spec.md §12
+    basis:
+      doc_no: WS/T 857—2025 附录 A
+      anchor: 感染部位分类映射
+      verification: spec_derived
+  - id: R-EXCLUSION
+    statement: 感染灶首现日期早于入院 48 小时临界，或证据引用缺失时，不给出医院感染结论。
+    params:
+      basis_source: spec.md §7
+    basis:
+      doc_no: WS/T 857—2025 判定原则 4.x
+      anchor: 排除依据
+      verification: spec_derived
+site_categories:
+  - code: 手术切口
+    label: 手术部位感染
+    keywords: [切口, 红肿, 渗液, 缝针]
+  - code: 泌尿道
+    label: 泌尿系统感染
+    keywords: [泌尿道, 尿路, 尿频, 尿痛]
+  - code: 呼吸道
+    label: 下呼吸道感染
+    keywords: [咳嗽, 咳痰, 肺部, 痰液]
+  - code: 血流
+    label: 血流感染
+    keywords: [寒战, 高热, 菌血症, 血流]
+  - code: 中枢神经系统
+    label: 中枢神经系统感染
+    keywords: [脑脊液, 脑膜]
+risk_factor_options: [有, 无, 待人工确认]
+relation_options: [原发疾病并发症, 独立感染, 待人工判定]

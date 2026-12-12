@@ -1,0 +1,13 @@
+{
+  "source": "OR",
+  "endpoint": "GET {or_base_url}/api/v1/operations/<OPERATION_REF>/record",
+  "record": {
+    "operation_no": "<OPERATION_REF>",
+    "operation_date": "2025-03-08 14:00",
+    "incision_type": "Ⅱ类切口",
+    "endoscope_used": true,
+    "asa_score": 3,
+    "surgeon_code": "<SURGEON_CODE>",
+    "operation_name": "腹腔镜阑尾切除术+结肠癌根治术"
+  }
+}

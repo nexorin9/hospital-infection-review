@@ -1,0 +1,41 @@
+{
+  "case_id": "f5-short-stay-complete",
+  "family": "evidence_completeness",
+  "title": "24 小时内入出院路径，24 小时入出院记录 12 小时内完成 → 可进入判定",
+  "input": {
+    "路径": "24小时内入出院",
+    "文书清单": [
+      "24小时内入出院记录",
+      "病程记录",
+      "医嘱单",
+      "辅助检查报告单"
+    ],
+    "出院记录完成小时": 12
+  },
+  "expect": {
+    "verdict": "判定成立",
+    "check": "证据齐备性",
+    "detail": {
+      "路径": "24小时内入出院",
+      "缺失文书": []
+    }
+  },
+  "negative": false,
+  "is_negative": false,
+  "sample_type": "positive",
+  "basis": {
+    "source_file": "domain/corpus/records/mr_writing_spec_2010_病历书写基本规范.html",
+    "source_doc_no": "卫医政发〔2010〕11号",
+    "source_anchor": "第三章 第十六条（住院病历内容清单）",
+    "source_excerpt": "住院病历内容包括住院病案首页、入院记录、病程记录、手术同意书、麻醉同意书、输血治疗知情同意书、特殊检查(特殊治疗)同意书、病危(重)通知书、医嘱单、辅助检查报告单、体温单、医学影像检查资料、病理资料等。",
+    "input_origin": "rule_clause_derived",
+    "source_sha256": "652df8d0c24c7e45865dc87f643f9d6e66a41657272a6ac6b1a5f686fac8dc04",
+    "rule_source_file": "domain/corpus/records/mr_writing_spec_2010_病历书写基本规范.html",
+    "rule_doc_no": "卫医政发〔2010〕11号",
+    "rule_anchor": "第三章 第十七条（入院记录与 24 小时内入出院记录的 24 小时时限）",
+    "rule_excerpt": "入院记录、再次或多次入院记录应当于患者入院后24小时内完成；24小时内入出院记录应当于患者出院后24小时内完成"
+  },
+  "source_file": "domain/corpus/records/mr_writing_spec_2010_病历书写基本规范.html",
+  "source_doc_no": "卫医政发〔2010〕11号",
+  "source_anchor": "第三章 第十六条（住院病历内容清单）"
+}

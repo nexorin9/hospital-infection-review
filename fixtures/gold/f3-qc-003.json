@@ -1,0 +1,40 @@
+{
+  "case_id": "f3-qc-003",
+  "family": "report_field",
+  "title": "离院方式联动：{'主要诊断': '急性阑尾炎', '主要手术操作': '腹腔镜下阑尾切除术', '离院方式': '2', '拟接收机构名称': '空', '拟接收机构代码': '空'}",
+  "input": {
+    "主要诊断": "急性阑尾炎",
+    "主要手术操作": "腹腔镜下阑尾切除术",
+    "离院方式": "2",
+    "拟接收机构名称": "空",
+    "拟接收机构代码": "空"
+  },
+  "expect": {
+    "verdict": "拒绝",
+    "check": "离院方式联动",
+    "detail": {}
+  },
+  "negative": true,
+  "is_negative": true,
+  "sample_type": "negative",
+  "corpus_expect": {
+    "通过": false,
+    "校验": "离院方式联动",
+    "原因": "离院方式为 2（转院）时拟接收机构名称与代码必有值"
+  },
+  "basis": {
+    "source_file": "domain/cases/settlement_qc_cases.json",
+    "source_doc_no": "医保办发〔2021〕34号",
+    "source_anchor": "cases[qc-003]（依据 结算清单质控硬校验 §4）",
+    "source_excerpt": "{\n      \"case_id\": \"qc-003\",\n      \"input\": {\"主要诊断\": \"急性阑尾炎\", \"主要手术操作\": \"腹腔镜下阑尾切除术\", \"离院方式\": \"2\", \"拟接收机构名称\": \"空\", \"拟接收机构代码\": \"空\"},\n      \"expect\": {\"通过\": false, \"校验\": \"离院方式联动\", \"原因\": \"离院方式为 2（转院）时拟接收机构名称与代码必有值\"},\n      \"basis\": \"结算清单质控硬校验 §4\",\n      \"confidence\": \"official\"\n    }",
+    "input_origin": "corpus_case",
+    "source_sha256": "dc94afa7dcfbc30042696ad63c54777de09c828c145423a03536f0db440189f5",
+    "rule_source_file": "domain/dictionaries/医保结算清单字段规范.md",
+    "rule_doc_no": "医保办发〔2021〕34号",
+    "rule_anchor": "§2 住院诊疗信息关键字段（离院方式）",
+    "rule_excerpt": "离院方式（2/3 时须填拟接收机构名称与代码）。"
+  },
+  "source_file": "domain/cases/settlement_qc_cases.json",
+  "source_doc_no": "医保办发〔2021〕34号",
+  "source_anchor": "cases[qc-003]（依据 结算清单质控硬校验 §4）"
+}

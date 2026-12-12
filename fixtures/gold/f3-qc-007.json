@@ -1,0 +1,37 @@
+{
+  "case_id": "f3-qc-007",
+  "family": "report_field",
+  "title": "诊断与性别匹配：{'患者性别': '男', '诊断': '子宫肌瘤'}",
+  "input": {
+    "患者性别": "男",
+    "诊断": "子宫肌瘤"
+  },
+  "expect": {
+    "verdict": "拒绝",
+    "check": "诊断与性别匹配",
+    "detail": {}
+  },
+  "negative": true,
+  "is_negative": true,
+  "sample_type": "negative",
+  "corpus_expect": {
+    "通过": false,
+    "校验": "诊断与性别匹配",
+    "原因": "生殖系统诊断按性别分流，男性出现女性专属诊断不符"
+  },
+  "basis": {
+    "source_file": "domain/cases/settlement_qc_cases.json",
+    "source_doc_no": "医保办发〔2021〕34号",
+    "source_anchor": "cases[qc-007]（依据 CHS-DRG MDC 性别分流规则 + 编码业务校验三层 §5-3）",
+    "source_excerpt": "{\n      \"case_id\": \"qc-007\",\n      \"input\": {\"患者性别\": \"男\", \"诊断\": \"子宫肌瘤\"},\n      \"expect\": {\"通过\": false, \"校验\": \"诊断与性别匹配\", \"原因\": \"生殖系统诊断按性别分流，男性出现女性专属诊断不符\"},\n      \"basis\": \"CHS-DRG MDC 性别分流规则 + 编码业务校验三层 §5-3\",\n      \"confidence\": \"official\"\n    }",
+    "input_origin": "corpus_case",
+    "source_sha256": "dc94afa7dcfbc30042696ad63c54777de09c828c145423a03536f0db440189f5",
+    "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+    "rule_doc_no": "医保办发〔2019〕36号",
+    "rule_anchor": "§3 26 个 MDC 全表 表下注",
+    "rule_excerpt": "注意：生殖系统诊断按性别差异分入 MDCN 或 MDCM。"
+  },
+  "source_file": "domain/cases/settlement_qc_cases.json",
+  "source_doc_no": "医保办发〔2021〕34号",
+  "source_anchor": "cases[qc-007]（依据 CHS-DRG MDC 性别分流规则 + 编码业务校验三层 §5-3）"
+}

@@ -1,0 +1,41 @@
+version: "2026.11.1"
+pack_id: field_mapping
+effective_from: "2026-11-01"
+effective_to: ""
+entries:
+  - id: M-JUDGE-CARD
+    statement: 证据包 → 判定说明卡逐字段映射，缺字段定位到证据包键。
+    params:
+      basis_source: spec.md §4
+    basis:
+      doc_no: 产品规格
+      anchor: 判定说明卡
+      verification: spec_derived
+mappings:
+  - target: 判定说明卡.病例号
+    evidence_key: manifest.case_ref
+    source_system: 清单
+  - target: 判定说明卡.感染灶部位
+    evidence_key: rules.infection_site
+    source_system: 规则层
+  - target: 判定说明卡.感染日期
+    evidence_key: rules.onset_date
+    source_system: 电子病历 EMR
+  - target: 报告卡.住院号
+    evidence_key: manifest.encounter_ref
+    source_system: 住院 HIS / 电子病历 EMR
+  - target: 报告卡.病原体
+    evidence_key: lis.results[0].organism
+    source_system: 检验系统 LIS
+  - target: 监测登记表.病原体
+    evidence_key: lis.results[0].organism
+    source_system: 检验系统 LIS
+  - target: 监测登记表.送检日期
+    evidence_key: lis.results[0].specimen_date
+    source_system: 检验系统 LIS
+  - target: 监测登记表.切口类型
+    evidence_key: or.record.incision_type
+    source_system: 手麻系统 OR
+  - target: 上报报文.药敏结果
+    evidence_key: lis.results[0].antibiotic_susceptibility
+    source_system: 检验系统 LIS

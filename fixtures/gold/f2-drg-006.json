@@ -1,0 +1,42 @@
+{
+  "case_id": "f2-drg-006",
+  "family": "drg_pregroup",
+  "title": "HIV 感染伴发热 → MDCY（先期分组）",
+  "input": {
+    "主诊断": "HIV 感染伴发热",
+    "主要操作": null
+  },
+  "expect": {
+    "verdict": "判定成立",
+    "check": "先期分组与感染相关判定",
+    "detail": {
+      "先期分组": "hiv_diagnosis",
+      "先期MDC": "MDCY",
+      "治疗方式": "先期分组（不适用外科/内科分流）",
+      "感染相关": true
+    }
+  },
+  "negative": false,
+  "is_negative": false,
+  "sample_type": "positive",
+  "corpus_expect": {
+    "MDC": "MDCY",
+    "类型": "先期分组",
+    "理由": "主要诊断或其他诊断为 HIV 先期分组"
+  },
+  "basis": {
+    "source_file": "domain/cases/drg_mdc_cases.json",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "cases[drg-006]（依据 先期分组：HIV → MDCY）",
+    "source_excerpt": "{\n      \"case_id\": \"drg-006\",\n      \"input\": {\"主诊断\": \"HIV 感染伴发热\", \"主要操作\": null},\n      \"expect\": {\"MDC\": \"MDCY\", \"类型\": \"先期分组\", \"理由\": \"主要诊断或其他诊断为 HIV 先期分组\"},\n      \"basis\": \"先期分组：HIV → MDCY\",\n      \"confidence\": \"official\"\n    }",
+    "input_origin": "corpus_case",
+    "source_sha256": "61312a441ee6265f1ab16ecf325aacd95ce82ab8fba5d0105993447eb5c291d6",
+    "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+    "rule_doc_no": "医保办发〔2019〕36号",
+    "rule_anchor": "§2 先期分组（Pre-MDC）",
+    "rule_excerpt": "- 主要诊断或其他诊断为 HIV → MDCY"
+  },
+  "source_file": "domain/cases/drg_mdc_cases.json",
+  "source_doc_no": "医保办发〔2019〕36号",
+  "source_anchor": "cases[drg-006]（依据 先期分组：HIV → MDCY）"
+}

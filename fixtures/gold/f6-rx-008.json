@@ -1,0 +1,38 @@
+{
+  "case_id": "f6-rx-008",
+  "family": "medication_evidence",
+  "title": "适宜性审核第2项：处方用药与临床诊断的相符性存疑须人工复核（硝酸甘油适应症为心绞痛，若以降压为目的属不相符）",
+  "input": {
+    "临床诊断": "高血压",
+    "处方药品": "硝酸甘油片含服（用于降压）",
+    "年龄": 65,
+    "医师权限": "普通处方权"
+  },
+  "expect": {
+    "verdict": "需人工复核",
+    "check": "适宜性审核第 2 项",
+    "detail": {}
+  },
+  "negative": true,
+  "is_negative": true,
+  "sample_type": "negative",
+  "corpus_expect": {
+    "拦截": true,
+    "规则": "适宜性审核第2项：处方用药与临床诊断的相符性存疑须人工复核（硝酸甘油适应症为心绞痛，若以降压为目的属不相符）"
+  },
+  "basis": {
+    "source_file": "domain/cases/prescription_review_cases.json",
+    "source_doc_no": "国卫办医发〔2018〕14号 / 卫生部令第53号",
+    "source_anchor": "cases[rx-008]（依据 适宜性审核七项 §1-3；此案例演示「系统筛出转人工」流程，confidence=regional）",
+    "source_excerpt": "{\n      \"case_id\": \"rx-008\",\n      \"input\": {\"临床诊断\": \"高血压\", \"处方药品\": \"硝酸甘油片含服（用于降压）\", \"年龄\": 65, \"医师权限\": \"普通处方权\"},\n      \"expect\": {\"拦截\": true, \"规则\": \"适宜性审核第2项：处方用药与临床诊断的相符性存疑须人工复核（硝酸甘油适应症为心绞痛，若以降压为目的属不相符）\"},\n      \"basis\": \"适宜性审核七项 §1-3；此案例演示「系统筛出转人工」流程\",\n      \"confidence\": \"regional\",\n      \"备注\": \"硝酸甘油实际临床亦用于控制性降压，属临床判断场景，演示适宜性审核须人工复核的设计\"\n    }",
+    "input_origin": "corpus_case",
+    "source_sha256": "f008be85b62c232e19015deb55dc775db3573c8d8292cb8bb818e21e07e07e2e",
+    "rule_source_file": "domain/rules/处方审核规则体系.md",
+    "rule_doc_no": "国卫办医发〔2018〕14号",
+    "rule_anchor": "§1 审核三层次 第 3 条（适宜性审核七项 第 2 项）与 §5 引擎化要点",
+    "rule_excerpt": "临床规则（适应症相符、相互作用）需知识库 + 人工复核；"
+  },
+  "source_file": "domain/cases/prescription_review_cases.json",
+  "source_doc_no": "国卫办医发〔2018〕14号 / 卫生部令第53号",
+  "source_anchor": "cases[rx-008]（依据 适宜性审核七项 §1-3；此案例演示「系统筛出转人工」流程，confidence=regional）"
+}

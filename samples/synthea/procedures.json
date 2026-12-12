@@ -1,0 +1,1213 @@
+[
+  {
+    "id": "synthetic-procedure-0003",
+    "patient_id": "synthetic-patient-0002",
+    "encounter_id": "synthetic-encounter-0003",
+    "description": "Surgical procedure",
+    "date": "2025-01-04T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0006",
+    "patient_id": "synthetic-patient-0003",
+    "encounter_id": "synthetic-encounter-0006",
+    "description": "Surgical procedure",
+    "date": "2025-01-07T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0009",
+    "patient_id": "synthetic-patient-0005",
+    "encounter_id": "synthetic-encounter-0009",
+    "description": "Surgical procedure",
+    "date": "2025-01-10T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0012",
+    "patient_id": "synthetic-patient-0006",
+    "encounter_id": "synthetic-encounter-0012",
+    "description": "Surgical procedure",
+    "date": "2025-01-13T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0015",
+    "patient_id": "synthetic-patient-0008",
+    "encounter_id": "synthetic-encounter-0015",
+    "description": "Surgical procedure",
+    "date": "2025-01-16T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0018",
+    "patient_id": "synthetic-patient-0009",
+    "encounter_id": "synthetic-encounter-0018",
+    "description": "Surgical procedure",
+    "date": "2025-01-19T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0021",
+    "patient_id": "synthetic-patient-0011",
+    "encounter_id": "synthetic-encounter-0021",
+    "description": "Surgical procedure",
+    "date": "2025-01-22T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0024",
+    "patient_id": "synthetic-patient-0012",
+    "encounter_id": "synthetic-encounter-0024",
+    "description": "Surgical procedure",
+    "date": "2025-01-25T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0027",
+    "patient_id": "synthetic-patient-0014",
+    "encounter_id": "synthetic-encounter-0027",
+    "description": "Surgical procedure",
+    "date": "2025-01-28T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0030",
+    "patient_id": "synthetic-patient-0015",
+    "encounter_id": "synthetic-encounter-0030",
+    "description": "Surgical procedure",
+    "date": "2025-01-31T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0033",
+    "patient_id": "synthetic-patient-0017",
+    "encounter_id": "synthetic-encounter-0033",
+    "description": "Surgical procedure",
+    "date": "2025-02-03T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0036",
+    "patient_id": "synthetic-patient-0018",
+    "encounter_id": "synthetic-encounter-0036",
+    "description": "Surgical procedure",
+    "date": "2025-02-06T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0039",
+    "patient_id": "synthetic-patient-0020",
+    "encounter_id": "synthetic-encounter-0039",
+    "description": "Surgical procedure",
+    "date": "2025-02-09T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0042",
+    "patient_id": "synthetic-patient-0021",
+    "encounter_id": "synthetic-encounter-0042",
+    "description": "Surgical procedure",
+    "date": "2025-02-12T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0045",
+    "patient_id": "synthetic-patient-0023",
+    "encounter_id": "synthetic-encounter-0045",
+    "description": "Surgical procedure",
+    "date": "2025-02-15T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0048",
+    "patient_id": "synthetic-patient-0024",
+    "encounter_id": "synthetic-encounter-0048",
+    "description": "Surgical procedure",
+    "date": "2025-02-18T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0051",
+    "patient_id": "synthetic-patient-0026",
+    "encounter_id": "synthetic-encounter-0051",
+    "description": "Surgical procedure",
+    "date": "2025-02-21T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0054",
+    "patient_id": "synthetic-patient-0027",
+    "encounter_id": "synthetic-encounter-0054",
+    "description": "Surgical procedure",
+    "date": "2025-02-24T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0057",
+    "patient_id": "synthetic-patient-0029",
+    "encounter_id": "synthetic-encounter-0057",
+    "description": "Surgical procedure",
+    "date": "2025-02-27T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0060",
+    "patient_id": "synthetic-patient-0030",
+    "encounter_id": "synthetic-encounter-0060",
+    "description": "Surgical procedure",
+    "date": "2025-03-02T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0063",
+    "patient_id": "synthetic-patient-0032",
+    "encounter_id": "synthetic-encounter-0063",
+    "description": "Surgical procedure",
+    "date": "2025-03-05T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0066",
+    "patient_id": "synthetic-patient-0033",
+    "encounter_id": "synthetic-encounter-0066",
+    "description": "Surgical procedure",
+    "date": "2025-03-08T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0069",
+    "patient_id": "synthetic-patient-0035",
+    "encounter_id": "synthetic-encounter-0069",
+    "description": "Surgical procedure",
+    "date": "2025-03-11T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0072",
+    "patient_id": "synthetic-patient-0036",
+    "encounter_id": "synthetic-encounter-0072",
+    "description": "Surgical procedure",
+    "date": "2025-03-14T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0075",
+    "patient_id": "synthetic-patient-0038",
+    "encounter_id": "synthetic-encounter-0075",
+    "description": "Surgical procedure",
+    "date": "2025-03-17T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0078",
+    "patient_id": "synthetic-patient-0039",
+    "encounter_id": "synthetic-encounter-0078",
+    "description": "Surgical procedure",
+    "date": "2025-03-20T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0081",
+    "patient_id": "synthetic-patient-0041",
+    "encounter_id": "synthetic-encounter-0081",
+    "description": "Surgical procedure",
+    "date": "2025-03-23T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0084",
+    "patient_id": "synthetic-patient-0042",
+    "encounter_id": "synthetic-encounter-0084",
+    "description": "Surgical procedure",
+    "date": "2025-03-26T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0087",
+    "patient_id": "synthetic-patient-0044",
+    "encounter_id": "synthetic-encounter-0087",
+    "description": "Surgical procedure",
+    "date": "2025-03-29T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0090",
+    "patient_id": "synthetic-patient-0045",
+    "encounter_id": "synthetic-encounter-0090",
+    "description": "Surgical procedure",
+    "date": "2025-04-01T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0093",
+    "patient_id": "synthetic-patient-0047",
+    "encounter_id": "synthetic-encounter-0093",
+    "description": "Surgical procedure",
+    "date": "2025-04-04T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0096",
+    "patient_id": "synthetic-patient-0048",
+    "encounter_id": "synthetic-encounter-0096",
+    "description": "Surgical procedure",
+    "date": "2025-04-07T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0099",
+    "patient_id": "synthetic-patient-0050",
+    "encounter_id": "synthetic-encounter-0099",
+    "description": "Surgical procedure",
+    "date": "2025-04-10T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0102",
+    "patient_id": "synthetic-patient-0051",
+    "encounter_id": "synthetic-encounter-0102",
+    "description": "Surgical procedure",
+    "date": "2025-04-13T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0105",
+    "patient_id": "synthetic-patient-0053",
+    "encounter_id": "synthetic-encounter-0105",
+    "description": "Surgical procedure",
+    "date": "2025-04-16T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0108",
+    "patient_id": "synthetic-patient-0054",
+    "encounter_id": "synthetic-encounter-0108",
+    "description": "Surgical procedure",
+    "date": "2025-04-19T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0111",
+    "patient_id": "synthetic-patient-0056",
+    "encounter_id": "synthetic-encounter-0111",
+    "description": "Surgical procedure",
+    "date": "2025-04-22T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0114",
+    "patient_id": "synthetic-patient-0057",
+    "encounter_id": "synthetic-encounter-0114",
+    "description": "Surgical procedure",
+    "date": "2025-04-25T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0117",
+    "patient_id": "synthetic-patient-0059",
+    "encounter_id": "synthetic-encounter-0117",
+    "description": "Surgical procedure",
+    "date": "2025-04-28T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0120",
+    "patient_id": "synthetic-patient-0060",
+    "encounter_id": "synthetic-encounter-0120",
+    "description": "Surgical procedure",
+    "date": "2025-05-01T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0123",
+    "patient_id": "synthetic-patient-0062",
+    "encounter_id": "synthetic-encounter-0123",
+    "description": "Surgical procedure",
+    "date": "2025-05-04T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0126",
+    "patient_id": "synthetic-patient-0063",
+    "encounter_id": "synthetic-encounter-0126",
+    "description": "Surgical procedure",
+    "date": "2025-05-07T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0129",
+    "patient_id": "synthetic-patient-0065",
+    "encounter_id": "synthetic-encounter-0129",
+    "description": "Surgical procedure",
+    "date": "2025-05-10T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0132",
+    "patient_id": "synthetic-patient-0066",
+    "encounter_id": "synthetic-encounter-0132",
+    "description": "Surgical procedure",
+    "date": "2025-05-13T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0135",
+    "patient_id": "synthetic-patient-0068",
+    "encounter_id": "synthetic-encounter-0135",
+    "description": "Surgical procedure",
+    "date": "2025-05-16T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0138",
+    "patient_id": "synthetic-patient-0069",
+    "encounter_id": "synthetic-encounter-0138",
+    "description": "Surgical procedure",
+    "date": "2025-05-19T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0141",
+    "patient_id": "synthetic-patient-0071",
+    "encounter_id": "synthetic-encounter-0141",
+    "description": "Surgical procedure",
+    "date": "2025-05-22T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0144",
+    "patient_id": "synthetic-patient-0072",
+    "encounter_id": "synthetic-encounter-0144",
+    "description": "Surgical procedure",
+    "date": "2025-05-25T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0147",
+    "patient_id": "synthetic-patient-0074",
+    "encounter_id": "synthetic-encounter-0147",
+    "description": "Surgical procedure",
+    "date": "2025-05-28T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0150",
+    "patient_id": "synthetic-patient-0075",
+    "encounter_id": "synthetic-encounter-0150",
+    "description": "Surgical procedure",
+    "date": "2025-05-31T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0153",
+    "patient_id": "synthetic-patient-0077",
+    "encounter_id": "synthetic-encounter-0153",
+    "description": "Surgical procedure",
+    "date": "2025-06-03T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0156",
+    "patient_id": "synthetic-patient-0078",
+    "encounter_id": "synthetic-encounter-0156",
+    "description": "Surgical procedure",
+    "date": "2025-06-06T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0159",
+    "patient_id": "synthetic-patient-0080",
+    "encounter_id": "synthetic-encounter-0159",
+    "description": "Surgical procedure",
+    "date": "2025-06-09T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0162",
+    "patient_id": "synthetic-patient-0081",
+    "encounter_id": "synthetic-encounter-0162",
+    "description": "Surgical procedure",
+    "date": "2025-06-12T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0165",
+    "patient_id": "synthetic-patient-0083",
+    "encounter_id": "synthetic-encounter-0165",
+    "description": "Surgical procedure",
+    "date": "2025-06-15T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0168",
+    "patient_id": "synthetic-patient-0084",
+    "encounter_id": "synthetic-encounter-0168",
+    "description": "Surgical procedure",
+    "date": "2025-06-18T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0171",
+    "patient_id": "synthetic-patient-0086",
+    "encounter_id": "synthetic-encounter-0171",
+    "description": "Surgical procedure",
+    "date": "2025-06-21T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0174",
+    "patient_id": "synthetic-patient-0087",
+    "encounter_id": "synthetic-encounter-0174",
+    "description": "Surgical procedure",
+    "date": "2025-06-24T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0177",
+    "patient_id": "synthetic-patient-0089",
+    "encounter_id": "synthetic-encounter-0177",
+    "description": "Surgical procedure",
+    "date": "2025-06-27T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0180",
+    "patient_id": "synthetic-patient-0090",
+    "encounter_id": "synthetic-encounter-0180",
+    "description": "Surgical procedure",
+    "date": "2025-06-30T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0183",
+    "patient_id": "synthetic-patient-0092",
+    "encounter_id": "synthetic-encounter-0183",
+    "description": "Surgical procedure",
+    "date": "2025-07-03T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0186",
+    "patient_id": "synthetic-patient-0093",
+    "encounter_id": "synthetic-encounter-0186",
+    "description": "Surgical procedure",
+    "date": "2025-07-06T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0189",
+    "patient_id": "synthetic-patient-0095",
+    "encounter_id": "synthetic-encounter-0189",
+    "description": "Surgical procedure",
+    "date": "2025-07-09T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0192",
+    "patient_id": "synthetic-patient-0096",
+    "encounter_id": "synthetic-encounter-0192",
+    "description": "Surgical procedure",
+    "date": "2025-07-12T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0195",
+    "patient_id": "synthetic-patient-0098",
+    "encounter_id": "synthetic-encounter-0195",
+    "description": "Surgical procedure",
+    "date": "2025-07-15T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0198",
+    "patient_id": "synthetic-patient-0099",
+    "encounter_id": "synthetic-encounter-0198",
+    "description": "Surgical procedure",
+    "date": "2025-07-18T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0201",
+    "patient_id": "synthetic-patient-0101",
+    "encounter_id": "synthetic-encounter-0201",
+    "description": "Surgical procedure",
+    "date": "2025-07-21T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0204",
+    "patient_id": "synthetic-patient-0102",
+    "encounter_id": "synthetic-encounter-0204",
+    "description": "Surgical procedure",
+    "date": "2025-07-24T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0207",
+    "patient_id": "synthetic-patient-0104",
+    "encounter_id": "synthetic-encounter-0207",
+    "description": "Surgical procedure",
+    "date": "2025-07-27T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0210",
+    "patient_id": "synthetic-patient-0105",
+    "encounter_id": "synthetic-encounter-0210",
+    "description": "Surgical procedure",
+    "date": "2025-07-30T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0213",
+    "patient_id": "synthetic-patient-0107",
+    "encounter_id": "synthetic-encounter-0213",
+    "description": "Surgical procedure",
+    "date": "2025-08-02T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0216",
+    "patient_id": "synthetic-patient-0108",
+    "encounter_id": "synthetic-encounter-0216",
+    "description": "Surgical procedure",
+    "date": "2025-08-05T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0219",
+    "patient_id": "synthetic-patient-0110",
+    "encounter_id": "synthetic-encounter-0219",
+    "description": "Surgical procedure",
+    "date": "2025-08-08T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0222",
+    "patient_id": "synthetic-patient-0111",
+    "encounter_id": "synthetic-encounter-0222",
+    "description": "Surgical procedure",
+    "date": "2025-08-11T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0225",
+    "patient_id": "synthetic-patient-0113",
+    "encounter_id": "synthetic-encounter-0225",
+    "description": "Surgical procedure",
+    "date": "2025-08-14T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0228",
+    "patient_id": "synthetic-patient-0114",
+    "encounter_id": "synthetic-encounter-0228",
+    "description": "Surgical procedure",
+    "date": "2025-08-17T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0231",
+    "patient_id": "synthetic-patient-0116",
+    "encounter_id": "synthetic-encounter-0231",
+    "description": "Surgical procedure",
+    "date": "2025-08-20T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0234",
+    "patient_id": "synthetic-patient-0117",
+    "encounter_id": "synthetic-encounter-0234",
+    "description": "Surgical procedure",
+    "date": "2025-08-23T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0237",
+    "patient_id": "synthetic-patient-0119",
+    "encounter_id": "synthetic-encounter-0237",
+    "description": "Surgical procedure",
+    "date": "2025-08-26T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0240",
+    "patient_id": "synthetic-patient-0120",
+    "encounter_id": "synthetic-encounter-0240",
+    "description": "Surgical procedure",
+    "date": "2025-08-29T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0243",
+    "patient_id": "synthetic-patient-0122",
+    "encounter_id": "synthetic-encounter-0243",
+    "description": "Surgical procedure",
+    "date": "2025-09-01T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0246",
+    "patient_id": "synthetic-patient-0123",
+    "encounter_id": "synthetic-encounter-0246",
+    "description": "Surgical procedure",
+    "date": "2025-09-04T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0249",
+    "patient_id": "synthetic-patient-0125",
+    "encounter_id": "synthetic-encounter-0249",
+    "description": "Surgical procedure",
+    "date": "2025-09-07T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0252",
+    "patient_id": "synthetic-patient-0126",
+    "encounter_id": "synthetic-encounter-0252",
+    "description": "Surgical procedure",
+    "date": "2025-09-10T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0255",
+    "patient_id": "synthetic-patient-0128",
+    "encounter_id": "synthetic-encounter-0255",
+    "description": "Surgical procedure",
+    "date": "2025-09-13T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0258",
+    "patient_id": "synthetic-patient-0129",
+    "encounter_id": "synthetic-encounter-0258",
+    "description": "Surgical procedure",
+    "date": "2025-09-16T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0261",
+    "patient_id": "synthetic-patient-0131",
+    "encounter_id": "synthetic-encounter-0261",
+    "description": "Surgical procedure",
+    "date": "2025-09-19T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0264",
+    "patient_id": "synthetic-patient-0132",
+    "encounter_id": "synthetic-encounter-0264",
+    "description": "Surgical procedure",
+    "date": "2025-09-22T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0267",
+    "patient_id": "synthetic-patient-0134",
+    "encounter_id": "synthetic-encounter-0267",
+    "description": "Surgical procedure",
+    "date": "2025-09-25T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0270",
+    "patient_id": "synthetic-patient-0135",
+    "encounter_id": "synthetic-encounter-0270",
+    "description": "Surgical procedure",
+    "date": "2025-09-28T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0273",
+    "patient_id": "synthetic-patient-0137",
+    "encounter_id": "synthetic-encounter-0273",
+    "description": "Surgical procedure",
+    "date": "2025-10-01T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0276",
+    "patient_id": "synthetic-patient-0138",
+    "encounter_id": "synthetic-encounter-0276",
+    "description": "Surgical procedure",
+    "date": "2025-10-04T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0279",
+    "patient_id": "synthetic-patient-0140",
+    "encounter_id": "synthetic-encounter-0279",
+    "description": "Surgical procedure",
+    "date": "2025-10-07T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0282",
+    "patient_id": "synthetic-patient-0141",
+    "encounter_id": "synthetic-encounter-0282",
+    "description": "Surgical procedure",
+    "date": "2025-10-10T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0285",
+    "patient_id": "synthetic-patient-0143",
+    "encounter_id": "synthetic-encounter-0285",
+    "description": "Surgical procedure",
+    "date": "2025-10-13T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0288",
+    "patient_id": "synthetic-patient-0144",
+    "encounter_id": "synthetic-encounter-0288",
+    "description": "Surgical procedure",
+    "date": "2025-10-16T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0291",
+    "patient_id": "synthetic-patient-0146",
+    "encounter_id": "synthetic-encounter-0291",
+    "description": "Surgical procedure",
+    "date": "2025-10-19T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0294",
+    "patient_id": "synthetic-patient-0147",
+    "encounter_id": "synthetic-encounter-0294",
+    "description": "Surgical procedure",
+    "date": "2025-10-22T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0297",
+    "patient_id": "synthetic-patient-0149",
+    "encounter_id": "synthetic-encounter-0297",
+    "description": "Surgical procedure",
+    "date": "2025-10-25T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0300",
+    "patient_id": "synthetic-patient-0150",
+    "encounter_id": "synthetic-encounter-0300",
+    "description": "Surgical procedure",
+    "date": "2025-01-01T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0303",
+    "patient_id": "synthetic-patient-0152",
+    "encounter_id": "synthetic-encounter-0303",
+    "description": "Surgical procedure",
+    "date": "2025-01-04T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0306",
+    "patient_id": "synthetic-patient-0153",
+    "encounter_id": "synthetic-encounter-0306",
+    "description": "Surgical procedure",
+    "date": "2025-01-07T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0309",
+    "patient_id": "synthetic-patient-0155",
+    "encounter_id": "synthetic-encounter-0309",
+    "description": "Surgical procedure",
+    "date": "2025-01-10T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0312",
+    "patient_id": "synthetic-patient-0156",
+    "encounter_id": "synthetic-encounter-0312",
+    "description": "Surgical procedure",
+    "date": "2025-01-13T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0315",
+    "patient_id": "synthetic-patient-0158",
+    "encounter_id": "synthetic-encounter-0315",
+    "description": "Surgical procedure",
+    "date": "2025-01-16T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0318",
+    "patient_id": "synthetic-patient-0159",
+    "encounter_id": "synthetic-encounter-0318",
+    "description": "Surgical procedure",
+    "date": "2025-01-19T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0321",
+    "patient_id": "synthetic-patient-0161",
+    "encounter_id": "synthetic-encounter-0321",
+    "description": "Surgical procedure",
+    "date": "2025-01-22T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0324",
+    "patient_id": "synthetic-patient-0162",
+    "encounter_id": "synthetic-encounter-0324",
+    "description": "Surgical procedure",
+    "date": "2025-01-25T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0327",
+    "patient_id": "synthetic-patient-0164",
+    "encounter_id": "synthetic-encounter-0327",
+    "description": "Surgical procedure",
+    "date": "2025-01-28T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0330",
+    "patient_id": "synthetic-patient-0165",
+    "encounter_id": "synthetic-encounter-0330",
+    "description": "Surgical procedure",
+    "date": "2025-01-31T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0333",
+    "patient_id": "synthetic-patient-0167",
+    "encounter_id": "synthetic-encounter-0333",
+    "description": "Surgical procedure",
+    "date": "2025-02-03T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0336",
+    "patient_id": "synthetic-patient-0168",
+    "encounter_id": "synthetic-encounter-0336",
+    "description": "Surgical procedure",
+    "date": "2025-02-06T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0339",
+    "patient_id": "synthetic-patient-0170",
+    "encounter_id": "synthetic-encounter-0339",
+    "description": "Surgical procedure",
+    "date": "2025-02-09T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0342",
+    "patient_id": "synthetic-patient-0171",
+    "encounter_id": "synthetic-encounter-0342",
+    "description": "Surgical procedure",
+    "date": "2025-02-12T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0345",
+    "patient_id": "synthetic-patient-0173",
+    "encounter_id": "synthetic-encounter-0345",
+    "description": "Surgical procedure",
+    "date": "2025-02-15T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0348",
+    "patient_id": "synthetic-patient-0174",
+    "encounter_id": "synthetic-encounter-0348",
+    "description": "Surgical procedure",
+    "date": "2025-02-18T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0351",
+    "patient_id": "synthetic-patient-0176",
+    "encounter_id": "synthetic-encounter-0351",
+    "description": "Surgical procedure",
+    "date": "2025-02-21T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0354",
+    "patient_id": "synthetic-patient-0177",
+    "encounter_id": "synthetic-encounter-0354",
+    "description": "Surgical procedure",
+    "date": "2025-02-24T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0357",
+    "patient_id": "synthetic-patient-0179",
+    "encounter_id": "synthetic-encounter-0357",
+    "description": "Surgical procedure",
+    "date": "2025-02-27T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0360",
+    "patient_id": "synthetic-patient-0180",
+    "encounter_id": "synthetic-encounter-0360",
+    "description": "Surgical procedure",
+    "date": "2025-03-02T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0363",
+    "patient_id": "synthetic-patient-0182",
+    "encounter_id": "synthetic-encounter-0363",
+    "description": "Surgical procedure",
+    "date": "2025-03-05T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0366",
+    "patient_id": "synthetic-patient-0183",
+    "encounter_id": "synthetic-encounter-0366",
+    "description": "Surgical procedure",
+    "date": "2025-03-08T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0369",
+    "patient_id": "synthetic-patient-0185",
+    "encounter_id": "synthetic-encounter-0369",
+    "description": "Surgical procedure",
+    "date": "2025-03-11T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0372",
+    "patient_id": "synthetic-patient-0186",
+    "encounter_id": "synthetic-encounter-0372",
+    "description": "Surgical procedure",
+    "date": "2025-03-14T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0375",
+    "patient_id": "synthetic-patient-0188",
+    "encounter_id": "synthetic-encounter-0375",
+    "description": "Surgical procedure",
+    "date": "2025-03-17T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0378",
+    "patient_id": "synthetic-patient-0189",
+    "encounter_id": "synthetic-encounter-0378",
+    "description": "Surgical procedure",
+    "date": "2025-03-20T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0381",
+    "patient_id": "synthetic-patient-0191",
+    "encounter_id": "synthetic-encounter-0381",
+    "description": "Surgical procedure",
+    "date": "2025-03-23T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0384",
+    "patient_id": "synthetic-patient-0192",
+    "encounter_id": "synthetic-encounter-0384",
+    "description": "Surgical procedure",
+    "date": "2025-03-26T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0387",
+    "patient_id": "synthetic-patient-0194",
+    "encounter_id": "synthetic-encounter-0387",
+    "description": "Surgical procedure",
+    "date": "2025-03-29T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0390",
+    "patient_id": "synthetic-patient-0195",
+    "encounter_id": "synthetic-encounter-0390",
+    "description": "Surgical procedure",
+    "date": "2025-04-01T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0393",
+    "patient_id": "synthetic-patient-0197",
+    "encounter_id": "synthetic-encounter-0393",
+    "description": "Surgical procedure",
+    "date": "2025-04-04T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0396",
+    "patient_id": "synthetic-patient-0198",
+    "encounter_id": "synthetic-encounter-0396",
+    "description": "Surgical procedure",
+    "date": "2025-04-07T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0399",
+    "patient_id": "synthetic-patient-0200",
+    "encounter_id": "synthetic-encounter-0399",
+    "description": "Surgical procedure",
+    "date": "2025-04-10T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0402",
+    "patient_id": "synthetic-patient-0201",
+    "encounter_id": "synthetic-encounter-0402",
+    "description": "Surgical procedure",
+    "date": "2025-04-13T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0405",
+    "patient_id": "synthetic-patient-0203",
+    "encounter_id": "synthetic-encounter-0405",
+    "description": "Surgical procedure",
+    "date": "2025-04-16T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0408",
+    "patient_id": "synthetic-patient-0204",
+    "encounter_id": "synthetic-encounter-0408",
+    "description": "Surgical procedure",
+    "date": "2025-04-19T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0411",
+    "patient_id": "synthetic-patient-0206",
+    "encounter_id": "synthetic-encounter-0411",
+    "description": "Surgical procedure",
+    "date": "2025-04-22T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0414",
+    "patient_id": "synthetic-patient-0207",
+    "encounter_id": "synthetic-encounter-0414",
+    "description": "Surgical procedure",
+    "date": "2025-04-25T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0417",
+    "patient_id": "synthetic-patient-0209",
+    "encounter_id": "synthetic-encounter-0417",
+    "description": "Surgical procedure",
+    "date": "2025-04-28T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0420",
+    "patient_id": "synthetic-patient-0210",
+    "encounter_id": "synthetic-encounter-0420",
+    "description": "Surgical procedure",
+    "date": "2025-05-01T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0423",
+    "patient_id": "synthetic-patient-0212",
+    "encounter_id": "synthetic-encounter-0423",
+    "description": "Surgical procedure",
+    "date": "2025-05-04T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0426",
+    "patient_id": "synthetic-patient-0213",
+    "encounter_id": "synthetic-encounter-0426",
+    "description": "Surgical procedure",
+    "date": "2025-05-07T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0429",
+    "patient_id": "synthetic-patient-0215",
+    "encounter_id": "synthetic-encounter-0429",
+    "description": "Surgical procedure",
+    "date": "2025-05-10T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0432",
+    "patient_id": "synthetic-patient-0216",
+    "encounter_id": "synthetic-encounter-0432",
+    "description": "Surgical procedure",
+    "date": "2025-05-13T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0435",
+    "patient_id": "synthetic-patient-0218",
+    "encounter_id": "synthetic-encounter-0435",
+    "description": "Surgical procedure",
+    "date": "2025-05-16T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0438",
+    "patient_id": "synthetic-patient-0219",
+    "encounter_id": "synthetic-encounter-0438",
+    "description": "Surgical procedure",
+    "date": "2025-05-19T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0441",
+    "patient_id": "synthetic-patient-0221",
+    "encounter_id": "synthetic-encounter-0441",
+    "description": "Surgical procedure",
+    "date": "2025-05-22T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0444",
+    "patient_id": "synthetic-patient-0222",
+    "encounter_id": "synthetic-encounter-0444",
+    "description": "Surgical procedure",
+    "date": "2025-05-25T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0447",
+    "patient_id": "synthetic-patient-0224",
+    "encounter_id": "synthetic-encounter-0447",
+    "description": "Surgical procedure",
+    "date": "2025-05-28T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0450",
+    "patient_id": "synthetic-patient-0225",
+    "encounter_id": "synthetic-encounter-0450",
+    "description": "Surgical procedure",
+    "date": "2025-05-31T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0453",
+    "patient_id": "synthetic-patient-0227",
+    "encounter_id": "synthetic-encounter-0453",
+    "description": "Surgical procedure",
+    "date": "2025-06-03T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0456",
+    "patient_id": "synthetic-patient-0228",
+    "encounter_id": "synthetic-encounter-0456",
+    "description": "Surgical procedure",
+    "date": "2025-06-06T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0459",
+    "patient_id": "synthetic-patient-0230",
+    "encounter_id": "synthetic-encounter-0459",
+    "description": "Surgical procedure",
+    "date": "2025-06-09T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0462",
+    "patient_id": "synthetic-patient-0231",
+    "encounter_id": "synthetic-encounter-0462",
+    "description": "Surgical procedure",
+    "date": "2025-06-12T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0465",
+    "patient_id": "synthetic-patient-0233",
+    "encounter_id": "synthetic-encounter-0465",
+    "description": "Surgical procedure",
+    "date": "2025-06-15T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0468",
+    "patient_id": "synthetic-patient-0234",
+    "encounter_id": "synthetic-encounter-0468",
+    "description": "Surgical procedure",
+    "date": "2025-06-18T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0471",
+    "patient_id": "synthetic-patient-0236",
+    "encounter_id": "synthetic-encounter-0471",
+    "description": "Surgical procedure",
+    "date": "2025-06-21T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0474",
+    "patient_id": "synthetic-patient-0237",
+    "encounter_id": "synthetic-encounter-0474",
+    "description": "Surgical procedure",
+    "date": "2025-06-24T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0477",
+    "patient_id": "synthetic-patient-0239",
+    "encounter_id": "synthetic-encounter-0477",
+    "description": "Surgical procedure",
+    "date": "2025-06-27T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0480",
+    "patient_id": "synthetic-patient-0240",
+    "encounter_id": "synthetic-encounter-0480",
+    "description": "Surgical procedure",
+    "date": "2025-06-30T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0483",
+    "patient_id": "synthetic-patient-0242",
+    "encounter_id": "synthetic-encounter-0483",
+    "description": "Surgical procedure",
+    "date": "2025-07-03T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0486",
+    "patient_id": "synthetic-patient-0243",
+    "encounter_id": "synthetic-encounter-0486",
+    "description": "Surgical procedure",
+    "date": "2025-07-06T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0489",
+    "patient_id": "synthetic-patient-0245",
+    "encounter_id": "synthetic-encounter-0489",
+    "description": "Surgical procedure",
+    "date": "2025-07-09T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0492",
+    "patient_id": "synthetic-patient-0246",
+    "encounter_id": "synthetic-encounter-0492",
+    "description": "Surgical procedure",
+    "date": "2025-07-12T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0495",
+    "patient_id": "synthetic-patient-0248",
+    "encounter_id": "synthetic-encounter-0495",
+    "description": "Surgical procedure",
+    "date": "2025-07-15T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0498",
+    "patient_id": "synthetic-patient-0249",
+    "encounter_id": "synthetic-encounter-0498",
+    "description": "Surgical procedure",
+    "date": "2025-07-18T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0501",
+    "patient_id": "synthetic-patient-0251",
+    "encounter_id": "synthetic-encounter-0501",
+    "description": "Surgical procedure",
+    "date": "2025-07-21T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0504",
+    "patient_id": "synthetic-patient-0252",
+    "encounter_id": "synthetic-encounter-0504",
+    "description": "Surgical procedure",
+    "date": "2025-07-24T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0507",
+    "patient_id": "synthetic-patient-0254",
+    "encounter_id": "synthetic-encounter-0507",
+    "description": "Surgical procedure",
+    "date": "2025-07-27T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0510",
+    "patient_id": "synthetic-patient-0255",
+    "encounter_id": "synthetic-encounter-0510",
+    "description": "Surgical procedure",
+    "date": "2025-07-30T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0513",
+    "patient_id": "synthetic-patient-0257",
+    "encounter_id": "synthetic-encounter-0513",
+    "description": "Surgical procedure",
+    "date": "2025-08-02T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0516",
+    "patient_id": "synthetic-patient-0258",
+    "encounter_id": "synthetic-encounter-0516",
+    "description": "Surgical procedure",
+    "date": "2025-08-05T11:00:00"
+  },
+  {
+    "id": "synthetic-procedure-0519",
+    "patient_id": "synthetic-patient-0260",
+    "encounter_id": "synthetic-encounter-0519",
+    "description": "Surgical procedure",
+    "date": "2025-08-08T11:00:00"
+  }
+]

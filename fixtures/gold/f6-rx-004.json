@@ -1,0 +1,36 @@
+{
+  "case_id": "f6-rx-004",
+  "family": "medication_evidence",
+  "title": "适宜性审核第1项：规定必须做皮试的药品，未注明过敏试验及结果判定",
+  "input": {
+    "药品": "青霉素类注射剂",
+    "皮试结果": "未注明"
+  },
+  "expect": {
+    "verdict": "拒绝",
+    "check": "适宜性审核第 1 项",
+    "detail": {}
+  },
+  "negative": true,
+  "is_negative": true,
+  "sample_type": "negative",
+  "corpus_expect": {
+    "拦截": true,
+    "规则": "适宜性审核第1项：规定必须做皮试的药品，未注明过敏试验及结果判定"
+  },
+  "basis": {
+    "source_file": "domain/cases/prescription_review_cases.json",
+    "source_doc_no": "国卫办医发〔2018〕14号 / 卫生部令第53号",
+    "source_anchor": "cases[rx-004]（依据 适宜性审核七项 §1-3，confidence=official）",
+    "source_excerpt": "{\n      \"case_id\": \"rx-004\",\n      \"input\": {\"药品\": \"青霉素类注射剂\", \"皮试结果\": \"未注明\"},\n      \"expect\": {\"拦截\": true, \"规则\": \"适宜性审核第1项：规定必须做皮试的药品，未注明过敏试验及结果判定\"},\n      \"basis\": \"适宜性审核七项 §1-3\",\n      \"confidence\": \"official\"\n    }",
+    "input_origin": "corpus_case",
+    "source_sha256": "f008be85b62c232e19015deb55dc775db3573c8d8292cb8bb818e21e07e07e2e",
+    "rule_source_file": "domain/rules/处方审核规则体系.md",
+    "rule_doc_no": "国卫办医发〔2018〕14号",
+    "rule_anchor": "§1 审核三层次 第 3 条（适宜性审核七项 第 1 项）",
+    "rule_excerpt": "规定必须做皮试的药品，是否注明过敏试验及结果判定；"
+  },
+  "source_file": "domain/cases/prescription_review_cases.json",
+  "source_doc_no": "国卫办医发〔2018〕14号 / 卫生部令第53号",
+  "source_anchor": "cases[rx-004]（依据 适宜性审核七项 §1-3，confidence=official）"
+}

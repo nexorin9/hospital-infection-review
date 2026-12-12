@@ -1,0 +1,43 @@
+{
+  "case_id": "f2-drg-002",
+  "family": "drg_pregroup",
+  "title": "社区获得性肺炎 → MDCE（内科）",
+  "input": {
+    "主诊断": "社区获得性肺炎",
+    "主要操作": null,
+    "年龄": 45,
+    "呼吸机使用": "无"
+  },
+  "expect": {
+    "verdict": "判不出",
+    "check": "先期分组与感染相关判定",
+    "detail": {
+      "先期分组": null,
+      "治疗方式": "内科",
+      "感染相关": false
+    }
+  },
+  "negative": true,
+  "is_negative": true,
+  "sample_type": "negative",
+  "corpus_expect": {
+    "MDC": "MDCE",
+    "类型": "内科",
+    "理由": "呼吸系统 + 无手术操作"
+  },
+  "basis": {
+    "source_file": "domain/cases/drg_mdc_cases.json",
+    "source_doc_no": "医保办发〔2019〕36号",
+    "source_anchor": "cases[drg-002]（依据 26 个 MDC 表；无手术入内科组）",
+    "source_excerpt": "{\n      \"case_id\": \"drg-002\",\n      \"input\": {\"主诊断\": \"社区获得性肺炎\", \"主要操作\": null, \"年龄\": 45, \"呼吸机使用\": \"无\"},\n      \"expect\": {\"MDC\": \"MDCE\", \"类型\": \"内科\", \"理由\": \"呼吸系统 + 无手术操作\"},\n      \"basis\": \"26 个 MDC 表；无手术入内科组\",\n      \"confidence\": \"official\"\n    }",
+    "input_origin": "corpus_case",
+    "source_sha256": "61312a441ee6265f1ab16ecf325aacd95ce82ab8fba5d0105993447eb5c291d6",
+    "rule_source_file": "domain/groupers/CHS-DRG分组逻辑.md",
+    "rule_doc_no": "医保办发〔2019〕36号",
+    "rule_anchor": "§2 先期分组（Pre-MDC）",
+    "rule_excerpt": "- 主要诊断或其他诊断为 HIV → MDCY"
+  },
+  "source_file": "domain/cases/drg_mdc_cases.json",
+  "source_doc_no": "医保办发〔2019〕36号",
+  "source_anchor": "cases[drg-002]（依据 26 个 MDC 表；无手术入内科组）"
+}
